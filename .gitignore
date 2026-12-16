@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Lean build outputs
+.lake/
+build/
+
+# Local corpus cache (re-download with scripts/fetch_legislation.py)
+corpus/raw/zips/
+corpus/raw/index/
+.env

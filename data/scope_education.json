@@ -1,0 +1,42 @@
+{
+  "_comment": "Phase-1 scope of Lean4HK_Law: Hong Kong teaching law. Cap numbers refer to the Hong Kong e-Legislation (HKeL) corpus published by the Department of Justice open data portal. Edit this file to extend or narrow the scope, then re-run scripts/fetch_legislation.py and scripts/pipeline.py.",
+  "priority": "Hong Kong education / teaching law (香港教學法律)",
+  "phase1": ["279", "279A", "279B", "279C", "279D", "279E", "279F", "1", "221"],
+  "phase1_roles": {
+    "279": "Education Ordinance 《教育條例》 — core statute: school registration, managers, IMC, teachers, principals, appeals, compulsory attendance, penalties",
+    "279A": "Education Regulations 《教育規例》 — premises, health/safety, fees, staff qualifications, class size, holidays, offences",
+    "279B": "Education (Exemption) Order 《教育(豁免)令》",
+    "279C": "Grant Schools Provident Fund Rules 《補助學校公積金規則》",
+    "279D": "Subsidized Schools Provident Fund Rules 《津貼學校公積金規則》",
+    "279E": "Education (Overseas Tertiary Institutions) (Exemption) Order 《教育(海外大專院校)(豁免)令》 — REPEALED (status fixture)",
+    "279F": "Education (Exemption) (Private Schools Offering Non-Formal Curriculum) Order 《教育(豁免)(提供非正規課程的私立學校)令》",
+    "1": "Interpretation and General Clauses Ordinance 《釋義及通則條例》 — general interpretation rules used across ordinances",
+    "221": "Criminal Procedure Ordinance 《刑事訴訟程序條例》 — Schedule 8 fine levels used by penalty provisions"
+  },
+  "next_phase": ["320", "444", "480", "486", "487", "493", "527", "592", "602", "608", "213", "650", "1117", "1130", "1053", "1075", "1109", "1126", "1132", "1141", "1145", "1165", "1150"],
+  "next_phase_roles": {
+    "320": "Post Secondary Colleges Ordinance 《專上學院條例》",
+    "444": "The Education University of Hong Kong Ordinance 《香港敎育大學條例》",
+    "480": "Sex Discrimination Ordinance 《性別歧視條例》",
+    "486": "Personal Data (Privacy) Ordinance 《個人資料(私隱)條例》",
+    "487": "Disability Discrimination Ordinance 《殘疾歧視條例》",
+    "493": "Non-local Higher and Professional Education (Regulation) Ordinance 《非本地高等及專業敎育(規管)條例》",
+    "527": "Family Status Discrimination Ordinance 《家庭崗位歧視條例》",
+    "592": "Accreditation of Academic and Vocational Qualifications Ordinance 《學術及職業資歷評審條例》",
+    "602": "Race Discrimination Ordinance 《種族歧視條例》",
+    "608": "Minimum Wage Ordinance 《最低工資條例》",
+    "213": "Protection of Children and Juveniles Ordinance 《保護兒童及少年條例》",
+    "650": "Mandatory Reporting of Child Abuse Ordinance 《強制舉報虐待兒童條例》",
+    "1117": "The English Schools Foundation Ordinance 《英基學校協會條例》",
+    "1130": "Vocational Training Council Ordinance 《職業訓練局條例》",
+    "1053": "University of Hong Kong Ordinance 《香港大學條例》",
+    "1075": "The Hong Kong Polytechnic University Ordinance 《香港理工大學條例》",
+    "1109": "The Chinese University of Hong Kong Ordinance 《香港中文大學條例》",
+    "1126": "Hong Kong Baptist University Ordinance 《香港浸會大學條例》",
+    "1132": "City University of Hong Kong Ordinance 《香港城市大學條例》",
+    "1141": "The Hong Kong University of Science and Technology Ordinance 《香港科技大學條例》",
+    "1145": "Hong Kong Metropolitan University Ordinance 《香港都會大學條例》",
+    "1165": "Lingnan University Ordinance 《嶺南大學條例》",
+    "1150": "Hong Kong Council for Accreditation of Academic and Vocational Qualifications Ordinance 《香港學術及職業資歷評審局條例》"
+  }
+}

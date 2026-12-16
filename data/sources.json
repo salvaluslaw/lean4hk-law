@@ -1,0 +1,315 @@
+{
+ "caps": {
+  "1": {
+   "zh-Hant": {
+    "title": "《釋義及通則條例》",
+    "legislation_type": "O",
+    "principal_ordinance": "1",
+    "version_status": "InEffect",
+    "version_date": "2026-07-31",
+    "web": "https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_1_zh-Hant_c/cap_1_20260731000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_1_20260731000000_zh-Hant_c.xml",
+    "xml_sha256": "ae411d7571f9f3865a1b6651d12d0a3e5e8b6491fdc89503d4ac6455ead74e2b",
+    "xml_bytes": 237312,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Interpretation and General Clauses Ordinance",
+    "legislation_type": "O",
+    "principal_ordinance": "1",
+    "version_status": "InEffect",
+    "version_date": "2026-07-31",
+    "web": "https://www.elegislation.gov.hk/hk/cap1!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_1_en_c/cap_1_20260731000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_1_20260731000000_en_c.xml",
+    "xml_sha256": "86616e6ddf268c716fb5a26467a5cb1cb35821a6fb1f3b14b7ede31dd4c589da",
+    "xml_bytes": 281572,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "221": {
+   "zh-Hant": {
+    "title": "《刑事訴訟程序條例》",
+    "legislation_type": "O",
+    "principal_ordinance": "221",
+    "version_status": "InEffect",
+    "version_date": "2026-05-14",
+    "web": "https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_221_zh-Hant_c/cap_221_20260514000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_221_20260514000000_zh-Hant_c.xml",
+    "xml_sha256": "72cb6fc4f15c0994afd44772a9e4133e8033642448242a3b13fc00769ec99c4a",
+    "xml_bytes": 601840,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Criminal Procedure Ordinance",
+    "legislation_type": "O",
+    "principal_ordinance": "221",
+    "version_status": "InEffect",
+    "version_date": "2026-05-14",
+    "web": "https://www.elegislation.gov.hk/hk/cap221!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_221_en_c/cap_221_20260514000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_221_20260514000000_en_c.xml",
+    "xml_sha256": "34570367b37df2da1cab8ee3ed88e5cdf76a12bca40aa97eabdebada958e04b4",
+    "xml_bytes": 671884,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279": {
+   "zh-Hant": {
+    "title": "《教育條例》",
+    "legislation_type": "O",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279_zh-Hant_c/cap_279_20260801000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279_20260801000000_zh-Hant_c.xml",
+    "xml_sha256": "6a20a8defcf2d133fe09a0f3a95c5c90de6d60649c441f85ce13a052e3e73e4e",
+    "xml_bytes": 423223,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Education Ordinance",
+    "legislation_type": "O",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279_en_c/cap_279_20260801000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279_20260801000000_en_c.xml",
+    "xml_sha256": "37ff4f3b6ec94e79d966fe14cfe9d7e382c83905405d8a4a5b351f68e71ec8bf",
+    "xml_bytes": 496737,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279A": {
+   "zh-Hant": {
+    "title": "《教育規例》",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279A!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279A_zh-Hant_c/cap_279A_20260801000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279A_20260801000000_zh-Hant_c.xml",
+    "xml_sha256": "02bd696709d5d899e3537bae60e5e39e7237768e7d8f290b07b42d7f69926d01",
+    "xml_bytes": 150082,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Education Regulations",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279A!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279A_en_c/cap_279A_20260801000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279A_20260801000000_en_c.xml",
+    "xml_sha256": "9b922c304937c12daefeb3f62837ec123f8defcff1c9997ae9b97f0dd7a52928",
+    "xml_bytes": 174012,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279B": {
+   "zh-Hant": {
+    "title": "《敎育(豁免)令》",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2018-04-26",
+    "web": "https://www.elegislation.gov.hk/hk/cap279B!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279B_zh-Hant_c/cap_279B_20180426000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279B_20180426000000_zh-Hant_c.xml",
+    "xml_sha256": "2fcf0b55dcb144556382684c6c61330755cb349055b706cfc315bbbda0eded10",
+    "xml_bytes": 6835,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Education (Exemption) Order",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2018-04-26",
+    "web": "https://www.elegislation.gov.hk/hk/cap279B!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279B_en_c/cap_279B_20180426000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279B_20180426000000_en_c.xml",
+    "xml_sha256": "870bb8c2d0175635a2ddc68b94dd9be0267b3a9a21a6723a9b7fe2c6a8d325cf",
+    "xml_bytes": 6898,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279C": {
+   "zh-Hant": {
+    "title": "《補助學校公積金規則》",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2025-05-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279C_zh-Hant_c/cap_279C_20250501000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279C_20250501000000_zh-Hant_c.xml",
+    "xml_sha256": "43c22441eee88548f0696c5b2403c0f9d0f0cafe1bbdb6415214e009da9ec9e4",
+    "xml_bytes": 88217,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Grant Schools Provident Fund Rules",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2025-05-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279C!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279C_en_c/cap_279C_20250501000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279C_20250501000000_en_c.xml",
+    "xml_sha256": "ad741146b3aa7d64eae6ca8122eaba0144278f02f2b31c89b3276f4bdbbd74ab",
+    "xml_bytes": 107225,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279D": {
+   "zh-Hant": {
+    "title": "《津貼學校公積金規則》",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2025-05-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279D_zh-Hant_c/cap_279D_20250501000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279D_20250501000000_zh-Hant_c.xml",
+    "xml_sha256": "d39318dfbaf7c9640c9a97c5eb045f9ef228048cbe911c778f81333bb9cd965c",
+    "xml_bytes": 95178,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Subsidized Schools Provident Fund Rules",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2025-05-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279D!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279D_en_c/cap_279D_20250501000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279D_20250501000000_en_c.xml",
+    "xml_sha256": "8fe08c4b6eacca51431c5b933e29e0e2550f31ceb3ec32b7331e49fc9062990a",
+    "xml_bytes": 119827,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279E": {
+   "zh-Hant": {
+    "title": "《敎育(海外大專院校)(豁免)令》 (已廢除)",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "NoLongerInEffect",
+    "version_date": "1997-12-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279E!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279E_zh-Hant_c/cap_279E_19971201000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279E_19971201000000_zh-Hant_c.xml",
+    "xml_sha256": "00ff47ff9f1d35474a5cc574df9c2fb2f895f07be3794000caca16df10c530e5",
+    "xml_bytes": 2774,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Education (Overseas Tertiary Institutions) (Exemption) Order (Repealed)",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "NoLongerInEffect",
+    "version_date": "1997-12-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279E!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279E_en_c/cap_279E_19971201000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279E_19971201000000_en_c.xml",
+    "xml_sha256": "70a8c4a32277b5c9d96f1509132d7a3c460ba334925a7ca812bb24d5c6f183d9",
+    "xml_bytes": 2469,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  },
+  "279F": {
+   "zh-Hant": {
+    "title": "《教育(豁免)(提供非正規課程的私立學校)令》",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK",
+    "zip": "hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+    "member": "cap_279F_zh-Hant_c/cap_279F_20260801000000_zh-Hant_c.xml",
+    "xml_file": "corpus/raw/xml/zh-Hant/cap_279F_20260801000000_zh-Hant_c.xml",
+    "xml_sha256": "c58d6d8344a24a43b5230ec1591e3a0bd62e26f18467113e2c97b4f495ccde08",
+    "xml_bytes": 39529,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   },
+   "en": {
+    "title": "Education (Exemption) (Private Schools Offering Non-Formal Curriculum) Order",
+    "legislation_type": "S",
+    "principal_ordinance": "279",
+    "version_status": "InEffect",
+    "version_date": "2026-08-01",
+    "web": "https://www.elegislation.gov.hk/hk/cap279F!en",
+    "zip": "hkel_c_leg_cap_1_cap_300_en.zip",
+    "member": "cap_279F_en_c/cap_279F_20260801000000_en_c.xml",
+    "xml_file": "corpus/raw/xml/en/cap_279F_20260801000000_en_c.xml",
+    "xml_sha256": "27fa93a54e743dca5c35a24cbba5bef985a6369582c0636366f8d002c1595cc0",
+    "xml_bytes": 45457,
+    "extracted_at": "2026-12-16T16:03:55+08:00"
+   }
+  }
+ },
+ "index": {
+  "zh-Hant": {
+   "url": "https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_zh-Hant.json",
+   "local_file": "hkel_list_c_all_zh-Hant.json",
+   "sha256": "3880631984422f51606bedd478a68a2a571f621e0a9afeae4089374412545b45",
+   "updatedDateTime": "2026-12-14T21:18:20",
+   "pointOfTime": "c",
+   "chapters": 3174,
+   "fetched_at": "2026-12-16T16:03:54+08:00"
+  },
+  "en": {
+   "url": "https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json",
+   "local_file": "hkel_list_c_all_en.json",
+   "sha256": "f982a50764929f8c3791855f52603048d5e973b6266b87c9e20ded1ba56955bc",
+   "updatedDateTime": "2026-12-14T21:18:15",
+   "pointOfTime": "c",
+   "chapters": 3174,
+   "fetched_at": "2026-12-16T16:03:54+08:00"
+  }
+ },
+ "zips": {
+  "hkel_c_leg_cap_1_cap_300_zh-Hant.zip": {
+   "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+   "sha256_official": "BF3147AA02FA54B35D405FA7891B3208E430E9DA0D84C8047C420ECB4D482CF9",
+   "sha256_actual": "BF3147AA02FA54B35D405FA7891B3208E430E9DA0D84C8047C420ECB4D482CF9",
+   "bytes": 220421054,
+   "fileDate": "2026-12-14T21:00:04",
+   "verified": true,
+   "extracted_at": "2026-12-16T16:03:55+08:00"
+  },
+  "hkel_c_leg_cap_1_cap_300_en.zip": {
+   "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip",
+   "sha256_official": "196E1CA5C4EE4516F418BFD498DBCBA8E3F454698FED98444E81AE3875865A53",
+   "sha256_actual": "196E1CA5C4EE4516F418BFD498DBCBA8E3F454698FED98444E81AE3875865A53",
+   "bytes": 236058558,
+   "fileDate": "2026-12-14T21:00:04",
+   "verified": true,
+   "extracted_at": "2026-12-16T16:03:55+08:00"
+  }
+ },
+ "pipeline": "lean4HKLaw/0.1 fetch_legislation.py"
+}

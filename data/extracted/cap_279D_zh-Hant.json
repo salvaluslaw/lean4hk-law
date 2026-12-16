@@ -1,0 +1,5184 @@
+{
+ "cap": "279D",
+ "is_subsidiary": true,
+ "lang": "zh-Hant",
+ "title": "第279章，附屬法例D",
+ "doc_status": "In effect",
+ "doc_date": "2025-05-01",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/zh-Hant/cap_279D_20250501000000_zh-Hant_c.xml",
+ "xml_sha256": "d39318dfbaf7c9640c9a97c5eb045f9ef228048cbe911c778f81333bb9cd965c",
+ "xml_bytes": 95178,
+ "extracted_at": "2026-12-16T16:07:37+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "引稱",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.引稱本規則可引稱為《津貼學校公積金規則》。",
+   "full_text": "1.引稱本規則可引稱為《津貼學校公積金規則》。",
+   "notes": [],
+   "defs": [],
+   "refs": []
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "釋義",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 10,
+   "text": "2.釋義(1)在本規則中，除文意另有所指外 —— 司庫 (treasurer)指按照第5條委任的當其時的基金司庫；合約 (contract)就某供款人而言，指該供款人根據有關的定期合約而受僱的合約； 供款人 (contributor)指向基金供款的人； 供款無間年資 (continuous contributory service)就任何教員而言，指某段服務期間，而在該段期間內該教員 —— (a)無間斷地向基金或常任秘書長為施行本規則而批准的公積金或退休金供款；及 (b)沒有在任何時間終結他在基金、該公積金或退休金的帳目， 並包括 —— (i)常任秘書長批准的進修假期、病假或分娩假期；及 (ii)在以下學校的服務期 ——(A)2間或多於2間津貼學校；(B)1間或多於1間津貼學校及1間或多於1間補助學校；(C)1間或多於1間津貼學校及1間或多於1間直資學校；或(D)1間或多於1間補助學校及1間或多於1間津貼學校及1間或多於1間直資學校，而在該服務期中，該教員的教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准； 委員會 (Board)指按照第5條條文設立的管理委員會；津貼小學議會 (Subsidized Primary Schools Council)指由常任秘書長承認的津貼小學代表所組成的團體； 津貼中學議會 (Subsidized Secondary Schools Council)指由常任秘書長承認的津貼中學代表所組成的團體； 津貼則例 (Subsidy Code) —— (a)就中學而言，指政府於1973年4月1日前根據該等則例的條款而向某些中學提供津貼的則例； (b)就小學而言，指政府於1975年4月1日前根據該等則例的條款而向某些小學提供津貼的則例；及 (c)就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例； 津貼學校 (subsidized school)指 —— (a)按照中學資助則例接受津貼的任何中學，而該中學 ——(i)於1973年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金； (b)按照小學資助則例接受津貼的任何小學，而該小學 ——(i)於1975年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金；及 (c)按照津貼則例接受津貼的任何特殊學校； 香港特殊學校議會 (Hong Kong Special Schools Council)指由常任秘書長承認的津貼特殊學校的代表所組成的團體； 秘書 (secretary)指當其時按照第5條委任的委員會秘書；基金 (Fund)指按照第3條條文設立的公積金；帳目 (account)就供款人而言，指根據第8(3)條為供款人備存的帳目； 教學服務並無中斷 (without a break in teaching service)指在1間或多於1間補助學校、津貼學校或直資學校無間斷地受僱擔任教職； 補助則例 (Grant Code)及補助學校 (grant school)具有《補助學校公積金規則》(第279章，附屬法例C)給予該兩詞的涵義； 補助學校公積金 (Grant Schools Provident Fund)指按照《補助學校公積金規則》(第279章，附屬法例C)條文維持的公積金；贈款 (donation)指第9條所提述的政府贈款。(2)就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+   "full_text": "2.釋義(1)在本規則中，除文意另有所指外 —— (2000年第79號法律公告)司庫 (treasurer)指按照第5條委任的當其時的基金司庫；合約 (contract)就某供款人而言，指該供款人根據有關的定期合約而受僱的合約； (1976年第88號法律公告)供款人 (contributor)指向基金供款的人； 供款無間年資 (continuous contributory service)就任何教員而言，指某段服務期間，而在該段期間內該教員 —— (a)無間斷地向基金或常任秘書長為施行本規則而批准的公積金或退休金供款；及 (2003年第3號第17條) (b)沒有在任何時間終結他在基金、該公積金或退休金的帳目， 並包括 —— (i)常任秘書長批准的進修假期、病假或分娩假期；及 (2003年第3號第17條) (ii)在以下學校的服務期 ——(A)2間或多於2間津貼學校；(B)1間或多於1間津貼學校及1間或多於1間補助學校；(C)1間或多於1間津貼學校及1間或多於1間直資學校；或(D)1間或多於1間補助學校及1間或多於1間津貼學校及1間或多於1間直資學校，而在該服務期中，該教員的教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准； (2000年第79號法律公告；2003年第3號第17條) 委員會 (Board)指按照第5條條文設立的管理委員會；津貼小學議會 (Subsidized Primary Schools Council)指由常任秘書長承認的津貼小學代表所組成的團體； (1976年第88號法律公告；1995年第260號法律公告；2003年第3號第17條)津貼中學議會 (Subsidized Secondary Schools Council)指由常任秘書長承認的津貼中學代表所組成的團體； (1976年第88號法律公告；2003年第3號第17條) 津貼則例 (Subsidy Code) —— (a)就中學而言，指政府於1973年4月1日前根據該等則例的條款而向某些中學提供津貼的則例； (b)就小學而言，指政府於1975年4月1日前根據該等則例的條款而向某些小學提供津貼的則例；及 (c)就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例； (1976年第88號法律公告；1995年第260號法律公告；2000年第21號第13條) 津貼學校 (subsidized school)指 —— (a)按照中學資助則例接受津貼的任何中學，而該中學 ——(i)於1973年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金； (b)按照小學資助則例接受津貼的任何小學，而該小學 ——(i)於1975年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金；及 (c)按照津貼則例接受津貼的任何特殊學校； (1976年第88號法律公告) 香港特殊學校議會 (Hong Kong Special Schools Council)指由常任秘書長承認的津貼特殊學校的代表所組成的團體； (1995年第260號法律公告；2003年第3號第17條)秘書 (secretary)指當其時按照第5條委任的委員會秘書；基金 (Fund)指按照第3條條文設立的公積金；帳目 (account)就供款人而言，指根據第8(3)條為供款人備存的帳目； (2000年第79號法律公告)教學服務並無中斷 (without a break in teaching service)指在1間或多於1間補助學校、津貼學校或直資學校無間斷地受僱擔任教職； (2000年第79號法律公告)補助則例 (Grant Code)及補助學校 (grant school)具有《補助學校公積金規則》(第279章，附屬法例C)給予該兩詞的涵義； (1976年第88號法律公告)補助學校公積金 (Grant Schools Provident Fund)指按照《補助學校公積金規則》(第279章，附屬法例C)條文維持的公積金；贈款 (donation)指第9條所提述的政府贈款。(1976年第88號法律公告；2000年第21號第13條；2004年第27號第69條；2024年第2號編輯修訂紀錄)(2)就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。 (2000年第79號法律公告)",
+   "notes": [
+    "(2000年第79號法律公告)",
+    "(1976年第88號法律公告)",
+    "(2003年第3號第17條)",
+    "(2003年第3號第17條)",
+    "(2000年第79號法律公告；2003年第3號第17條)",
+    "(1976年第88號法律公告；1995年第260號法律公告；2003年第3號第17條)",
+    "(1976年第88號法律公告；2003年第3號第17條)",
+    "(1976年第88號法律公告；1995年第260號法律公告；2000年第21號第13條)",
+    "(1976年第88號法律公告)",
+    "(1995年第260號法律公告；2003年第3號第17條)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(1976年第88號法律公告)",
+    "(1976年第88號法律公告；2000年第21號第13條；2004年第27號第69條；2024年第2號編輯修訂紀錄)",
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [
+    {
+     "term": "司庫 (",
+     "term_en": "treasurer)指按照",
+     "name": "司庫",
+     "text": "司庫 (treasurer)指按照第5條委任的當其時的基金司庫；"
+    },
+    {
+     "term": "合約 (",
+     "term_en": "contract)就某供款人而言，指該供款人根據有關的定期合約而受僱的合約；",
+     "name": "合約",
+     "text": "合約 (contract)就某供款人而言，指該供款人根據有關的定期合約而受僱的合約； (1976年第88號法律公告)"
+    },
+    {
+     "term": "供款人 (",
+     "term_en": "contributor)指向基金供款的人；",
+     "name": "供款人",
+     "text": "供款人 (contributor)指向基金供款的人；"
+    },
+    {
+     "term": "供款無間年資 (",
+     "term_en": "continuous contributory service)就任何教員而言，指某段服務期間，而在該段期間內該教員 ——",
+     "name": "供款無間年資",
+     "text": "供款無間年資 (continuous contributory service)就任何教員而言，指某段服務期間，而在該段期間內該教員 —— (a)無間斷地向基金或常任秘書長為施行本規則而批准的公積金或退休金供款；及 (2003年第3號第17條) (b)沒有在任何時間終結他在基金、該公積金或退休金的帳目， 並包括 —— (i)常任秘書長批准的進修假期、病假或分娩假期；及 (2003年第3號第17條) (ii)在以下學校的服務期 ——(A)2間或多於2間津貼學校；(B)1間或多於1間津貼學校及1間或多於1間補助學校；(C)1間或多於1間津貼學校及1間或多於1間直資學校；或(D)1間或多於1間補助學校及1間或多於1間津貼學校及1間或多於1間直資學校，而在該服務期中，該教員的教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准； (2000年第79號法律公告；2003年第3號第17條)"
+    },
+    {
+     "term": "委員會 (",
+     "term_en": "Board)指按照",
+     "name": "委員會",
+     "text": "委員會 (Board)指按照第5條條文設立的管理委員會；"
+    },
+    {
+     "term": "津貼小學議會 (",
+     "term_en": "Subsidized Primary Schools Council)指由常任秘書長承認的津貼小學代表所組成的團體；",
+     "name": "津貼小學議會",
+     "text": "津貼小學議會 (Subsidized Primary Schools Council)指由常任秘書長承認的津貼小學代表所組成的團體； (1976年第88號法律公告；1995年第260號法律公告；2003年第3號第17條)"
+    },
+    {
+     "term": "津貼中學議會 (",
+     "term_en": "Subsidized Secondary Schools Council)指由常任秘書長承認的津貼中學代表所組成的團體；",
+     "name": "津貼中學議會",
+     "text": "津貼中學議會 (Subsidized Secondary Schools Council)指由常任秘書長承認的津貼中學代表所組成的團體； (1976年第88號法律公告；2003年第3號第17條)"
+    },
+    {
+     "term": "津貼則例 (",
+     "term_en": "Subsidy Code) ——",
+     "name": "津貼則例",
+     "text": "津貼則例 (Subsidy Code) —— (a)就中學而言，指政府於1973年4月1日前根據該等則例的條款而向某些中學提供津貼的則例； (b)就小學而言，指政府於1975年4月1日前根據該等則例的條款而向某些小學提供津貼的則例；及 (c)就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例； (1976年第88號法律公告；1995年第260號法律公告；2000年第21號第13條)"
+    },
+    {
+     "term": "津貼學校 (",
+     "term_en": "subsidized school)指 ——",
+     "name": "津貼學校",
+     "text": "津貼學校 (subsidized school)指 —— (a)按照中學資助則例接受津貼的任何中學，而該中學 ——(i)於1973年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金； (b)按照小學資助則例接受津貼的任何小學，而該小學 ——(i)於1975年4月1日前按照津貼則例接受津貼；或(ii)於該日期前並無根據津貼則例接受津貼或根據補助則例接受補助金；及 (c)按照津貼則例接受津貼的任何特殊學校； (1976年第88號法律公告)"
+    },
+    {
+     "term": "香港特殊學校議會 (",
+     "term_en": "Hong Kong Special Schools Council)指由常任秘書長承認的津貼特殊學校的代表所組成的團體；",
+     "name": "香港特殊學校議會",
+     "text": "香港特殊學校議會 (Hong Kong Special Schools Council)指由常任秘書長承認的津貼特殊學校的代表所組成的團體； (1995年第260號法律公告；2003年第3號第17條)"
+    },
+    {
+     "term": "秘書 (",
+     "term_en": "secretary)指當其時按照",
+     "name": "秘書",
+     "text": "秘書 (secretary)指當其時按照第5條委任的委員會秘書；"
+    },
+    {
+     "term": "基金 (",
+     "term_en": "Fund)指按照",
+     "name": "基金",
+     "text": "基金 (Fund)指按照第3條條文設立的公積金；"
+    },
+    {
+     "term": "帳目 (",
+     "term_en": "account)就供款人而言，指根據",
+     "name": "帳目",
+     "text": "帳目 (account)就供款人而言，指根據第8(3)條為供款人備存的帳目； (2000年第79號法律公告)"
+    },
+    {
+     "term": "教學服務並無中斷 (",
+     "term_en": "without a break in teaching service)指在1間或多於1間補助學校、津貼學校或直資學校無間斷地受僱擔任教職；",
+     "name": "教學服務並無中斷",
+     "text": "教學服務並無中斷 (without a break in teaching service)指在1間或多於1間補助學校、津貼學校或直資學校無間斷地受僱擔任教職； (2000年第79號法律公告)"
+    },
+    {
+     "term": "補助則例 (",
+     "term_en": "Grant Code)及",
+     "name": "補助則例,補助學校",
+     "text": "補助則例 (Grant Code)及補助學校 (grant school)具有《補助學校公積金規則》(第279章，附屬法例C)給予該兩詞的涵義； (1976年第88號法律公告)"
+    },
+    {
+     "term": "補助學校公積金 (",
+     "term_en": "Grant Schools Provident Fund)指按照《補助學校公積金規則》(",
+     "name": "補助學校公積金",
+     "text": "補助學校公積金 (Grant Schools Provident Fund)指按照《補助學校公積金規則》(第279章，附屬法例C)條文維持的公積金；"
+    },
+    {
+     "term": "贈款 (",
+     "term_en": "donation)指",
+     "name": "贈款",
+     "text": "贈款 (donation)指第9條所提述的政府贈款。"
+    }
+   ],
+   "refs": [
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在本規則中，除文意另有所指外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第5條委任的當其時的基金司庫；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s5",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s5",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "司庫 (treasurer)指按照第5條委任的當其時的基金司庫；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "無間斷地向基金或常任秘書長為施行本規則而批准的公積金或退休金供款；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "常任秘書長批准的進修假期、病假或分娩假期；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第5條條文設立的管理委員會；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s5",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s5",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "委員會 (Board)指按照第5條條文設立的管理委員會；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第21號第13條)",
+     "href": "/hk/2000/21",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/21",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就特殊學校、實用中學及技能訓練學校而言，指政府根據該等則例的條款而向某些特殊學校、實用中學或技能訓練學校提供津貼的則例；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "按照津貼則例接受津貼的任何特殊學校；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第5條委任的委員會秘書；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s5",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s5",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "秘書 (secretary)指當其時按照第5條委任的委員會秘書；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第3條條文設立的公積金；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s3",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s3",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "基金 (Fund)指按照第3條條文設立的公積金；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第8(3)條為供款人備存的帳目；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s8",
+     "target_subref": "(3)",
+     "targets": [
+      {
+       "section": "s8",
+       "subref": "(3)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "帳目 (account)就供款人而言，指根據第8(3)條為供款人備存的帳目；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第279章，附屬法例C)給予該兩詞的涵義；",
+     "href": "/hk/cap279C",
+     "kind": "cap_ref",
+     "target_cap": "279C",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "補助則例 (Grant Code)及補助學校 (grant school)具有《補助學校公積金規則》(第279章，附屬法例C)給予該兩詞的涵義；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第279章，附屬法例C)條文維持的公積金；",
+     "href": "/hk/cap279C",
+     "kind": "cap_ref",
+     "target_cap": "279C",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "補助學校公積金 (Grant Schools Provident Fund)指按照《補助學校公積金規則》(第279章，附屬法例C)條文維持的公積金；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第9條所提述的政府贈款。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s9",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s9",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "贈款 (donation)指第9條所提述的政府贈款。",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第21號第13條；",
+     "href": "/hk/2000/21",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/21",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2004年第27號第69條；",
+     "href": "/hk/2004/27",
+     "kind": "ordinance_ref",
+     "target_cap": "2004/27",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2024年第2號編輯修訂紀錄)",
+     "href": "/hk/2024/er2",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第9、",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "9A、",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第9、9A、13及13B條而言，在計算供款無間年資時，即使供款人開始服務的日期並非在有關月份的首天，他仍須當作在該月份的首天開始服務。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s3",
+   "num": "3",
+   "heading": "基金的設立",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s3",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 5,
+   "text": "3.基金的設立(1)現設立一個基金，名為“津貼學校公積金”，由以下各項組成 ——(a)第8條所訂定的供款人供款；(b)第9條所訂定的政府給予的贈款；(ba)第9A條所訂定的直資學校贈款； (c)從基金累積資本的投資或存款所得的應累算的股息或利息；及(d)遺贈或捐贈予基金的任何自願認捐、遺贈物或其他款項或利益。(2)就基金而言，財政年度須當作由任何一年的9月1日至翌年的8月31日為止。",
+   "full_text": "3.基金的設立(1)現設立一個基金，名為“津貼學校公積金”，由以下各項組成 ——(a)第8條所訂定的供款人供款；(b)第9條所訂定的政府給予的贈款；(ba)第9A條所訂定的直資學校贈款； (2000年第79號法律公告)(c)從基金累積資本的投資或存款所得的應累算的股息或利息；及(d)遺贈或捐贈予基金的任何自願認捐、遺贈物或其他款項或利益。(2)就基金而言，財政年度須當作由任何一年的9月1日至翌年的8月31日為止。",
+   "notes": [
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第8條所訂定的供款人供款；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s8",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s8",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "第8條所訂定的供款人供款；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第9條所訂定的政府給予的贈款；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s9",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s9",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "第9條所訂定的政府給予的贈款；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第9A條所訂定的直資學校贈款；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s9A",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s9A",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "第9A條所訂定的直資學校贈款；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "第9A條所訂定的直資學校贈款；",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s4",
+   "num": "4",
+   "heading": "基金的宗旨",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s4",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "4.基金的宗旨本基金旨在於符合本規則的規定下，為受僱於津貼學校的教員及受僱於直資學校而屬供款人的教員在辭職、退休、解僱或終止合約時提供付款，或於其去世後提供付款予其遺產。",
+   "full_text": "4.基金的宗旨本基金旨在於符合本規則的規定下，為受僱於津貼學校的教員及受僱於直資學校而屬供款人的教員在辭職、退休、解僱或終止合約時提供付款，或於其去世後提供付款予其遺產。(1976年第88號法律公告；2000年第79號法律公告)",
+   "notes": [
+    "(1976年第88號法律公告；2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s5",
+   "num": "5",
+   "heading": "基金的管理",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s5",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "2A",
+    "2B",
+    "2C",
+    "3",
+    "4",
+    "5"
+   ],
+   "paragraph_count": 8,
+   "text": "5.基金的管理(1)除本規則條文另有規定外，基金須由管理委員會管理，委員會則由以下各成員組成 —— (a) 主席一名，由(e)段所提述的18名成員互選出任： 但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任； (b) 副主席一名，由(e)段所提述的18名成員互選出任： 但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據(e)(iv)至(vi)段選出的9名成員獲選出任； (c)常任秘書長或其代表； (d)庫務署署長或其代表； (e)其他18名成員(包括主席及副主席)，其本身須為供款人，其中 ——(i)4名須由津貼小學議會委任；(ii)4名須由津貼中學議會委任；(iii)1名須由香港特殊學校議會委任；(iv)4名須從各津貼小學的教員代表中選出；(v)4名須從各津貼中學的教員代表中選出；及(vi)1名須從各特殊學校的教員代表中選出。 (2)除第(2A)款另有規定外，第(1)(e)款所提述的委員會成員，如他們屬委任成員，其任期由津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)決定，但以不超過2年為限，如他們屬獲選出的成員，則其任期為2年，而他們須 ——(a)(如他們是根據第(1)(e)(i)至(iii)款而獲委任的)於津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)作出指示時隨時被免任；(b)於任何任期屆滿時，有資格再度獲委任或獲選連任；(c)在停止為供款人時即停止為成員。 (2A)除第(2C)款另有規定外，即使第(2)款已有規定，主席及副主席的任期須為2年，而在其任期屆滿後，並沒有資格再度獲選連任其中一職。 (2B)如主席在其任期內辭職或被免任，則副主席須在該任期的餘下部分接任主席之職。 (2C)如副主席在其任期內辭職或被免任，或須根據第(2B)款接任主席之職，則須按照第(1)(b)款另選新副主席在該任期的餘下部分出任該職。 (3)獲常任秘書長授權的任何人須出任委員會秘書之職。 (4)庫務署署長須委任一名基金司庫，他不得出席委員會為成員，但如庫務署署長指示他在委員會上代表庫務署署長出席委員會為成員，則屬例外。(5)基金的行政費用須從基金收入中撥款支付，而在不限制前文的情況下，財政司司長可指示從基金收入中徵收一筆數目由他決定的監管年費，並撥入政府一般收入內，以用作償付政府因管理基金而招致的費用。",
+   "full_text": "5.基金的管理(1)除本規則條文另有規定外，基金須由管理委員會管理，委員會則由以下各成員組成 —— (1976年第88號法律公告)(a) 主席一名，由(e)段所提述的18名成員互選出任： 但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任； (1995年第260號法律公告) (b) 副主席一名，由(e)段所提述的18名成員互選出任： 但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據(e)(iv)至(vi)段選出的9名成員獲選出任； (1995年第260號法律公告) (c)常任秘書長或其代表； (1995年第260號法律公告；2003年第3號第17條)(d)庫務署署長或其代表； (1995年第260號法律公告)(e)其他18名成員(包括主席及副主席)，其本身須為供款人，其中 ——(i)4名須由津貼小學議會委任；(ii)4名須由津貼中學議會委任；(iii)1名須由香港特殊學校議會委任；(iv)4名須從各津貼小學的教員代表中選出；(v)4名須從各津貼中學的教員代表中選出；及(vi)1名須從各特殊學校的教員代表中選出。 (1995年第260號法律公告)(2)除第(2A)款另有規定外，第(1)(e)款所提述的委員會成員，如他們屬委任成員，其任期由津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)決定，但以不超過2年為限，如他們屬獲選出的成員，則其任期為2年，而他們須 ——(a)(如他們是根據第(1)(e)(i)至(iii)款而獲委任的)於津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)作出指示時隨時被免任；(b)於任何任期屆滿時，有資格再度獲委任或獲選連任；(c)在停止為供款人時即停止為成員。 (1995年第 260號法律公告)(2A)除第(2C)款另有規定外，即使第(2)款已有規定，主席及副主席的任期須為2年，而在其任期屆滿後，並沒有資格再度獲選連任其中一職。 (1995年第260號法律公告)(2B)如主席在其任期內辭職或被免任，則副主席須在該任期的餘下部分接任主席之職。 (1995年第260號法律公告)(2C)如副主席在其任期內辭職或被免任，或須根據第(2B)款接任主席之職，則須按照第(1)(b)款另選新副主席在該任期的餘下部分出任該職。 (1995年第260號法律公告)(3)獲常任秘書長授權的任何人須出任委員會秘書之職。 (1995年第260號法律公告；2003年第3號第17條)(4)庫務署署長須委任一名基金司庫，他不得出席委員會為成員，但如庫務署署長指示他在委員會上代表庫務署署長出席委員會為成員，則屬例外。(5)基金的行政費用須從基金收入中撥款支付，而在不限制前文的情況下，財政司司長可指示從基金收入中徵收一筆數目由他決定的監管年費，並撥入政府一般收入內，以用作償付政府因管理基金而招致的費用。 (1996年第163號法律公告；1997年第362號法律公告)",
+   "notes": [
+    "(1976年第88號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告；2003年第3號第17條)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第 260號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告)",
+    "(1995年第260號法律公告；2003年第3號第17條)",
+    "(1996年第163號法律公告；1997年第362號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除本規則條文另有規定外，基金須由管理委員會管理，委員會則由以下各成員組成 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任；",
+     "in_source_note": false,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "(e)(iv)至(vi)段選出的成員獲選出任；",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任；",
+     "in_source_note": false,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任；",
+     "in_source_note": true,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據(e)(iv)至(vi)段選出的9名成員獲選出任；",
+     "in_source_note": false,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "(e)(iv)至(vi)段選出的9名成員獲選出任；",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據(e)(iv)至(vi)段選出的9名成員獲選出任；",
+     "in_source_note": false,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根據(e)(iv)至(vi)段選出的9名成員獲選出任；",
+     "in_source_note": true,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "常任秘書長或其代表；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "常任秘書長或其代表；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "庫務署署長或其代表；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "1名須從各特殊學校的教員代表中選出。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(e)款所提述的委員會成員，如他們屬委任成員，其任期由津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)決定，但以不超過2年為限，如他們屬獲選出的成員，則其任期為2年，而他們須 ——",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2A)款另有規定外，第(1)(e)款所提述的委員會成員，如他們屬委任成員，其任期由津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)決定，但以不超過2年為限，如他們屬獲選出的成員，則其任期為2年，而他們須 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "(1)(e)(i)至(iii)款而獲委任的)於津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)作出指示時隨時被免任；",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(如他們是根據第(1)(e)(i)至(iii)款而獲委任的)於津貼小學議會、津貼中學議會或香港特殊學校議會(視屬何情況而定)作出指示時隨時被免任；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第 260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在停止為供款人時即停止為成員。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2C)款另有規定外，即使第(2)款已有規定，主席及副主席的任期須為2年，而在其任期屆滿後，並沒有資格再度獲選連任其中一職。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如主席在其任期內辭職或被免任，則副主席須在該任期的餘下部分接任主席之職。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(b)款另選新副主席在該任期的餘下部分出任該職。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如副主席在其任期內辭職或被免任，或須根據第(2B)款接任主席之職，則須按照第(1)(b)款另選新副主席在該任期的餘下部分出任該職。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如副主席在其任期內辭職或被免任，或須根據第(2B)款接任主席之職，則須按照第(1)(b)款另選新副主席在該任期的餘下部分出任該職。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲常任秘書長授權的任何人須出任委員會秘書之職。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲常任秘書長授權的任何人須出任委員會秘書之職。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1996年第163號法律公告；",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "基金的行政費用須從基金收入中撥款支付，而在不限制前文的情況下，財政司司長可指示從基金收入中徵收一筆數目由他決定的監管年費，並撥入政府一般收入內，以用作償付政府因管理基金而招致的費用。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第362號法律公告)",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "基金的行政費用須從基金收入中撥款支付，而在不限制前文的情況下，財政司司長可指示從基金收入中徵收一筆數目由他決定的監管年費，並撥入政府一般收入內，以用作償付政府因管理基金而招致的費用。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s6",
+   "num": "6",
+   "heading": "委員會會議",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s6",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "1A",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "paragraph_count": 0,
+   "text": "6.委員會會議(1)除第(1A)款另有規定外，委員會須按主席所決定的時間及地點舉行會議。 (1A)委員會成員週年大會須每年不遲於8月31日舉行。 (2)於委員會的任何會議上，會議法定人數為14名成員。 (3)委員會任何程序的效力，不受成員席位出現空缺或成員的委任方面有欠妥之處影響。(4)在委員會會議中提出或產生的所有問題，須由出席會議並對問題投票的成員，以多數票決定。(5)主席或副主席(如主席缺席)須主持委員會的任何會議，並有本身的一票投票權，如在任何問題上表決的票數相等，則有權投決定票。(6)委員會任何會議的程序須以會議紀錄形式記載，由秘書備存，並載入委員會為該目的而備存的簿冊內。(7)委員會可訂立常規以規管其會議上所採用的程序，或訂立與辦理其事務有關的常規。",
+   "full_text": "6.委員會會議(1)除第(1A)款另有規定外，委員會須按主席所決定的時間及地點舉行會議。 (1976年第88號法律公告)(1A)委員會成員週年大會須每年不遲於8月31日舉行。 (1976年第88號法律公告)(2)於委員會的任何會議上，會議法定人數為14名成員。 (1976年第88號法律公告；1995年第260號法律公告)(3)委員會任何程序的效力，不受成員席位出現空缺或成員的委任方面有欠妥之處影響。(4)在委員會會議中提出或產生的所有問題，須由出席會議並對問題投票的成員，以多數票決定。(5)主席或副主席(如主席缺席)須主持委員會的任何會議，並有本身的一票投票權，如在任何問題上表決的票數相等，則有權投決定票。(6)委員會任何會議的程序須以會議紀錄形式記載，由秘書備存，並載入委員會為該目的而備存的簿冊內。(7)委員會可訂立常規以規管其會議上所採用的程序，或訂立與辦理其事務有關的常規。",
+   "notes": [
+    "(1976年第88號法律公告)",
+    "(1976年第88號法律公告)",
+    "(1976年第88號法律公告；1995年第260號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(1A)款另有規定外，委員會須按主席所決定的時間及地點舉行會議。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "委員會成員週年大會須每年不遲於8月31日舉行。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "於委員會的任何會議上，會議法定人數為14名成員。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "於委員會的任何會議上，會議法定人數為14名成員。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s7",
+   "num": "7",
+   "heading": "供款人",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s7",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "1A",
+    "2",
+    "2A...2B",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "paragraph_count": 8,
+   "text": "7.供款人(1)就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 —— (a)以臨時性質僱用的任何教員；(b) 按適用於非合格教員的薪級表支薪的任何教員︰ 但任何該等教員可選擇向基金供款； (c) 非因向補助學校公積金供款而是在供款無間年資期的任何教員︰ 但任何該等教員可選擇向基金供款； (d) 首次受聘於津貼學校時已年逾55歲的任何教員︰ 但 —— (i)本段條文不適用於在首次受聘於津貼學校時因向補助學校公積金供款而是在供款無間年資期的教員；及 (ii)在首次受聘於津貼學校時是在供款無間年資期的任何教員，而其原因並非為向補助學校公積金供款者，可選擇向基金供款； (e) 本身為修道會、女修道院或傳道團體成員的任何教員︰ 但任何該等教員可選擇向基金供款； (f) 以非全職性質受僱的任何教員︰ 但如經常任秘書長批准，任何該等教員可選擇向基金供款。 (1A)(2)依據第(1)款條文作出的選擇可於任何時間作出，但所作的選擇 —— (a)不得撤回；及(b)除在下述情況外，無追溯效力 ——(i)追溯至首次受聘於任何津貼學校之日；或(ii)追溯3個月，兩者以較短的期間為準。(2A)-(2B)(3)就第(1)款而言，如對某教員是否以臨時性質受僱有疑問，須由常任秘書長決定，而其所作的決定即屬最終決定。 (4)凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可在第7A條的規限下向基金供款。 (5)受僱於任何直資學校的供款人可在該學校成為直資學校後的5年內隨時選擇不向基金供款。 (6)受僱於任何直資學校的供款人如已根據第(5)款作出選擇，則不得在受僱於該學校時向基金供款。",
+   "full_text": "7.供款人(1)就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 —— (1976年第88號法律公告；1982年第240號法律公告；1982年第304號法律公告；1995年第260號法律公告；1996年第163號法律公告)(a)以臨時性質僱用的任何教員；(b) 按適用於非合格教員的薪級表支薪的任何教員︰ 但任何該等教員可選擇向基金供款； (c) 非因向補助學校公積金供款而是在供款無間年資期的任何教員︰ 但任何該等教員可選擇向基金供款； (d) 首次受聘於津貼學校時已年逾55歲的任何教員︰ (1996年第163號法律公告) 但 —— (i)本段條文不適用於在首次受聘於津貼學校時因向補助學校公積金供款而是在供款無間年資期的教員；及 (ii)在首次受聘於津貼學校時是在供款無間年資期的任何教員，而其原因並非為向補助學校公積金供款者，可選擇向基金供款； (e) 本身為修道會、女修道院或傳道團體成員的任何教員︰ 但任何該等教員可選擇向基金供款； (f) 以非全職性質受僱的任何教員︰ 但如經常任秘書長批准，任何該等教員可選擇向基金供款。 (2003年第3號第17條) (1A)(由1996年第163號法律公告廢除)(2)依據第(1)款條文作出的選擇可於任何時間作出，但所作的選擇 —— (1982年第240號法律公告；1996年第163號法律公告)(a)不得撤回；及(b)除在下述情況外，無追溯效力 ——(i)追溯至首次受聘於任何津貼學校之日；或(ii)追溯3個月，兩者以較短的期間為準。(2A)-(2B)(由1996年第163號法律公告廢除)(3)就第(1)款而言，如對某教員是否以臨時性質受僱有疑問，須由常任秘書長決定，而其所作的決定即屬最終決定。 (2003年第3號第17條)(4)凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可在第7A條的規限下向基金供款。 (2000年第79號法律公告)(5)受僱於任何直資學校的供款人可在該學校成為直資學校後的5年內隨時選擇不向基金供款。 (2000年第79號法律公告)(6)受僱於任何直資學校的供款人如已根據第(5)款作出選擇，則不得在受僱於該學校時向基金供款。 (2000年第79號法律公告)",
+   "notes": [
+    "(1976年第88號法律公告；1982年第240號法律公告；1982年第304號法律公告；1995年第260號法律公告；1996年第163號法律公告)",
+    "(1996年第163號法律公告)",
+    "(2003年第3號第17條)",
+    "(由1996年第163號法律公告廢除)",
+    "(1982年第240號法律公告；1996年第163號法律公告)",
+    "(由1996年第163號法律公告廢除)",
+    "(2003年第3號第17條)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s8",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s8",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1982年第304號法律公告；",
+     "href": "/hk/1982/ln304",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就津貼則例或中學、小學或特殊學校資助則例而言，獲批准的每名教員並受僱於津貼學校者(包括在試用期的任何該等教員)，須按第8條所訂定的形式向基金供款，但以下的人除外 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "首次受聘於津貼學校時已年逾55歲的任何教員︰",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "但如經常任秘書長批准，任何該等教員可選擇向基金供款。",
+     "in_source_note": true,
+     "block_kind": "proviso"
+    },
+    {
+     "text": "1996年第163號法律公告廢除)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "依據第(1)款條文作出的選擇可於任何時間作出，但所作的選擇 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "依據第(1)款條文作出的選擇可於任何時間作出，但所作的選擇 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1996年第163號法律公告廢除)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就第(1)款而言，如對某教員是否以臨時性質受僱有疑問，須由常任秘書長決定，而其所作的決定即屬最終決定。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第7A條的規限下向基金供款。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s7A",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s7A",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可在第7A條的規限下向基金供款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可在第7A條的規限下向基金供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於任何直資學校的供款人可在該學校成為直資學校後的5年內隨時選擇不向基金供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於任何直資學校的供款人如已根據第(5)款作出選擇，則不得在受僱於該學校時向基金供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s7A",
+   "num": "7A",
+   "heading": "有關津貼學校轉為直資學校的特別安排",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s7A",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 2,
+   "text": "7A.有關津貼學校轉為直資學校的特別安排(1)凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可選擇 ——(a)按照第13條將其帳目終結，並按照第14條收取付款；或(b)在該學校成為直資學校後最多5年內，繼續按照本規則向基金供款。(2)供款人如已根據第(1)(a)款作出選擇，則不得在受僱於該直資學校時向基金供款。",
+   "full_text": "7A.有關津貼學校轉為直資學校的特別安排(1)凡任何津貼學校成為直資學校而不再是津貼學校，受僱於該津貼學校的供款人如開始在該直資學校受僱為教員，則可選擇 ——(a)按照第13條將其帳目終結，並按照第14條收取付款；或(b)在該學校成為直資學校後最多5年內，繼續按照本規則向基金供款。(2)供款人如已根據第(1)(a)款作出選擇，則不得在受僱於該直資學校時向基金供款。(2000年第79號法律公告)",
+   "notes": [
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第13條將其帳目終結，並按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "按照第13條將其帳目終結，並按照第14條收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條收取付款；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "按照第13條將其帳目終結，並按照第14條收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(a)款作出選擇，則不得在受僱於該直資學校時向基金供款。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "供款人如已根據第(1)(a)款作出選擇，則不得在受僱於該直資學校時向基金供款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s8",
+   "num": "8",
+   "heading": "供款",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s8",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "1A",
+    "2",
+    "2A",
+    "3",
+    "4",
+    "5"
+   ],
+   "paragraph_count": 4,
+   "text": "8.供款(1)受僱於津貼學校的供款人向基金供款的比率，須為供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的百分之五，而除非經常任秘書長同意，否則供款人只須就領取底薪的期間付給供款。 (1A)受僱於直資學校的供款人向基金供款的比率，須為供款人僱傭合約所訂薪金的百分之五，而除非經常任秘書長同意，否則供款人只須就領取該薪金的期間付給供款。 (2)除第(2A)款另有規定外，管理當局須按月從供款人的薪金中扣除供款，並在其後7天內將扣除款額付給司庫。 (2A)凡根據第7(2A)或(2B)條作出具追溯效力的基金供款選擇，供款人就追溯期而付給的供款須按常任秘書長所決定的分期付款額由管理當局按月從供款人的薪金中扣除，管理當局並須在其後7天內將扣除款額付給司庫。 (3)每間學校的管理當局均有職責為其校內受僱的每名供款人備存個別的帳目，而每個該等帳目須指明 —— (a)已付入該帳目的所有供款；(b)政府根據第9條給予該帳目的所有贈款； (ba)該學校根據第9A條給予該帳目的所有贈款(如適用的話)；及 (c)由司庫不時傳達給管理當局的其他貸方帳目。(4)由管理當局備存的每個供款人帳目的總數須每年與司庫對帳。(5)在向管理當局申請後，供款人有權在任何合理時間查閱該供款人名下的帳目。",
+   "full_text": "8.供款(1)受僱於津貼學校的供款人向基金供款的比率，須為供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的百分之五，而除非經常任秘書長同意，否則供款人只須就領取底薪的期間付給供款。 (1976年第88號法律公告；2000年第79號法律公告；2003年第3號第17條)(1A)受僱於直資學校的供款人向基金供款的比率，須為供款人僱傭合約所訂薪金的百分之五，而除非經常任秘書長同意，否則供款人只須就領取該薪金的期間付給供款。 (2000年第79號法律公告；2003年第3號第17條)(2)除第(2A)款另有規定外，管理當局須按月從供款人的薪金中扣除供款，並在其後7天內將扣除款額付給司庫。 (1982年第240號法律公告)(2A)凡根據第7(2A)或(2B)條作出具追溯效力的基金供款選擇，供款人就追溯期而付給的供款須按常任秘書長所決定的分期付款額由管理當局按月從供款人的薪金中扣除，管理當局並須在其後7天內將扣除款額付給司庫。 (1982年第240號法律公告；2003年第3號第17條)(3)每間學校的管理當局均有職責為其校內受僱的每名供款人備存個別的帳目，而每個該等帳目須指明 —— (2000年第79號法律公告；2004年第27號第70條)(a)已付入該帳目的所有供款；(b)政府根據第9條給予該帳目的所有贈款； (2000年第79號法律公告)(ba)該學校根據第9A條給予該帳目的所有贈款(如適用的話)；及 (2000年第79號法律公告)(c)由司庫不時傳達給管理當局的其他貸方帳目。(4)由管理當局備存的每個供款人帳目的總數須每年與司庫對帳。(5)在向管理當局申請後，供款人有權在任何合理時間查閱該供款人名下的帳目。(2004年第27號第70條)",
+   "notes": [
+    "(1976年第88號法律公告；2000年第79號法律公告；2003年第3號第17條)",
+    "(2000年第79號法律公告；2003年第3號第17條)",
+    "(1982年第240號法律公告)",
+    "(1982年第240號法律公告；2003年第3號第17條)",
+    "(2000年第79號法律公告；2004年第27號第70條)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(2004年第27號第70條)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1976年第88號法律公告；",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於津貼學校的供款人向基金供款的比率，須為供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的百分之五，而除非經常任秘書長同意，否則供款人只須就領取底薪的期間付給供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於津貼學校的供款人向基金供款的比率，須為供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的百分之五，而除非經常任秘書長同意，否則供款人只須就領取底薪的期間付給供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於津貼學校的供款人向基金供款的比率，須為供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的百分之五，而除非經常任秘書長同意，否則供款人只須就領取底薪的期間付給供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於直資學校的供款人向基金供款的比率，須為供款人僱傭合約所訂薪金的百分之五，而除非經常任秘書長同意，否則供款人只須就領取該薪金的期間付給供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於直資學校的供款人向基金供款的比率，須為供款人僱傭合約所訂薪金的百分之五，而除非經常任秘書長同意，否則供款人只須就領取該薪金的期間付給供款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2A)款另有規定外，管理當局須按月從供款人的薪金中扣除供款，並在其後7天內將扣除款額付給司庫。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡根據第7(2A)或(2B)條作出具追溯效力的基金供款選擇，供款人就追溯期而付給的供款須按常任秘書長所決定的分期付款額由管理當局按月從供款人的薪金中扣除，管理當局並須在其後7天內將扣除款額付給司庫。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡根據第7(2A)或(2B)條作出具追溯效力的基金供款選擇，供款人就追溯期而付給的供款須按常任秘書長所決定的分期付款額由管理當局按月從供款人的薪金中扣除，管理當局並須在其後7天內將扣除款額付給司庫。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "每間學校的管理當局均有職責為其校內受僱的每名供款人備存個別的帳目，而每個該等帳目須指明 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2004年第27號第70條)",
+     "href": "/hk/2004/27",
+     "kind": "ordinance_ref",
+     "target_cap": "2004/27",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "每間學校的管理當局均有職責為其校內受僱的每名供款人備存個別的帳目，而每個該等帳目須指明 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第9條給予該帳目的所有贈款；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s9",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s9",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府根據第9條給予該帳目的所有贈款；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府根據第9條給予該帳目的所有贈款；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第9A條給予該帳目的所有贈款(如適用的話)；及",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s9A",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s9A",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "該學校根據第9A條給予該帳目的所有贈款(如適用的話)；及",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "該學校根據第9A條給予該帳目的所有贈款(如適用的話)；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2004年第27號第70條)",
+     "href": "/hk/2004/27",
+     "kind": "ordinance_ref",
+     "target_cap": "2004/27",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s9",
+   "num": "9",
+   "heading": "政府贈款",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s9",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "paragraph_count": 3,
+   "text": "9.政府贈款(1)政府須就每名受僱於津貼學校的供款人的每筆供款，相應將一筆在本規則內稱為政府贈款的款項付入基金。 (2)政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 —— (a)如其供款無間年資少於10年，為百分之五；(b)如其供款無間年資足10年但未足15年，則為百分之十；(c)如其供款無間年資足15年，則為百分之十五。(3)就某名供款人而付給的政府贈款須隨即由管理當局及司庫記入供款人的貸方帳目。 (4)(5)任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。(6)在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。 (7)任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+   "full_text": "9.政府贈款(1)政府須就每名受僱於津貼學校的供款人的每筆供款，相應將一筆在本規則內稱為政府贈款的款項付入基金。 (2000年第79號法律公告)(2)政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 —— (2000年第79號法律公告；2003年第3號第17條)(a)如其供款無間年資少於10年，為百分之五；(b)如其供款無間年資足10年但未足15年，則為百分之十；(c)如其供款無間年資足15年，則為百分之十五。(3)就某名供款人而付給的政府贈款須隨即由管理當局及司庫記入供款人的貸方帳目。 (2004年第27號第70條)(4)(由2000年第79號法律公告廢除)(5)任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。(6)在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。 (1985年第88號法律公告；2003年第3號第17條)(7)任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。 (1990年第270號法律公告；2000年第79號法律公告)(1982年第240號法律公告) 編輯附註： * 生效日期：1982年6月24日。 # 生效日期：1985年4月12日。",
+   "notes": [
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告；2003年第3號第17條)",
+    "(2004年第27號第70條)",
+    "(由2000年第79號法律公告廢除)",
+    "(1985年第88號法律公告；2003年第3號第17條)",
+    "(1990年第270號法律公告；2000年第79號法律公告)",
+    "(1982年第240號法律公告)",
+    "編輯附註： * 生效日期：1982年6月24日。 # 生效日期：1985年4月12日。"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府須就每名受僱於津貼學校的供款人的每筆供款，相應將一筆在本規則內稱為政府贈款的款項付入基金。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s8",
+     "target_subref": "(2A)",
+     "targets": [
+      {
+       "section": "s8",
+       "subref": "(2A)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2004年第27號第70條)",
+     "href": "/hk/2004/27",
+     "kind": "ordinance_ref",
+     "target_cap": "2004/27",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就某名供款人而付給的政府贈款須隨即由管理當局及司庫記入供款人的貸方帳目。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告廢除)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "Rules 1982) (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Rules 1982) (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人如在1980年9月1日至緊接《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)生效日期*前為止期間內任何時間供款，政府須就該人的供款而付入基金一筆款項，數額須為政府根據當時施行的本條條文而須就該期間內該等供款付入基金的贈款總額，減去假若《1982年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1982) (1982年第240號法律公告)在該期間已生效，則原應根據本條就該等供款而付給的贈款總額後得出之數；而為每名供款人就該段期間備存的帳目，須按供款人在該段期間的每筆供款作相應調整及記入其貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Rules 1985) (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1985年第88號法律公告)生效日期",
+     "href": "/hk/1985/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1985年第88號法律公告；",
+     "href": "/hk/1985/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在政府須付給贈款的任何月份中，供款人其後在《1985年津貼學校公積金(修訂)規則》(Subsidized Schools Provident Fund (Amendment) Rules 1985) (1985年第88號法律公告)生效日期#後，獲增加底薪，或獲增加常任秘書長為施行本條而批准的津貼，或獲授予此類津貼，則政府須將另一筆贈款付入基金，使該月份的政府贈款增加至假若已將上述薪津考慮在內，政府最初便須付給的款額。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13條(或看來是按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13條)終結，而該供款人已按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條(或看來是按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1990年第270號法律公告；",
+     "href": "/hk/1990/ln270",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人(不論是否受僱於津貼學校)的帳目如按照第13條(或看來是按照第13條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算政府根據本條須就此類再度開始受僱情形而付給的贈款額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s9A",
+   "num": "9A",
+   "heading": "直資學校贈款",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s9A",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3"
+   ],
+   "paragraph_count": 3,
+   "text": "9A.直資學校贈款(1)任何直資學校須就每名受僱於該學校的供款人的每筆供款，相應將一筆在本規則內稱為直資學校贈款的款項付入基金。(2)直資學校贈款須於每月在受僱於直資學校的供款人到期供款時付入基金，款額相等於供款人僱傭合約所訂薪金的下述百分率 ——(a)如其供款無間年資不足10年，則為百分之五；(b)如其供款無間年資足10年但不足15年，則為百分之十；(c)如其供款無間年資足15年，則為百分之十五。(3)就某名供款人而付給的直資學校贈款須隨即由司庫及有關的直資學校的管理當局記入供款人的貸方帳目。",
+   "full_text": "9A.直資學校贈款(1)任何直資學校須就每名受僱於該學校的供款人的每筆供款，相應將一筆在本規則內稱為直資學校贈款的款項付入基金。(2)直資學校贈款須於每月在受僱於直資學校的供款人到期供款時付入基金，款額相等於供款人僱傭合約所訂薪金的下述百分率 ——(a)如其供款無間年資不足10年，則為百分之五；(b)如其供款無間年資足10年但不足15年，則為百分之十；(c)如其供款無間年資足15年，則為百分之十五。(3)就某名供款人而付給的直資學校贈款須隨即由司庫及有關的直資學校的管理當局記入供款人的貸方帳目。 (2004年第27號第70條)(2000年第79號法律公告)",
+   "notes": [
+    "(2004年第27號第70條)",
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2004年第27號第70條)",
+     "href": "/hk/2004/27",
+     "kind": "ordinance_ref",
+     "target_cap": "2004/27",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就某名供款人而付給的直資學校贈款須隨即由司庫及有關的直資學校的管理當局記入供款人的貸方帳目。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s10",
+   "num": "10",
+   "heading": "投資",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s10",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 2,
+   "text": "10.投資委員會認為超出基金正常現金需求的所有盈餘，可在委員會的指示下由以下人士作出投資或存款 ——(a)司庫；或(b)委員會經財政司司長批准後委任的任何投資經理，方式或方法須按財政司司長不時就該目的而批准者而定，包括可訂立的任何合約、協議、財務交易或安排的形式，而從上述的投資中所得的任何股息、利息、收益或虧損，須記入基金的貸方帳目或其借方帳目。",
+   "full_text": "10.投資委員會認為超出基金正常現金需求的所有盈餘，可在委員會的指示下由以下人士作出投資或存款 ——(a)司庫；或(b)委員會經財政司司長批准後委任的任何投資經理，方式或方法須按財政司司長不時就該目的而批准者而定，包括可訂立的任何合約、協議、財務交易或安排的形式，而從上述的投資中所得的任何股息、利息、收益或虧損，須記入基金的貸方帳目或其借方帳目。(1987年第11號法律公告；1996年第163號法律公告；1997年第362號法律公告)",
+   "notes": [
+    "(1987年第11號法律公告；1996年第163號法律公告；1997年第362號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1987年第11號法律公告；",
+     "href": "/hk/1987/ln11",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1996年第163號法律公告；",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1997年第362號法律公告)",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "num": "11",
+   "heading": "儲備金",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s11",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "paragraph_count": 4,
+   "text": "11.儲備金(1)現設立一個儲備金，並須 ——(a)將以下各項每年記入其貸方帳目 ——(i)當年內因任何投資的出售或到期而變現的得益中超出該等投資在上述出售或到期的時間於基金帳目結轉的價值的得益； (ii)列入任何供款人貸方帳目的政府贈款及直資學校贈款(如有的話)淨額，包括從該贈款賺得的股息，而根據第13條，該贈款是無須付給供款人者； (iii)得自投資及存款的收入中，委員會認為適合的部分；及(iv)以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何收益；及 (b)將以下各項每年記入其借方帳目 ——(i)當年內因任何投資的出售或到期而招致的虧損，此等虧損是考慮到該等投資在上述出售或到期的時間於基金帳目結轉的價值而得出；(ii)因行政長官在特別情況下以書面授權或指示而使基金招致的開支或虧損；及 (iii)以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何虧損。 (2)凡於任何一年，如在第(1)(a)款所指明的所有項目記入貸方帳目後，儲備金的貸方餘額少於第(1)(b)款所指明的所有借方帳目總和，則須將一筆代表該差額的款額，記入收支帳目中的借方，並記入儲備金的貸方帳目。(3)凡於任何一年，如在第(1)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金有貸方餘額，則須將根據第12(1)條保證給予的百分之五股息所需的款項，記入儲備金的借方帳目及記入收支帳目中的貸方。(4)凡於任何一年，如在第(1)及(3)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金的貸方餘額超出以下兩數的總和，即相等於所有供款人帳目在8月31日的貸方餘額的百分之五之數加上根據第12(2)條作出的政府貸款的未償還之數的總數額，則任何該等超出額，可由委員會酌情決定而根據第12(5)條記入供款人帳目的貸方。(5)凡於任何一年，財政司司長根據第12(4)條決定，根據第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 —— (a)如儲備金的貸方餘額超出須償還的貸款額，則該貸款額須記入儲備金的借方帳目及記入股息不敷帳目中的貸方；及(b)如儲備金的貸方餘額少於須償還的貸款額，則須將一筆代表該差額的款額，記入收支帳目中的借方及記入儲備金的貸方帳目。(6)在本條及第12條中，收支帳目 (income and expenditure account)指為接受與基金的運作有關而得到的收入及非資本性質的其他收入的貸方入帳，及為接受與基金的運作有關而出現的非資本性質的開支的借方入帳，以及為釐定基金的運作而致的盈餘或逆差而維持的帳目。",
+   "full_text": "11.儲備金(1)現設立一個儲備金，並須 ——(a)將以下各項每年記入其貸方帳目 ——(i)當年內因任何投資的出售或到期而變現的得益中超出該等投資在上述出售或到期的時間於基金帳目結轉的價值的得益； (1996年第163號法律公告)(ii)列入任何供款人貸方帳目的政府贈款及直資學校贈款(如有的話)淨額，包括從該贈款賺得的股息，而根據第13條，該贈款是無須付給供款人者； (1996年第163號法律公告；2000年第79號法律公告)(iii)得自投資及存款的收入中，委員會認為適合的部分；及(iv)以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何收益；及 (1996年第163號法律公告)(b)將以下各項每年記入其借方帳目 ——(i)當年內因任何投資的出售或到期而招致的虧損，此等虧損是考慮到該等投資在上述出售或到期的時間於基金帳目結轉的價值而得出；(ii)因行政長官在特別情況下以書面授權或指示而使基金招致的開支或虧損；及 (1996年第163號法律公告；2000年第55號第3條)(iii)以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何虧損。 (1996年第163號法律公告)(2)凡於任何一年，如在第(1)(a)款所指明的所有項目記入貸方帳目後，儲備金的貸方餘額少於第(1)(b)款所指明的所有借方帳目總和，則須將一筆代表該差額的款額，記入收支帳目中的借方，並記入儲備金的貸方帳目。(3)凡於任何一年，如在第(1)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金有貸方餘額，則須將根據第12(1)條保證給予的百分之五股息所需的款項，記入儲備金的借方帳目及記入收支帳目中的貸方。(4)凡於任何一年，如在第(1)及(3)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金的貸方餘額超出以下兩數的總和，即相等於所有供款人帳目在8月31日的貸方餘額的百分之五之數加上根據第12(2)條作出的政府貸款的未償還之數的總數額，則任何該等超出額，可由委員會酌情決定而根據第12(5)條記入供款人帳目的貸方。(5)凡於任何一年，財政司司長根據第12(4)條決定，根據第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 —— (1997年第362號法律公告)(a)如儲備金的貸方餘額超出須償還的貸款額，則該貸款額須記入儲備金的借方帳目及記入股息不敷帳目中的貸方；及(b)如儲備金的貸方餘額少於須償還的貸款額，則須將一筆代表該差額的款額，記入收支帳目中的借方及記入儲備金的貸方帳目。(6)在本條及第12條中，收支帳目 (income and expenditure account)指為接受與基金的運作有關而得到的收入及非資本性質的其他收入的貸方入帳，及為接受與基金的運作有關而出現的非資本性質的開支的借方入帳，以及為釐定基金的運作而致的盈餘或逆差而維持的帳目。(1982年第240號法律公告)",
+   "notes": [
+    "(1996年第163號法律公告)",
+    "(1996年第163號法律公告；2000年第79號法律公告)",
+    "(1996年第163號法律公告)",
+    "(1996年第163號法律公告；2000年第55號第3條)",
+    "(1996年第163號法律公告)",
+    "(1997年第362號法律公告)",
+    "(1982年第240號法律公告)"
+   ],
+   "defs": [
+    {
+     "term": "收支帳目 (",
+     "term_en": "income and expenditure account)指為接受與基金的運作有關而得到的收入及非資本性質的其他收入的貸方入帳，及為接受與基金的運作有關而出現的非資本性質的開支的借方入帳，以及為釐定基金的運作而致的盈餘或逆差而維持的帳目。",
+     "name": "收支帳目",
+     "text": "在本條及第12條中，收支帳目 (income and expenditure account)指為接受與基金的運作有關而得到的收入及非資本性質的其他收入的貸方入帳，及為接受與基金的運作有關而出現的非資本性質的開支的借方入帳，以及為釐定基金的運作而致的盈餘或逆差而維持的帳目。"
+    }
+   ],
+   "refs": [
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "當年內因任何投資的出售或到期而變現的得益中超出該等投資在上述出售或到期的時間於基金帳目結轉的價值的得益；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13條，該贈款是無須付給供款人者；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "列入任何供款人貸方帳目的政府贈款及直資學校贈款(如有的話)淨額，包括從該贈款賺得的股息，而根據第13條，該贈款是無須付給供款人者；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1996年第163號法律公告；",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "列入任何供款人貸方帳目的政府贈款及直資學校贈款(如有的話)淨額，包括從該贈款賺得的股息，而根據第13條，該贈款是無須付給供款人者；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "列入任何供款人貸方帳目的政府贈款及直資學校贈款(如有的話)淨額，包括從該贈款賺得的股息，而根據第13條，該贈款是無須付給供款人者；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何收益；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1996年第163號法律公告；",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "因行政長官在特別情況下以書面授權或指示而使基金招致的開支或虧損；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第55號第3條)",
+     "href": "/hk/2000/55",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/55",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "因行政長官在特別情況下以書面授權或指示而使基金招致的開支或虧損；及",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1996年第163號法律公告)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "以任何一年的8月31日的狀況為準的因基金投資的重新估值所致的任何虧損。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(a)款所指明的所有項目記入貸方帳目後，儲備金的貸方餘額少於第",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，如在第(1)(a)款所指明的所有項目記入貸方帳目後，儲備金的貸方餘額少於第(1)(b)款所指明的所有借方帳目總和，則須將一筆代表該差額的款額，記入收支帳目中的借方，並記入儲備金的貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(b)款所指明的所有借方帳目總和，則須將一筆代表該差額的款額，記入收支帳目中的借方，並記入儲備金的貸方帳目。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，如在第(1)(a)款所指明的所有項目記入貸方帳目後，儲備金的貸方餘額少於第(1)(b)款所指明的所有借方帳目總和，則須將一筆代表該差額的款額，記入收支帳目中的借方，並記入儲備金的貸方帳目。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12(1)條保證給予的百分之五股息所需的款項，記入儲備金的借方帳目及記入收支帳目中的貸方。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": "(1)",
+     "targets": [
+      {
+       "section": "s12",
+       "subref": "(1)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，如在第(1)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金有貸方餘額，則須將根據第12(1)條保證給予的百分之五股息所需的款項，記入儲備金的借方帳目及記入收支帳目中的貸方。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12(2)條作出的政府貸款的未償還之數的總數額，則任何該等超出額，可由委員會酌情決定而根據",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": "(2)",
+     "targets": [
+      {
+       "section": "s12",
+       "subref": "(2)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，如在第(1)及(3)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金的貸方餘額超出以下兩數的總和，即相等於所有供款人帳目在8月31日的貸方餘額的百分之五之數加上根據第12(2)條作出的政府貸款的未償還之數的總數額，則任何該等超出額，可由委員會酌情決定而根據第12(5)條記入供款人帳目的貸方。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12(5)條記入供款人帳目的貸方。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": "(5)",
+     "targets": [
+      {
+       "section": "s12",
+       "subref": "(5)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，如在第(1)及(3)款所指明的所有項目記入貸方帳目及借方帳目後，儲備金的貸方餘額超出以下兩數的總和，即相等於所有供款人帳目在8月31日的貸方餘額的百分之五之數加上根據第12(2)條作出的政府貸款的未償還之數的總數額，則任何該等超出額，可由委員會酌情決定而根據第12(5)條記入供款人帳目的貸方。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12(4)條決定，根據",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": "(4)",
+     "targets": [
+      {
+       "section": "s12",
+       "subref": "(4)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，財政司司長根據第12(4)條決定，根據第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": "(2)",
+     "targets": [
+      {
+       "section": "s12",
+       "subref": "(2)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，財政司司長根據第12(4)條決定，根據第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1997年第362號法律公告)",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡於任何一年，財政司司長根據第12(4)條決定，根據第12(2)條作出的任何一宗政府貸款須予全部或局部償還，則 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第12條中，",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在本條及第12條中，收支帳目 (income and expenditure account)指為接受與基金的運作有關而得到的收入及非資本性質的其他收入的貸方入帳，及為接受與基金的運作有關而出現的非資本性質的開支的借方入帳，以及為釐定基金的運作而致的盈餘或逆差而維持的帳目。",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "1982年第240號法律公告)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "num": "12",
+   "heading": "記入供款人帳目中的貸方",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s12",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "paragraph_count": 4,
+   "text": "12.記入供款人帳目中的貸方(1)在委員會每次的週年大會上，委員會須宣布在每名供款人的帳目中的貸方，記入該帳目在該大會前最後一個8月31日結存的百分之五的款額，即以下所稱的保證股息，而該款額是從以下各項的總和撥付 ——(a)在準備支付任何開支及準備支付根據第11(1)(a)(iii)條記入儲備金貸方帳目的款項(如有的話)後的基金收入；(b)根據第11(2)條記入收支帳目中借方的任何款額；(c)根據第11(3)條記入收支帳目中貸方的任何款額；(d)記入收支帳目中貸方的任何款額，即轉入股息不敷帳目中借方的款額，亦即保證股息結存後未能以收支帳目支付的不敷之數而由政府根據第(2)款以貸款形式承擔的款額。(2)如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。 (3)根據第(2)款作出的政府貸款並不向基金計算利息，而是作為儲備金的一項押記。(4)根據第(2)款作出的政府貸款須按財政司司長決定的時間及分期付款額從基金撥款清還。 (5)除第(6)款另有規定外，委員會經行政長官批准後，可在其週年大會宣布給予附加股息，按每名供款人的帳目在該大會前最後一個8月31日的結存的某個百分率計算，記入該供款人帳目的貸方，而款項則由第11(4)條所述的超出額撥付。 (6)如有根據第(2)款作出的任何政府貸款尚未清還，則不得宣布給予附加股息。(7)在本條中，股息不敷帳目 (dividend deficiency account)指保證股息結存後未能以收支帳目支付的不敷之數，且記入儲備金借方的帳目。",
+   "full_text": "12.記入供款人帳目中的貸方(1)在委員會每次的週年大會上，委員會須宣布在每名供款人的帳目中的貸方，記入該帳目在該大會前最後一個8月31日結存的百分之五的款額，即以下所稱的保證股息，而該款額是從以下各項的總和撥付 ——(a)在準備支付任何開支及準備支付根據第11(1)(a)(iii)條記入儲備金貸方帳目的款項(如有的話)後的基金收入；(b)根據第11(2)條記入收支帳目中借方的任何款額；(c)根據第11(3)條記入收支帳目中貸方的任何款額；(d)記入收支帳目中貸方的任何款額，即轉入股息不敷帳目中借方的款額，亦即保證股息結存後未能以收支帳目支付的不敷之數而由政府根據第(2)款以貸款形式承擔的款額。(2)如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。 (1997年第362號法律公告)(3)根據第(2)款作出的政府貸款並不向基金計算利息，而是作為儲備金的一項押記。(4)根據第(2)款作出的政府貸款須按財政司司長決定的時間及分期付款額從基金撥款清還。 (1997年第362號法律公告)(5)除第(6)款另有規定外，委員會經行政長官批准後，可在其週年大會宣布給予附加股息，按每名供款人的帳目在該大會前最後一個8月31日的結存的某個百分率計算，記入該供款人帳目的貸方，而款項則由第11(4)條所述的超出額撥付。 (2000年第55號第3條)(6)如有根據第(2)款作出的任何政府貸款尚未清還，則不得宣布給予附加股息。(7)在本條中，股息不敷帳目 (dividend deficiency account)指保證股息結存後未能以收支帳目支付的不敷之數，且記入儲備金借方的帳目。(1982年第240號法律公告)",
+   "notes": [
+    "(1997年第362號法律公告)",
+    "(1997年第362號法律公告)",
+    "(2000年第55號第3條)",
+    "(1982年第240號法律公告)"
+   ],
+   "defs": [
+    {
+     "term": "股息不敷帳目 (",
+     "term_en": "dividend deficiency account)指保證股息結存後未能以收支帳目支付的不敷之數，且記入儲備金借方的帳目。",
+     "name": "股息不敷帳目",
+     "text": "在本條中，股息不敷帳目 (dividend deficiency account)指保證股息結存後未能以收支帳目支付的不敷之數，且記入儲備金借方的帳目。"
+    }
+   ],
+   "refs": [
+    {
+     "text": "第11(1)(a)(iii)條記入儲備金貸方帳目的款項(如有的話)後的基金收入；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(1)(a)(iii)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(1)(a)(iii)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在準備支付任何開支及準備支付根據第11(1)(a)(iii)條記入儲備金貸方帳目的款項(如有的話)後的基金收入；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第11(2)條記入收支帳目中借方的任何款額；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(2)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(2)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "根據第11(2)條記入收支帳目中借方的任何款額；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第11(3)條記入收支帳目中貸方的任何款額；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(3)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(3)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "根據第11(3)條記入收支帳目中貸方的任何款額；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(a)、",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(b)及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第362號法律公告)",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如於任何一年，保證股息未能以第(1)(a)、(1)(b)及(1)(c)款下的款額支付，則財政司司長可指示由政府一般收入撥出一筆足以抵消第(1)(d)款所述的股息不敷帳目中借方的款項，付入基金，而在本規則中，該筆款項稱為政府貸款。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第362號法律公告)",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "根據第(2)款作出的政府貸款須按財政司司長決定的時間及分期付款額從基金撥款清還。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第11(4)條所述的超出額撥付。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(4)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(4)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(6)款另有規定外，委員會經行政長官批准後，可在其週年大會宣布給予附加股息，按每名供款人的帳目在該大會前最後一個8月31日的結存的某個百分率計算，記入該供款人帳目的貸方，而款項則由第11(4)條所述的超出額撥付。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第55號第3條)",
+     "href": "/hk/2000/55",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/55",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(6)款另有規定外，委員會經行政長官批准後，可在其週年大會宣布給予附加股息，按每名供款人的帳目在該大會前最後一個8月31日的結存的某個百分率計算，記入該供款人帳目的貸方，而款項則由第11(4)條所述的超出額撥付。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "num": "13",
+   "heading": "利益",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2025-05-01",
+   "temporalId": "s13",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "2A",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "paragraph_count": 26,
+   "text": "13.利益(1)每當任何供款人因以下任何理由而停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (a)供款人已有10年供款無間年資 ——(i)他被迫令退休、解僱、或終止合約(不論合約是否完成)，而並非因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約者；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，而並非為避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約以致自願退休、辭職、或終止合約者；(b)以健康欠佳為理由，該理由須經(如有關的供款人受僱於津貼學校)政府醫事委員會或(如有關的供款人受僱於直資學校)《醫生註冊條例》(第161章)第2條所指的註冊醫生證明為構成終止其僱用的合理理由； (c)(就津貼學校而言)有關的學校不再是津貼學校； (ca)(就直資學校而言)有關的學校不再是直資學校，但如該學校轉為津貼學校，則作別論； (d)去世，則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。 (2)在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人的供款無間年資足5年但未足10年，並因以下任何理由停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (a)他被迫令退休、解僱、或終止合約(不論合約是否完成)，而並非因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約者；或(b)他自願退休、辭職、或終止合約(不論合約是否完成)，而並非為避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約以致自願退休、辭職、或終止合約者，則除第(3)款及第15條另有規定外，其帳目即告終結，而該教員作為供款人按照第14條應獲付給的款額，須為一筆相等於截至他停止受僱之日為止所作供款及就該筆供款宣布的所有股息，另加相等於所有政府贈款、直資學校贈款(如有的話)及就該等贈款宣布的股息的總和的下述百分率 —— (i)如供款人的供款無間年資未足6年，則政府贈款為百分之五十；(ii)如供款人的供款無間年資足6年但未足7年，則為百分之六十；(iii)如供款人的供款無間年資足7年但未足8年，則為百分之七十；(iv)如供款人的供款無間年資足8年但未足9年，則為百分之八十；(v)如供款人的供款無間年資足9年但未足10年，則為百分之九十。 (2A) 在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人於以下情況停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。 (3)任何供款人如已停止根據第8條的規定供款，並提出申請，則除非 ——(a)供款人有10年供款無間年資並被迫令退休；或(b)屬第(2A)(b)款所適用的任何情況，否則常任秘書長可按其認為適當的條款及條件，指示繼續保留供款人的帳目，但在該情況下，依據本款而使供款人的帳目得以保留的期間，不得作為供款無間年資考慮。 (4)(5)(6)任何供款人的帳目如按照本條(或看來是按照本條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。 (7)(a)凡任何供款人被免職或其合約被終止(不論合約是否完成)，但其帳目仍按照本條(或看來是按照本條)繼續保留，而該供款人已按照《僱傭條例》(第57章)(《第57章》)收取遣散費或長期服務金(視屬何情況而定)，並再度開始受僱於任何津貼學校或補助學校，其間其教學服務並無中斷，或該項中斷已經常任秘書長批准，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。 (b)就上述再度開始受僱之前的期間而言，(a)段所提述的供款人帳目須視為已予終結，而除第(8)款另有規定外，於上述該供款人停止受僱之日該帳目的貸方餘額的款額(積金利益)，須付予該供款人。 (8)積金利益中既不可歸因於供款人的供款、亦不可歸因於已就上述供款所宣布的股息的部分(指明積金利益)，須在其可予扣除第(7)(a)款所述的遣散費或長期服務金的款額的範圍內 ——(a)除(b)段另有規定外——付予政府；或(b)如該遣散費或長期服務金由直資學校支付——付予該學校。 (9)為施行第(8)款，指明積金利益可予扣除遣散費或長期服務金的款額的範圍，按照《第57章》釐定。 (10)在將《第57章》就供款人的指明積金利益而應用於第(9)款所指的釐定時 ——(a)該利益須視為該供款人的僱主供款豁免職業退休計劃利益(《第57章》第2條所指者)；(b)該供款人須視為因為其僱傭合約的施行而有權獲付該利益；(c)在《第57章》第2(5)條的公式中，提述僱員的最終每月平均有關入息，須視為提述該供款人在緊接其上述停止受僱之日前12個月期間的每月平均薪金；及(d)《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。 (11)在第(10)(c)款中，提述供款人的薪金 ——(a)除(b)段另有規定外——即提述該供款人的底薪(包括經常任秘書長批准作為底薪的任可津貼)；或(b)在該供款人的有關僱傭屬受僱於直資學校的僱傭的範圍內——即提述該供款人的僱傭合約所訂薪金。 (12)如第(7)款所述的有關供款人停止受傭之日，是在《2022年僱傭及退休計劃法例(抵銷安排)(修訂)條例》(2022年第4號)開始實施的日期*(轉制日)之前，則在緊接轉制日之前有效的本條，繼續就該供款人具有效力，猶如該條例對本條的修訂不曾作出一樣。",
+   "full_text": "13.利益(1)每當任何供款人因以下任何理由而停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (2000年第79號法律公告)(a)供款人已有10年供款無間年資 ——(i)他被迫令退休、解僱、或終止合約(不論合約是否完成)，而並非因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約者；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，而並非為避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約以致自願退休、辭職、或終止合約者；(b)以健康欠佳為理由，該理由須經(如有關的供款人受僱於津貼學校)政府醫事委員會或(如有關的供款人受僱於直資學校)《醫生註冊條例》(第161章)第2條所指的註冊醫生證明為構成終止其僱用的合理理由； (2000年第79號法律公告)(c)(就津貼學校而言)有關的學校不再是津貼學校； (2000年第79號法律公告)(ca)(就直資學校而言)有關的學校不再是直資學校，但如該學校轉為津貼學校，則作別論； (2000年第79號法律公告)(d)去世，則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。 (1995年第260號法律公告；2000年第79號法律公告)(2)在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人的供款無間年資足5年但未足10年，並因以下任何理由停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (2000年第79號法律公告)(a)他被迫令退休、解僱、或終止合約(不論合約是否完成)，而並非因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約者；或(b)他自願退休、辭職、或終止合約(不論合約是否完成)，而並非為避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約以致自願退休、辭職、或終止合約者，則除第(3)款及第15條另有規定外，其帳目即告終結，而該教員作為供款人按照第14條應獲付給的款額，須為一筆相等於截至他停止受僱之日為止所作供款及就該筆供款宣布的所有股息，另加相等於所有政府贈款、直資學校贈款(如有的話)及就該等贈款宣布的股息的總和的下述百分率 —— (2000年第79號法律公告)(i)如供款人的供款無間年資未足6年，則政府贈款為百分之五十；(ii)如供款人的供款無間年資足6年但未足7年，則為百分之六十；(iii)如供款人的供款無間年資足7年但未足8年，則為百分之七十；(iv)如供款人的供款無間年資足8年但未足9年，則為百分之八十；(v)如供款人的供款無間年資足9年但未足10年，則為百分之九十。 (1982年第240號法律公告)(2A) 在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人於以下情況停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 —— (2000年第79號法律公告) (a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。 (1982年第240號法律公告；2000年第79號法律公告) (3)任何供款人如已停止根據第8條的規定供款，並提出申請，則除非 ——(a)供款人有10年供款無間年資並被迫令退休；或(b)屬第(2A)(b)款所適用的任何情況，否則常任秘書長可按其認為適當的條款及條件，指示繼續保留供款人的帳目，但在該情況下，依據本款而使供款人的帳目得以保留的期間，不得作為供款無間年資考慮。 (1982年第240號法律公告；2003年第3號第17條)(4)(由2000年第79號法律公告廢除)(5)(由1996年第163號法律公告廢除)(6)任何供款人的帳目如按照本條(或看來是按照本條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。 (1990年第270號法律公告)(7)(a)凡任何供款人被免職或其合約被終止(不論合約是否完成)，但其帳目仍按照本條(或看來是按照本條)繼續保留，而該供款人已按照《僱傭條例》(第57章)(《第57章》)收取遣散費或長期服務金(視屬何情況而定)，並再度開始受僱於任何津貼學校或補助學校，其間其教學服務並無中斷，或該項中斷已經常任秘書長批准，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。 (2003年第3號第17條)(b)就上述再度開始受僱之前的期間而言，(a)段所提述的供款人帳目須視為已予終結，而除第(8)款另有規定外，於上述該供款人停止受僱之日該帳目的貸方餘額的款額(積金利益)，須付予該供款人。 (1995年第260號法律公告；2022年第4號第25條)(8)積金利益中既不可歸因於供款人的供款、亦不可歸因於已就上述供款所宣布的股息的部分(指明積金利益)，須在其可予扣除第(7)(a)款所述的遣散費或長期服務金的款額的範圍內 ——(a)除(b)段另有規定外——付予政府；或(b)如該遣散費或長期服務金由直資學校支付——付予該學校。 (2022年第4號第25條)(9)為施行第(8)款，指明積金利益可予扣除遣散費或長期服務金的款額的範圍，按照《第57章》釐定。 (2022年第4號第25條)(10)在將《第57章》就供款人的指明積金利益而應用於第(9)款所指的釐定時 ——(a)該利益須視為該供款人的僱主供款豁免職業退休計劃利益(《第57章》第2條所指者)；(b)該供款人須視為因為其僱傭合約的施行而有權獲付該利益；(c)在《第57章》第2(5)條的公式中，提述僱員的最終每月平均有關入息，須視為提述該供款人在緊接其上述停止受僱之日前12個月期間的每月平均薪金；及(d)《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。 (2022年第4號第25條)(11)在第(10)(c)款中，提述供款人的薪金 ——(a)除(b)段另有規定外——即提述該供款人的底薪(包括經常任秘書長批准作為底薪的任可津貼)；或(b)在該供款人的有關僱傭屬受僱於直資學校的僱傭的範圍內——即提述該供款人的僱傭合約所訂薪金。 (2022年第4號第25條)(12)如第(7)款所述的有關供款人停止受傭之日，是在《2022年僱傭及退休計劃法例(抵銷安排)(修訂)條例》(2022年第4號)開始實施的日期*(轉制日)之前，則在緊接轉制日之前有效的本條，繼續就該供款人具有效力，猶如該條例對本條的修訂不曾作出一樣。 (2022年第4號第25條)(1976年第88號法律公告) 編輯附註： * 實施日期：2025年5月1日。",
+   "notes": [
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(1995年第260號法律公告；2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(2000年第79號法律公告)",
+    "(1982年第240號法律公告)",
+    "(2000年第79號法律公告)",
+    "(1982年第240號法律公告；2000年第79號法律公告)",
+    "(1982年第240號法律公告；2003年第3號第17條)",
+    "(由2000年第79號法律公告廢除)",
+    "(由1996年第163號法律公告廢除)",
+    "(1990年第270號法律公告)",
+    "(2003年第3號第17條)",
+    "(1995年第260號法律公告；2022年第4號第25條)",
+    "(2022年第4號第25條)",
+    "(2022年第4號第25條)",
+    "(2022年第4號第25條)",
+    "(2022年第4號第25條)",
+    "(2022年第4號第25條)",
+    "(1976年第88號法律公告)",
+    "編輯附註： * 實施日期：2025年5月1日。"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "每當任何供款人因以下任何理由而停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第161章)",
+     "href": "/hk/cap161",
+     "kind": "cap_ref",
+     "target_cap": "161",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "以健康欠佳為理由，該理由須經(如有關的供款人受僱於津貼學校)政府醫事委員會或(如有關的供款人受僱於直資學校)《醫生註冊條例》(第161章)第2條所指的註冊醫生證明為構成終止其僱用的合理理由；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第2條所指的註冊醫生證明為構成終止其僱用的合理理由；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s2",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s2",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "以健康欠佳為理由，該理由須經(如有關的供款人受僱於津貼學校)政府醫事委員會或(如有關的供款人受僱於直資學校)《醫生註冊條例》(第161章)第2條所指的註冊醫生證明為構成終止其僱用的合理理由；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "以健康欠佳為理由，該理由須經(如有關的供款人受僱於津貼學校)政府醫事委員會或(如有關的供款人受僱於直資學校)《醫生註冊條例》(第161章)第2條所指的註冊醫生證明為構成終止其僱用的合理理由；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(就津貼學校而言)有關的學校不再是津貼學校；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(就直資學校而言)有關的學校不再是直資學校，但如該學校轉為津貼學校，則作別論；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第7A、",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "13A及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "第14條支付給該供款人或其遺產代理人。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款、第7A、13A及15條另有規定外，其帳目即告終結，而在其停止僱用之日其帳目的貸方餘額的款額，包括所有政府贈款及直資學校贈款(如有的話)以及截至並包括該日的所有已宣布的股息，均須按照第14條支付給該供款人或其遺產代理人。",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人的供款無間年資足5年但未足10年，並因以下任何理由停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人的供款無間年資足5年但未足10年，並因以下任何理由停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人的供款無間年資足5年但未足10年，並因以下任何理由停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第15條另有規定外，其帳目即告終結，而該教員作為供款人按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s15",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s15",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款及第15條另有規定外，其帳目即告終結，而該教員作為供款人按照第14條應獲付給的款額，須為一筆相等於截至他停止受僱之日為止所作供款及就該筆供款宣布的所有股息，另加相等於所有政府贈款、直資學校贈款(如有的話)及就該等贈款宣布的股息的總和的下述百分率 ——",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "第14條應獲付給的款額，須為一筆相等於截至他停止受僱之日為止所作供款及就該筆供款宣布的所有股息，另加相等於所有政府贈款、直資學校贈款(如有的話)及就該等贈款宣布的股息的總和的下述百分率 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "則除第(3)款及第15條另有規定外，其帳目即告終結，而該教員作為供款人按照第14條應獲付給的款額，須為一筆相等於截至他停止受僱之日為止所作供款及就該筆供款宣布的所有股息，另加相等於所有政府贈款、直資學校贈款(如有的話)及就該等贈款宣布的股息的總和的下述百分率 ——",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1982年第240號法律公告)",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如供款人的供款無間年資足9年但未足10年，則為百分之九十。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人於以下情況停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人於以下情況停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在不影響第(1)(b)、(c)、(ca)及(d)款的原則下，每當任何供款人於以下情況停止受僱為津貼學校或直資學校(視屬何情況而定)教員時 ——",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s15",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s15",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條付給他。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(a)供款人已有未足5年供款無間年資；或 (b)因以下任何理由(不論供款無間年資的長短)，即 ——(i)因專業方面行為不當或因被定罪而被迫令退休、解僱、或終止合約(不論合約是否完成)；或(ii)他自願退休、辭職、或終止合約(不論合約是否完成)，以避免因專業方面行為不當或因被定罪而被迫令退休、解僱或終止合約， 則除第(3)款及第15條另有規定外，其帳目即告終結，而一筆相等於截至他停止受僱之日為止所作供款，另加就該筆供款宣布的股息，均須按照第14條付給他。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第8條的規定供款，並提出申請，則除非 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s8",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s8",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人如已停止根據第8條的規定供款，並提出申請，則除非 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "(2A)(b)款所適用的任何情況，",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "屬第(2A)(b)款所適用的任何情況，",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第79號法律公告廢除)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1996年第163號法律公告廢除)",
+     "href": "/hk/1996/ln163",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "第14條(或看來是按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照本條(或看來是按照本條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照本條(或看來是按照本條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1990年第270號法律公告)",
+     "href": "/hk/1990/ln270",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照本條(或看來是按照本條)終結，而該供款人已按照第14條(或看來是按照第14條)收取款額，並再度開始受僱於任何津貼學校，其間教學服務並無中斷，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章)(",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何供款人被免職或其合約被終止(不論合約是否完成)，但其帳目仍按照本條(或看來是按照本條)繼續保留，而該供款人已按照《僱傭條例》(第57章)(《第57章》)收取遣散費或長期服務金(視屬何情況而定)，並再度開始受僱於任何津貼學校或補助學校，其間其教學服務並無中斷，或該項中斷已經常任秘書長批准，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何供款人被免職或其合約被終止(不論合約是否完成)，但其帳目仍按照本條(或看來是按照本條)繼續保留，而該供款人已按照《僱傭條例》(第57章)(《第57章》)收取遣散費或長期服務金(視屬何情況而定)，並再度開始受僱於任何津貼學校或補助學校，其間其教學服務並無中斷，或該項中斷已經常任秘書長批准，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何供款人被免職或其合約被終止(不論合約是否完成)，但其帳目仍按照本條(或看來是按照本條)繼續保留，而該供款人已按照《僱傭條例》(第57章)(《第57章》)收取遣散費或長期服務金(視屬何情況而定)，並再度開始受僱於任何津貼學校或補助學校，其間其教學服務並無中斷，或該項中斷已經常任秘書長批准，則為計算根據本條須就此類再度開始受僱情形而付給的利益額時，不得將此類再度受僱前已完結的任何屬供款無間年資的期間考慮在內。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1995年第260號法律公告；",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就上述再度開始受僱之前的期間而言，(a)段所提述的供款人帳目須視為已予終結，而除第(8)款另有規定外，於上述該供款人停止受僱之日該帳目的貸方餘額的款額(積金利益)，須付予該供款人。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就上述再度開始受僱之前的期間而言，(a)段所提述的供款人帳目須視為已予終結，而除第(8)款另有規定外，於上述該供款人停止受僱之日該帳目的貸方餘額的款額(積金利益)，須付予該供款人。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(7)(a)款所述的遣散費或長期服務金的款額的範圍內 ——",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "積金利益中既不可歸因於供款人的供款、亦不可歸因於已就上述供款所宣布的股息的部分(指明積金利益)，須在其可予扣除第(7)(a)款所述的遣散費或長期服務金的款額的範圍內 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如該遣散費或長期服務金由直資學校支付——付予該學校。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》釐定。",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "為施行第(8)款，指明積金利益可予扣除遣散費或長期服務金的款額的範圍，按照《第57章》釐定。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "為施行第(8)款，指明積金利益可予扣除遣散費或長期服務金的款額的範圍，按照《第57章》釐定。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》就供款人的指明積金利益而應用於第(9)款所指的釐定時 ——",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在將《第57章》就供款人的指明積金利益而應用於第(9)款所指的釐定時 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "該利益須視為該供款人的僱主供款豁免職業退休計劃利益(《第57章》第2條所指者)；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第2條所指者)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s2",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s2",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "該利益須視為該供款人的僱主供款豁免職業退休計劃利益(《第57章》第2條所指者)；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在《第57章》第2(5)條的公式中，提述僱員的最終每月平均有關入息，須視為提述該供款人在緊接其上述停止受僱之日前12個月期間的每月平均薪金；及",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第2(5)條的公式中，提述僱員的最終每月平均有關入息，須視為提述該供款人在緊接其上述停止受僱之日前12個月期間的每月平均薪金；及",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s2",
+     "target_subref": "(5)",
+     "targets": [
+      {
+       "section": "s2",
+       "subref": "(5)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "在《第57章》第2(5)條的公式中，提述僱員的最終每月平均有關入息，須視為提述該供款人在緊接其上述停止受僱之日前12個月期間的每月平均薪金；及",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第31ZEA(2)(c)條須不予理會，據此，如《",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s31ZEA",
+     "target_subref": "(2)(c)",
+     "targets": [
+      {
+       "section": "s31ZEA",
+       "subref": "(2)(c)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第31ZEA(2)(a)及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "(b)條就該供款人的有關僱傭獲符合，則《",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第VA及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "VB部在《",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第57章》",
+     "href": "/hk/cap57",
+     "kind": "cap_ref",
+     "target_cap": "57",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "附表11所列的變通下，就該供款人具有效力。",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "11",
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "《第57章》第31ZEA(2)(c)條須不予理會，據此，如《第57章》第31ZEA(2)(a)及(b)條就該供款人的有關僱傭獲符合，則《第57章》第VA及VB部在《第57章》附表11所列的變通下，就該供款人具有效力。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "(10)(c)款中，提述供款人的薪金 ——",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在第(10)(c)款中，提述供款人的薪金 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在該供款人的有關僱傭屬受僱於直資學校的僱傭的範圍內——即提述該供款人的僱傭合約所訂薪金。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2022年第4號)開始實施的日期",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如第(7)款所述的有關供款人停止受傭之日，是在《2022年僱傭及退休計劃法例(抵銷安排)(修訂)條例》(2022年第4號)開始實施的日期*(轉制日)之前，則在緊接轉制日之前有效的本條，繼續就該供款人具有效力，猶如該條例對本條的修訂不曾作出一樣。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2022年第4號第25條)",
+     "href": "/hk/2022/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2022/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如第(7)款所述的有關供款人停止受傭之日，是在《2022年僱傭及退休計劃法例(抵銷安排)(修訂)條例》(2022年第4號)開始實施的日期*(轉制日)之前，則在緊接轉制日之前有效的本條，繼續就該供款人具有效力，猶如該條例對本條的修訂不曾作出一樣。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1976年第88號法律公告)",
+     "href": "/hk/1976/ln88",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s13A",
+   "num": "13A",
+   "heading": "繼續保留已去世供款人的帳目",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s13A",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 2,
+   "text": "13A.繼續保留已去世供款人的帳目(1)即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。 (2)第(1)款所適用的帳目 ——(a)在供款人的第三個忌辰的日期終結；或(b)在關乎死者的遺囑認證書或遺產管理書的日期終結，兩個日期中以較早者為準。",
+   "full_text": "13A.繼續保留已去世供款人的帳目(1)即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。 (1997年第233號法律公告)(2)第(1)款所適用的帳目 ——(a)在供款人的第三個忌辰的日期終結；或(b)在關乎死者的遺囑認證書或遺產管理書的日期終結，兩個日期中以較早者為準。 (1997年第233號法律公告)(1995年第260號法律公告)",
+   "notes": [
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1995年第260號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1995年第260號法律公告)",
+     "href": "/hk/1995/ln260",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s13B",
+   "num": "13B",
+   "heading": "直資學校供款人停止作為供款人",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s13B",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3"
+   ],
+   "paragraph_count": 6,
+   "text": "13B.直資學校供款人停止作為供款人(1)受僱於直資學校的供款人須在該學校成為直資學校後5年的期間屆滿時停止向基金供款。(2)如在第(1)款所提述的屆滿日期 ——(a)供款人有10年供款無間年資，則其帳目須予終結，而在該屆滿日期其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；(b)供款人有足5年但不足10年供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至該屆滿日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——(i)如其供款無間年資不足6年，則為百分之五十；(ii)如其供款無間年資足6年但不足7年，則為百分之六十；(iii)如其供款無間年資足7年但不足8年，則為百分之七十；(iv)如其供款無間年資足8年但不足9年，則為百分之八十；(v)如其供款無間年資足9年但不足10年，則為百分之九十；(c)供款人有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至該屆滿日期為止他所作出的供款，另加就該筆供款宣布的股息。(3)凡受僱於直資學校的供款人根據第7(5)條選擇不向基金供款，而 ——(a)他有10年的供款無間年資，則其帳目須予終結，而在常任秘書長為施行本條而批准的日期，其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；(b)他有足5年但不足10年的供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 —— (i)如其供款無間年資不足6年，則為百分之五十；(ii)如其供款無間年資足6年但不足7年，則為百分之六十；(iii)如其供款無間年資足7年但不足8年，則為百分之七十；(iv)如其供款無間年資足8年但不足9年，則為百分之八十；(v)如其供款無間年資足9年但不足10年，則為百分之九十；(c)他有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+   "full_text": "13B.直資學校供款人停止作為供款人(1)受僱於直資學校的供款人須在該學校成為直資學校後5年的期間屆滿時停止向基金供款。(2)如在第(1)款所提述的屆滿日期 ——(a)供款人有10年供款無間年資，則其帳目須予終結，而在該屆滿日期其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；(b)供款人有足5年但不足10年供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至該屆滿日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——(i)如其供款無間年資不足6年，則為百分之五十；(ii)如其供款無間年資足6年但不足7年，則為百分之六十；(iii)如其供款無間年資足7年但不足8年，則為百分之七十；(iv)如其供款無間年資足8年但不足9年，則為百分之八十；(v)如其供款無間年資足9年但不足10年，則為百分之九十；(c)供款人有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至該屆滿日期為止他所作出的供款，另加就該筆供款宣布的股息。(3)凡受僱於直資學校的供款人根據第7(5)條選擇不向基金供款，而 ——(a)他有10年的供款無間年資，則其帳目須予終結，而在常任秘書長為施行本條而批准的日期，其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；(b)他有足5年但不足10年的供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 —— (2003年第3號第17條)(i)如其供款無間年資不足6年，則為百分之五十；(ii)如其供款無間年資足6年但不足7年，則為百分之六十；(iii)如其供款無間年資足7年但不足8年，則為百分之七十；(iv)如其供款無間年資足8年但不足9年，則為百分之八十；(v)如其供款無間年資足9年但不足10年，則為百分之九十；(c)他有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款，另加就該筆供款宣布的股息。 (2003年第3號第17條) (2000年第79號法律公告)",
+   "notes": [
+    "(2003年第3號第17條)",
+    "(2003年第3號第17條)",
+    "(2000年第79號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第14條支付給他；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "供款人有10年供款無間年資，則其帳目須予終結，而在該屆滿日期其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條付給的款額，相等於截至該屆滿日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "供款人有足5年但不足10年供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至該屆滿日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第14條向他支付一筆款項，款額相等於截至該屆滿日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "供款人有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至該屆滿日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第7(5)條選擇不向基金供款，而 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s7",
+     "target_subref": "(5)",
+     "targets": [
+      {
+       "section": "s7",
+       "subref": "(5)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡受僱於直資學校的供款人根據第7(5)條選擇不向基金供款，而 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第14條支付給他；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "他有10年的供款無間年資，則其帳目須予終結，而在常任秘書長為施行本條而批准的日期，其帳目貸方餘額的款額，包括所有政府贈款、直資學校贈款以及截至並包括該日期的所有已宣布的股息，均須按照第14條支付給他；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條付給的款額，相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "他有足5年但不足10年的供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "他有足5年但不足10年的供款無間年資，則其帳目須予終結，而該人作為供款人應獲按照第14條付給的款額，相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款以及就該筆供款宣布的所有股息，另加一筆款項，款額相等於所有政府贈款、直資學校贈款及就該等贈款宣布的所有股息的總和的下述百分率 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第14條向他支付一筆款項，款額相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "他有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "他有不足5年的供款無間年資，則其帳目須予終結，並須按照第14條向他支付一筆款項，款額相等於截至常任秘書長為施行本條而批准的日期為止他所作出的供款，另加就該筆供款宣布的股息。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "num": "14",
+   "heading": "付款和按比例計算股息",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s14",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "2A",
+    "2B",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "paragraph_count": 7,
+   "text": "14.付款和按比例計算股息(1)按照本規則須付給供款人的付款，須由秘書及司庫核證，而就此筆付款以及就由基金中墊付的任何其他款項而發出的支票，須由委員會主席與司庫簽署，如主席不在香港或因任何其他理由而不能簽署，則由副主席與司庫簽署支票。 (2)任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。 (2A)在計算第(2)款所指的3年期間時，凡供款人在某時間是未獲解除破產的破產人，該時間不得計算在內。 (2B)如某供款人在第(2A)款實施*前被判定破產，該款並不就該項破產而適用。 (3)在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。 (4)在符合第(8)款的規定下，如第(3)款所適用的帳目在第一個有關財政年度的九月最後一日之後開設，則就該帳目而憑藉第(3)款所須繳付的任何股息的款額須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。 (5)在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。 (6)第(5)款所適用的某股息的款額須減去某款額，該款額相等於該股息除以365(如第二個有關財政年度所包括的二月有29天，則除以366)，再乘以有關帳目在第二個有關財政年度中未開設或已終結期內的總日數，但該總日數不包括 ——(a)第一個日期；及(b)(如該帳目開設的日期，並非在所屬月份的首日)該月在該帳目開設日期之前的日數。 (7)在符合第(8)款的規定下，就 ——(a)未曾根據第13或13A條終結；但(b)在某財政年度中的九月最後一日之後開設的，帳目而按照第12條宣布的任何股息的款額，須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。 (8)第(4)、(5)及(7)款不適用於在由1997年9月1日開始的財政年度之前的任何財政年度。 (9)為免生疑問，現宣布 ——(a)如供款人的帳目已根據第13或13A條終結，則除按照本條的規定外，不得根據第12條將股息進帳；(b)由第一個日期翌日起直至第二個日期為止的期間不得就任何目的而計為該供款人的供款無間年資；(c)就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+   "full_text": "14.付款和按比例計算股息(1)按照本規則須付給供款人的付款，須由秘書及司庫核證，而就此筆付款以及就由基金中墊付的任何其他款項而發出的支票，須由委員會主席與司庫簽署，如主席不在香港或因任何其他理由而不能簽署，則由副主席與司庫簽署支票。 (1987年第11號法律公告)(2)任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。 (1982年第240號法律公告；1997年第233號法律公告)(2A)在計算第(2)款所指的3年期間時，凡供款人在某時間是未獲解除破產的破產人，該時間不得計算在內。 (2013年第4號第5條)(2B)如某供款人在第(2A)款實施*前被判定破產，該款並不就該項破產而適用。 (2013年第4號第5條)(3)在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。 (1997年第233號法律公告)(4)在符合第(8)款的規定下，如第(3)款所適用的帳目在第一個有關財政年度的九月最後一日之後開設，則就該帳目而憑藉第(3)款所須繳付的任何股息的款額須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。 (1997年第233號法律公告)(5)在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。 (1997年第233號法律公告)(6)第(5)款所適用的某股息的款額須減去某款額，該款額相等於該股息除以365(如第二個有關財政年度所包括的二月有29天，則除以366)，再乘以有關帳目在第二個有關財政年度中未開設或已終結期內的總日數，但該總日數不包括 ——(a)第一個日期；及(b)(如該帳目開設的日期，並非在所屬月份的首日)該月在該帳目開設日期之前的日數。 (1997年第233號法律公告)(7)在符合第(8)款的規定下，就 ——(a)未曾根據第13或13A條終結；但(b)在某財政年度中的九月最後一日之後開設的，帳目而按照第12條宣布的任何股息的款額，須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。 (1997年第233號法律公告)(8)第(4)、(5)及(7)款不適用於在由1997年9月1日開始的財政年度之前的任何財政年度。 (1997年第233號法律公告)(9)為免生疑問，現宣布 ——(a)如供款人的帳目已根據第13或13A條終結，則除按照本條的規定外，不得根據第12條將股息進帳；(b)由第一個日期翌日起直至第二個日期為止的期間不得就任何目的而計為該供款人的供款無間年資；(c)就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。 (1997年第233號法律公告) 編輯附註： * 實施日期：2013年6月28日。",
+   "notes": [
+    "(1987年第11號法律公告)",
+    "(1982年第240號法律公告；1997年第233號法律公告)",
+    "(2013年第4號第5條)",
+    "(2013年第4號第5條)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "(1997年第233號法律公告)",
+    "編輯附註： * 實施日期：2013年6月28日。"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1987年第11號法律公告)",
+     "href": "/hk/1987/ln11",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "按照本規則須付給供款人的付款，須由秘書及司庫核證，而就此筆付款以及就由基金中墊付的任何其他款項而發出的支票，須由委員會主席與司庫簽署，如主席不在香港或因任何其他理由而不能簽署，則由副主席與司庫簽署支票。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。",
+     "in_source_note": false,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1982年第240號法律公告；",
+     "href": "/hk/1982/ln240",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2013年第4號第5條)",
+     "href": "/hk/2013/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2013/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在計算第(2)款所指的3年期間時，凡供款人在某時間是未獲解除破產的破產人，該時間不得計算在內。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2013年第4號第5條)",
+     "href": "/hk/2013/4",
+     "kind": "ordinance_ref",
+     "target_cap": "2013/4",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如某供款人在第(2A)款實施*前被判定破產，該款並不就該項破產而適用。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條宣布的任何股息的款額，就根據",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13A條在任何財政年度(",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(4)款的規定下，按照第12條宣布的任何股息的款額，就根據第13或13A條在任何財政年度(第一個有關財政年度)結束時或結束後而在委員會下一個週年大會前終結的帳目而言，須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(8)款的規定下，如第(3)款所適用的帳目在第一個有關財政年度的九月最後一日之後開設，則就該帳目而憑藉第(3)款所須繳付的任何股息的款額須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條的條文適用於根據",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13A條在某財政年度(",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "在符合第(6)及(8)款的規定下，就宣布任何股息而言，第12條的條文適用於根據第13或13A條在某財政年度(第二個有關財政年度)的某日(第一個日期)(該年度的8月31日(第二個日期)除外)終結的帳目(有關帳目)，猶如有關帳目(以其貸方在第一個日期的餘額款項計算)是在第二個日期如此終結一樣；據此，關乎該帳目的任何該等股息的款額須付給有權領取該帳目貸方餘額款項的人。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "(如該帳目開設的日期，並非在所屬月份的首日)該月在該帳目開設日期之前的日數。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "未曾根據第13或13A條終結；但",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13A條終結；但",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "未曾根據第13或13A條終結；但",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條宣布的任何股息的款額，須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "帳目而按照第12條宣布的任何股息的款額，須減去某款額，該款額相等於該股息除以365(如該年度所包括的二月有29天，則除以366)，再乘以該帳目在該年度中未開設期內的總日數，但如該帳目開設的日期，並非在所屬月份的首日，則該總日數不包括該月在該帳目開設日期之前的日數。",
+     "in_source_note": false,
+     "block_kind": "continued"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "第(4)、(5)及(7)款不適用於在由1997年9月1日開始的財政年度之前的任何財政年度。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如供款人的帳目已根據第13或13A條終結，則除按照本條的規定外，不得根據第12條將股息進帳；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13A條終結，則除按照本條的規定外，不得根據",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如供款人的帳目已根據第13或13A條終結，則除按照本條的規定外，不得根據第12條將股息進帳；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條將股息進帳；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如供款人的帳目已根據第13或13A條終結，則除按照本條的規定外，不得根據第12條將股息進帳；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13或",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "13A條終結的帳目而言，根據本規則計算按照",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s12",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s12",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第233號法律公告)",
+     "href": "/hk/1997/ln233",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "就根據第13或13A條終結的帳目而言，根據本規則計算按照第12條宣布的任何股息的款額的期間，須包括該帳目終結的日期。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s15",
+   "num": "15",
+   "heading": "教員轉校",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s15",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "2A",
+    "3"
+   ],
+   "paragraph_count": 5,
+   "text": "15.教員轉校(1)凡任何供款人開始受僱於任何補助學校，而其教學服務並無中斷，或該項中斷已經常任秘書長批准，則該教員如向委員會提出申請，有以下選擇 —— (a)將其帳目按照第13條條文終結，並按照第14條條文收取付款；或(b)將其帳目按照第13(3)條條文保留；或(c)將其帳目轉撥入補助學校公積金。(2)受僱於任何補助學校或直資學校的供款教員如被終止僱用，而其在補助學校公積金的帳目被轉撥入津貼學校公積金，則司庫須以該教員的姓名在津貼學校公積金內開設一個供款人帳目，並將如此轉撥入的帳目記入該供款人帳目的貸方；此後在所有各方面而言，該教員須被當作是津貼學校公積金的供款人，由其按《補助學校公積金規則》(第279章，附屬法例C)所指的供款無間年資開始日期起生效。 (2A)如受僱於任何津貼學校或直資學校的供款人終止受僱於該學校，並開始受僱於另一間屬津貼學校的學校，而其教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准，則該供款人可選擇 —— (a)將其帳目按照第13條終結，並按照第14條收取付款；或(b)繼續按照本規則向基金供款，而不將其帳目終結。 (3)",
+   "full_text": "15.教員轉校(1)凡任何供款人開始受僱於任何補助學校，而其教學服務並無中斷，或該項中斷已經常任秘書長批准，則該教員如向委員會提出申請，有以下選擇 —— (2000年第79號法律公告；2003年第3號第17條)(a)將其帳目按照第13條條文終結，並按照第14條條文收取付款；或(b)將其帳目按照第13(3)條條文保留；或(c)將其帳目轉撥入補助學校公積金。(2)受僱於任何補助學校或直資學校的供款教員如被終止僱用，而其在補助學校公積金的帳目被轉撥入津貼學校公積金，則司庫須以該教員的姓名在津貼學校公積金內開設一個供款人帳目，並將如此轉撥入的帳目記入該供款人帳目的貸方；此後在所有各方面而言，該教員須被當作是津貼學校公積金的供款人，由其按《補助學校公積金規則》(第279章，附屬法例C)所指的供款無間年資開始日期起生效。 (2000年第79號法律公告)(2A)如受僱於任何津貼學校或直資學校的供款人終止受僱於該學校，並開始受僱於另一間屬津貼學校的學校，而其教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准，則該供款人可選擇 —— (2003年第3號第17條)(a)將其帳目按照第13條終結，並按照第14條收取付款；或(b)繼續按照本規則向基金供款，而不將其帳目終結。 (2000年第79號法律公告)(3)(由2000年第79號法律公告廢除)",
+   "notes": [
+    "(2000年第79號法律公告；2003年第3號第17條)",
+    "(2000年第79號法律公告)",
+    "(2003年第3號第17條)",
+    "(2000年第79號法律公告)",
+    "(由2000年第79號法律公告廢除)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2000年第79號法律公告；",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何供款人開始受僱於任何補助學校，而其教學服務並無中斷，或該項中斷已經常任秘書長批准，則該教員如向委員會提出申請，有以下選擇 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "凡任何供款人開始受僱於任何補助學校，而其教學服務並無中斷，或該項中斷已經常任秘書長批准，則該教員如向委員會提出申請，有以下選擇 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第13條條文終結，並按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "將其帳目按照第13條條文終結，並按照第14條條文收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條條文收取付款；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "將其帳目按照第13條條文終結，並按照第14條條文收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第13(3)條條文保留；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": "(3)",
+     "targets": [
+      {
+       "section": "s13",
+       "subref": "(3)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "將其帳目按照第13(3)條條文保留；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第279章，附屬法例C)所指的供款無間年資開始日期起生效。",
+     "href": "/hk/cap279C",
+     "kind": "cap_ref",
+     "target_cap": "279C",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於任何補助學校或直資學校的供款教員如被終止僱用，而其在補助學校公積金的帳目被轉撥入津貼學校公積金，則司庫須以該教員的姓名在津貼學校公積金內開設一個供款人帳目，並將如此轉撥入的帳目記入該供款人帳目的貸方；此後在所有各方面而言，該教員須被當作是津貼學校公積金的供款人，由其按《補助學校公積金規則》(第279章，附屬法例C)所指的供款無間年資開始日期起生效。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "受僱於任何補助學校或直資學校的供款教員如被終止僱用，而其在補助學校公積金的帳目被轉撥入津貼學校公積金，則司庫須以該教員的姓名在津貼學校公積金內開設一個供款人帳目，並將如此轉撥入的帳目記入該供款人帳目的貸方；此後在所有各方面而言，該教員須被當作是津貼學校公積金的供款人，由其按《補助學校公積金規則》(第279章，附屬法例C)所指的供款無間年資開始日期起生效。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2003年第3號第17條)",
+     "href": "/hk/2003/3",
+     "kind": "ordinance_ref",
+     "target_cap": "2003/3",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "如受僱於任何津貼學校或直資學校的供款人終止受僱於該學校，並開始受僱於另一間屬津貼學校的學校，而其教學服務並無中斷，或雖有中斷，但該中斷已經常任秘書長批准，則該供款人可選擇 ——",
+     "in_source_note": true,
+     "block_kind": "leadIn"
+    },
+    {
+     "text": "第13條終結，並按照",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s13",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s13",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "將其帳目按照第13條終結，並按照第14條收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第14條收取付款；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s14",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "將其帳目按照第13條終結，並按照第14條收取付款；或",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "繼續按照本規則向基金供款，而不將其帳目終結。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2000年第79號法律公告廢除)",
+     "href": "/hk/2000/ln79",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s16",
+   "num": "16",
+   "heading": "帳目",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s16",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2",
+    "3"
+   ],
+   "paragraph_count": 0,
+   "text": "16.帳目(1)司庫在庫務署署長規定的人選協助下，須安排為基金的所有往來帳項備存妥善帳目，包括每名供款人須有個別的帳目，並須安排就每年截至8月31日止的12個月期間擬備基金的帳目報表，包括收支帳目及資產負債表，而收支帳目及資產負債表均須由主席與司庫簽署。(2)基金的帳目及經簽署的帳目報表須由行政長官委任的核數師審計，並由其加以證明，如他認為適合，可擬備報告另作說明。 (3)一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。",
+   "full_text": "16.帳目(1)司庫在庫務署署長規定的人選協助下，須安排為基金的所有往來帳項備存妥善帳目，包括每名供款人須有個別的帳目，並須安排就每年截至8月31日止的12個月期間擬備基金的帳目報表，包括收支帳目及資產負債表，而收支帳目及資產負債表均須由主席與司庫簽署。(2)基金的帳目及經簽署的帳目報表須由行政長官委任的核數師審計，並由其加以證明，如他認為適合，可擬備報告另作說明。 (2000年第55號第3條)(3)一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。 (1976年第226號法律公告；1987年第11號法律公告；1997年第362號法律公告；2007年第130號法律公告)",
+   "notes": [
+    "(2000年第55號第3條)",
+    "(1976年第226號法律公告；1987年第11號法律公告；1997年第362號法律公告；2007年第130號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2000年第55號第3條)",
+     "href": "/hk/2000/55",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/55",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "基金的帳目及經簽署的帳目報表須由行政長官委任的核數師審計，並由其加以證明，如他認為適合，可擬備報告另作說明。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1976年第226號法律公告；",
+     "href": "/hk/1976/ln226",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1987年第11號法律公告；",
+     "href": "/hk/1987/ln11",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "1997年第362號法律公告；",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2007年第130號法律公告)",
+     "href": "/hk/2007/ln130",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "一份經簽署及審計的帳目報表，連同核數師的報告(如有的話)，須在該報表所關乎的期間完結後緊隨的委員會週年大會上提交委員會省覽，之後並須呈交教育局局長。",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s17",
+   "num": "17",
+   "heading": "基金運作報告",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s17",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "17.基金運作報告即使第16條另有規定，但每當行政長官要求時，委員會須經由政務司司長而向行政長官呈交一份基金運作報告及一份經審計的基金帳目報表。",
+   "full_text": "17.基金運作報告即使第16條另有規定，但每當行政長官要求時，委員會須經由政務司司長而向行政長官呈交一份基金運作報告及一份經審計的基金帳目報表。(1976年第226號法律公告；1997年第362號法律公告；2000年第55號第3條)",
+   "notes": [
+    "(1976年第226號法律公告；1997年第362號法律公告；2000年第55號第3條)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "第16條另有規定，但每當行政長官要求時，委員會須經由政務司司長而向行政長官呈交一份基金運作報告及一份經審計的基金帳目報表。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s16",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s16",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "即使第16條另有規定，但每當行政長官要求時，委員會須經由政務司司長而向行政長官呈交一份基金運作報告及一份經審計的基金帳目報表。",
+     "in_source_note": false,
+     "block_kind": "text"
+    },
+    {
+     "text": "1976年第226號法律公告；",
+     "href": "/hk/1976/ln226",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "1997年第362號法律公告；",
+     "href": "/hk/1997/ln362",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    },
+    {
+     "text": "2000年第55號第3條)",
+     "href": "/hk/2000/55",
+     "kind": "ordinance_ref",
+     "target_cap": "2000/55",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s18",
+   "num": "18",
+   "heading": "對爭議的裁定",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2024-04-25",
+   "temporalId": "s18",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "18.對爭議的裁定在本規則下產生的任何爭議須由委員會裁定︰但任何人如認為本身因委員會的任何決定而感到受屈，則可於獲通知有關該項決定後28天內向行政上訴委員會提出上訴。",
+   "full_text": "18.對爭議的裁定在本規則下產生的任何爭議須由委員會裁定︰但任何人如認為本身因委員會的任何決定而感到受屈，則可於獲通知有關該項決定後28天內向行政上訴委員會提出上訴。(1994年第6號第51條)",
+   "notes": [
+    "(1994年第6號第51條)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1994年第6號第51條)",
+     "href": "/hk/1994/6",
+     "kind": "ordinance_ref",
+     "target_cap": "1994/6",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  }
+ ],
+ "schedules": []
+}

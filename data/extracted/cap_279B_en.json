@@ -1,0 +1,184 @@
+{
+ "cap": "279B",
+ "is_subsidiary": true,
+ "lang": "en",
+ "title": "Cap. 279 sub. leg. B",
+ "doc_status": "In effect",
+ "doc_date": "2018-04-26",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/en/cap_279B_20180426000000_en_c.xml",
+ "xml_sha256": "870bb8c2d0175635a2ddc68b94dd9be0267b3a9a21a6723a9b7fe2c6a8d325cf",
+ "xml_bytes": 6898,
+ "extracted_at": "2026-12-16T16:07:38+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "Citation",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2018-04-26",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.CitationThis Order may be cited as the Education (Exemption) Order.",
+   "full_text": "1.CitationThis Order may be cited as the Education (Exemption) Order.",
+   "notes": [],
+   "defs": [],
+   "refs": []
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "Exemption from compliance",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2018-04-26",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "2.Exemption from complianceEvery school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+   "full_text": "2.Exemption from complianceEvery school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.(L.N. 106 of 1971)",
+   "notes": [
+    "(L.N. 106 of 1971)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "section 11(b)(ii) of the Education Ordinance (",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(b)(ii)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(b)(ii)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 279) and of Part II of the Education Regulations (",
+     "href": "/hk/cap279",
+     "kind": "cap_ref",
+     "target_cap": "279",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 279 sub. leg. A), other than",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "regulation 5,",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "regulation 9(1) and (2) and",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "regulation 10, so long as such school complies with the conditions set forth in the",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Schedule hereto.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Every school which is carried on in any vessel shall be exempt from the provision of section 11(b)(ii) of the Education Ordinance (Cap. 279) and of Part II of the Education Regulations (Cap. 279 sub. leg. A), other than regulation 5, regulation 9(1) and (2) and regulation 10, so long as such school complies with the conditions set forth in the Schedule hereto.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "L.N. 106 of 1971)",
+     "href": "/hk/1971/ln106",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "name": "sch0",
+   "num": "Schedule",
+   "heading": "",
+   "status": "inEffect",
+   "startPeriod": "2018-04-26",
+   "text": "Schedule1.Every vessel used as a school must be—(a)licensed by the Director of Marine;(b)seaworthy to the satisfaction of the Director of Marine;(c)provided with such life-saving and fire-fighting appliances as are required by any enactment;(d)provided with such lights and sound signals and anchors as the Director of Marine may consider necessary; and(e)provided with such watertight sub-divisions, exits and gangways as the Director of Marine may consider necessary to provide adequately for the safety of persons in the vessel.2.Every such vessel and every part thereof and all equipment installed therein shall at all times be maintained and kept in good order to the satisfaction of the Director of Marine.3.No person in excess of such number as shall be prescribed by the Director of Marine may be permitted to be on or in such vessel at any time.4.When pupils are on board such vessel for the purposes of the school there shall be at all times on board the vessel and on duty therein at least one teacher.",
+   "refs": []
+  }
+ ]
+}

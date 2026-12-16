@@ -1,0 +1,142 @@
+{
+ "cap": "279B",
+ "is_subsidiary": true,
+ "lang": "zh-Hant",
+ "title": "第279章，附屬法例B",
+ "doc_status": "In effect",
+ "doc_date": "2018-04-26",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/zh-Hant/cap_279B_20180426000000_zh-Hant_c.xml",
+ "xml_sha256": "2fcf0b55dcb144556382684c6c61330755cb349055b706cfc315bbbda0eded10",
+ "xml_bytes": 6835,
+ "extracted_at": "2026-12-16T16:07:37+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "引稱",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2018-04-26",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.引稱本命令可引稱為《敎育(豁免)令》。",
+   "full_text": "1.引稱本命令可引稱為《敎育(豁免)令》。",
+   "notes": [],
+   "defs": [],
+   "refs": []
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "豁免遵守命令",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2018-04-26",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "2.豁免遵守命令所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+   "full_text": "2.豁免遵守命令所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。(1971年第106號法律公告)",
+   "notes": [
+    "(1971年第106號法律公告)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表所載的條件，則獲豁免受《敎育條例》(",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第279章)",
+     "href": "/hk/cap279",
+     "kind": "cap_ref",
+     "target_cap": "279",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第11(b)(ii)條及《敎育規例》(",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s11",
+     "target_subref": "(b)(ii)",
+     "targets": [
+      {
+       "section": "s11",
+       "subref": "(b)(ii)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "所有在船隻上開設的學校，只要遵守以下附表所載的條件，則獲豁免受《敎育條例》(第279章)第11(b)(ii)條及《敎育規例》(第279章，附屬法例A)第II部中除第5、9(1)及(2)及10條以外的條文管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "1971年第106號法律公告)",
+     "href": "/hk/1971/ln106",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "name": "sch0",
+   "num": "附表",
+   "heading": "",
+   "status": "inEffect",
+   "startPeriod": "2018-04-26",
+   "text": "附表1.用作學校的每艘船隻必須 ——(a)獲海事處處長簽發牌照；(b)適於航海，以令海事處處長滿意為準；(c)設置按照任何成文法則所規定的救生及防火裝置；(d)設置海事處處長認為需要的燈光及聲音訊號及錨；及(e)設置海事處處長認為為足夠保障船隻上各人安全而需要的水密分艙區劃、出口及舷梯。2.每艘屬此類的船隻及其每一部分，以及其內裝設的所有設備無論何時均須維修保養妥善，以令海事處處長滿意為準。3.不論任何時間，該等船隻上或其內均不得准許超過海事處處長所訂明的人數逗留。4.當學生為上學的目的而處身於任何該等船隻上時，無論何時均須有最少1名敎員在該船隻上當值。",
+   "refs": []
+  }
+ ]
+}

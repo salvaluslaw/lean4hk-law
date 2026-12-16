@@ -1,0 +1,70 @@
+{
+ "generated_at": "2026-12-16T16:07:39+08:00",
+ "detector_version": "0.1.0",
+ "snapshot": {
+  "279": {
+   "zh-Hant": "2026-08-01",
+   "en": "2026-08-01"
+  },
+  "279A": {
+   "zh-Hant": "2026-08-01",
+   "en": "2026-08-01"
+  },
+  "279B": {
+   "zh-Hant": "2018-04-26",
+   "en": "2018-04-26"
+  },
+  "279C": {
+   "zh-Hant": "2025-05-01",
+   "en": "2025-05-01"
+  },
+  "279D": {
+   "zh-Hant": "2025-05-01",
+   "en": "2025-05-01"
+  },
+  "279E": {
+   "zh-Hant": "1997-12-01",
+   "en": "1997-12-01"
+  },
+  "279F": {
+   "zh-Hant": "2026-08-01",
+   "en": "2026-08-01"
+  },
+  "1": {
+   "zh-Hant": "2026-07-31",
+   "en": "2026-07-31"
+  },
+  "221": {
+   "zh-Hant": "2026-05-14",
+   "en": "2026-05-14"
+  }
+ },
+ "scope_caps": [
+  "279",
+  "279A",
+  "279B",
+  "279C",
+  "279D",
+  "279E",
+  "279F",
+  "1",
+  "221"
+ ],
+ "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
+ "counts": {
+  "findings": 181,
+  "by_class": {
+   "HK-D4": 104,
+   "HK-D5": 77
+  },
+  "by_cap": {
+   "1": 15,
+   "221": 41,
+   "279": 44,
+   "279A": 26,
+   "279C": 27,
+   "279D": 28
+  },
+  "triage_dismissed": 2
+ }
+}

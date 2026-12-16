@@ -1,0 +1,25 @@
+name: Lean build + audit
+
+on:
+  push:
+    paths:
+      - "Lean4HKLaw/**"
+      - "Lean4HKLaw.lean"
+      - "Audit.lean"
+      - "data/extracted/**"
+      - "scripts/**"
+      - "tests/**"
+  pull_request:
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "."
+      - name: Zero-trust audit
+        run: python3 scripts/audit.py
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v

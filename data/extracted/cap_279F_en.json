@@ -1,0 +1,1607 @@
+{
+ "cap": "279F",
+ "is_subsidiary": true,
+ "lang": "en",
+ "title": "Cap. 279 sub. leg. F",
+ "doc_status": "In effect",
+ "doc_date": "2026-08-01",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/en/cap_279F_20260801000000_en_c.xml",
+ "xml_sha256": "27fa93a54e743dca5c35a24cbba5bef985a6369582c0636366f8d002c1595cc0",
+ "xml_bytes": 45457,
+ "extracted_at": "2026-12-16T16:07:38+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "",
+   "reason": "omittedAsSpent",
+   "status": "omitted",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.",
+   "full_text": "1.(Omitted as spent—E.R. 2 of 2012)",
+   "notes": [
+    "(Omitted as spent—E.R. 2 of 2012)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "E.R. 2 of 2012)",
+     "href": "/hk/2012/er2",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "Interpretation",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2026-08-01",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 18,
+   "text": "2.InterpretationIn this Order, unless the context otherwise requires—exempted school (獲豁免學校) means a school that—(a)provides any educational course other than nursery, kindergarten, primary, secondary or post secondary education; and(b)is not funded wholly or partly by any subsidy from the Government;public examination (公開考試) means—(a)The Hong Kong Certificate of Education Examination;(ab)the Hong Kong Diploma of Secondary Education Examination; (b)The Hong Kong Higher Level Examination;(c)The Hong Kong Advanced Level Examination; or(d)any examination the result of which is, in the opinion of the Permanent Secretary, equivalent to a result obtained in an examination mentioned in paragraph (a), (ab), (b) or (c); school workshop (學校工場) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);science laboratory (科學實驗室) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);specified institution (指明院校) means any of the following—(a)the Lingnan University established by the Lingnan University Ordinance (Cap. 1165);(b)The Education University of Hong Kong established by The Education University of Hong Kong Ordinance (Cap. 444); (c)the University of Hong Kong established by the University of Hong Kong Ordinance (Cap. 1053);(d)The Hong Kong Polytechnic University established by The Hong Kong Polytechnic University Ordinance (Cap. 1075);(e)The Chinese University of Hong Kong established by The Chinese University of Hong Kong Ordinance (Cap. 1109);(f)the Hong Kong Baptist University established by the Hong Kong Baptist University Ordinance (Cap. 1126);(g)the City University of Hong Kong established by the City University of Hong Kong Ordinance (Cap. 1132);(h)The Hong Kong Academy for Performing Arts established by The Hong Kong Academy for Performing Arts Ordinance (Cap. 1135);(i)The Hong Kong University of Science and Technology established by The Hong Kong University of Science and Technology Ordinance (Cap. 1141);(j)the Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145); (k)any registered college as defined in the Post Secondary Colleges Ordinance (Cap. 320).",
+   "full_text": "2.InterpretationIn this Order, unless the context otherwise requires—exempted school (獲豁免學校) means a school that—(a)provides any educational course other than nursery, kindergarten, primary, secondary or post secondary education; and(b)is not funded wholly or partly by any subsidy from the Government;public examination (公開考試) means—(a)The Hong Kong Certificate of Education Examination;(ab)the Hong Kong Diploma of Secondary Education Examination; (L.N. 24 of 2012)(b)The Hong Kong Higher Level Examination;(c)The Hong Kong Advanced Level Examination; or(d)any examination the result of which is, in the opinion of the Permanent Secretary, equivalent to a result obtained in an examination mentioned in paragraph (a), (ab), (b) or (c); (L.N. 24 of 2012)school workshop (學校工場) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);science laboratory (科學實驗室) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);specified institution (指明院校) means any of the following—(a)the Lingnan University established by the Lingnan University Ordinance (Cap. 1165);(b)The Education University of Hong Kong established by The Education University of Hong Kong Ordinance (Cap. 444); (6 of 2016 s. 2)(c)the University of Hong Kong established by the University of Hong Kong Ordinance (Cap. 1053);(d)The Hong Kong Polytechnic University established by The Hong Kong Polytechnic University Ordinance (Cap. 1075);(e)The Chinese University of Hong Kong established by The Chinese University of Hong Kong Ordinance (Cap. 1109);(f)the Hong Kong Baptist University established by the Hong Kong Baptist University Ordinance (Cap. 1126);(g)the City University of Hong Kong established by the City University of Hong Kong Ordinance (Cap. 1132);(h)The Hong Kong Academy for Performing Arts established by The Hong Kong Academy for Performing Arts Ordinance (Cap. 1135);(i)The Hong Kong University of Science and Technology established by The Hong Kong University of Science and Technology Ordinance (Cap. 1141);(j)the Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145); (22 of 2021 s. 2)(k)any registered college as defined in the Post Secondary Colleges Ordinance (Cap. 320). (28 of 2025 s. 40)",
+   "notes": [
+    "(L.N. 24 of 2012)",
+    "(L.N. 24 of 2012)",
+    "(6 of 2016 s. 2)",
+    "(22 of 2021 s. 2)",
+    "(28 of 2025 s. 40)"
+   ],
+   "defs": [
+    {
+     "term": "exempted school (",
+     "term_en": "",
+     "name": "ExemptedSchool",
+     "text": "exempted school (獲豁免學校) means a school that—(a)provides any educational course other than nursery, kindergarten, primary, secondary or post secondary education; and(b)is not funded wholly or partly by any subsidy from the Government;"
+    },
+    {
+     "term": "public examination (",
+     "term_en": "",
+     "name": "PublicExamination",
+     "text": "public examination (公開考試) means—(a)The Hong Kong Certificate of Education Examination;(ab)the Hong Kong Diploma of Secondary Education Examination; (L.N. 24 of 2012)(b)The Hong Kong Higher Level Examination;(c)The Hong Kong Advanced Level Examination; or(d)any examination the result of which is, in the opinion of the Permanent Secretary, equivalent to a result obtained in an examination mentioned in paragraph (a), (ab), (b) or (c); (L.N. 24 of 2012)"
+    },
+    {
+     "term": "school workshop (",
+     "term_en": "",
+     "name": "SchoolWorkshop",
+     "text": "school workshop (學校工場) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);"
+    },
+    {
+     "term": "science laboratory (",
+     "term_en": "",
+     "name": "ScienceLaboratory",
+     "text": "science laboratory (科學實驗室) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);"
+    },
+    {
+     "term": "specified institution (",
+     "term_en": "",
+     "name": "SpecifiedInstitution",
+     "text": "specified institution (指明院校) means any of the following—(a)the Lingnan University established by the Lingnan University Ordinance (Cap. 1165);(b)The Education University of Hong Kong established by The Education University of Hong Kong Ordinance (Cap. 444); (6 of 2016 s. 2)(c)the University of Hong Kong established by the University of Hong Kong Ordinance (Cap. 1053);(d)The Hong Kong Polytechnic University established by The Hong Kong Polytechnic University Ordinance (Cap. 1075);(e)The Chinese University of Hong Kong established by The Chinese University of Hong Kong Ordinance (Cap. 1109);(f)the Hong Kong Baptist University established by the Hong Kong Baptist University Ordinance (Cap. 1126);(g)the City University of Hong Kong established by the City University of Hong Kong Ordinance (Cap"
+    }
+   ],
+   "refs": [
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the Hong Kong Diploma of Secondary Education Examination;",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "any examination the result of which is, in the opinion of the Permanent Secretary, equivalent to a result obtained in an examination mentioned in paragraph (a), (ab), (b) or (c);",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "regulation 2 of the Education Regulations (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "school workshop (學校工場) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "Cap. 279 sub. leg. A);",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "school workshop (學校工場) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "regulation 2 of the Education Regulations (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "science laboratory (科學實驗室) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "Cap. 279 sub. leg. A);",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "science laboratory (科學實驗室) has the same meaning as in regulation 2 of the Education Regulations (Cap. 279 sub. leg. A);",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "Cap. 1165);",
+     "href": "/hk/cap1165",
+     "kind": "cap_ref",
+     "target_cap": "1165",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the Lingnan University established by the Lingnan University Ordinance (Cap. 1165);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 444);",
+     "href": "/hk/cap444",
+     "kind": "cap_ref",
+     "target_cap": "444",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Education University of Hong Kong established by The Education University of Hong Kong Ordinance (Cap. 444);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "6 of 2016 s. 2)",
+     "href": "hk/2016/6",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Education University of Hong Kong established by The Education University of Hong Kong Ordinance (Cap. 444);",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1053);",
+     "href": "/hk/cap1053",
+     "kind": "cap_ref",
+     "target_cap": "1053",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the University of Hong Kong established by the University of Hong Kong Ordinance (Cap. 1053);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1075);",
+     "href": "/hk/cap1075",
+     "kind": "cap_ref",
+     "target_cap": "1075",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Hong Kong Polytechnic University established by The Hong Kong Polytechnic University Ordinance (Cap. 1075);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1109);",
+     "href": "/hk/cap1109",
+     "kind": "cap_ref",
+     "target_cap": "1109",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Chinese University of Hong Kong established by The Chinese University of Hong Kong Ordinance (Cap. 1109);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1126);",
+     "href": "/hk/cap1126",
+     "kind": "cap_ref",
+     "target_cap": "1126",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the Hong Kong Baptist University established by the Hong Kong Baptist University Ordinance (Cap. 1126);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1132);",
+     "href": "/hk/cap1132",
+     "kind": "cap_ref",
+     "target_cap": "1132",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the City University of Hong Kong established by the City University of Hong Kong Ordinance (Cap. 1132);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1135);",
+     "href": "/hk/cap1135",
+     "kind": "cap_ref",
+     "target_cap": "1135",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Hong Kong Academy for Performing Arts established by The Hong Kong Academy for Performing Arts Ordinance (Cap. 1135);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1141);",
+     "href": "/hk/cap1141",
+     "kind": "cap_ref",
+     "target_cap": "1141",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The Hong Kong University of Science and Technology established by The Hong Kong University of Science and Technology Ordinance (Cap. 1141);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 1145);",
+     "href": "/hk/cap1145",
+     "kind": "cap_ref",
+     "target_cap": "1145",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145);",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "22 of 2021 s. 2)",
+     "href": "/hk/2021/22",
+     "kind": "ordinance_ref",
+     "target_cap": "2021/22",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "the Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145);",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "Cap. 320).",
+     "href": "/hk/cap320",
+     "kind": "cap_ref",
+     "target_cap": "320",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "any registered college as defined in the Post Secondary Colleges Ordinance (Cap. 320).",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "28 of 2025 s. 40)",
+     "href": "/hk/2025/28",
+     "kind": "ordinance_ref",
+     "target_cap": "2025/28",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "any registered college as defined in the Post Secondary Colleges Ordinance (Cap. 320).",
+     "in_source_note": true,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s3",
+   "num": "3",
+   "heading": "Exemption in respect of fees",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s3",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "3.Exemption in respect of feesAn exempted school and its owners, managers, supervisor, principal and teachers are exempted from the requirements of the provisions specified in Part 1 of Schedule 1 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+   "full_text": "3.Exemption in respect of feesAn exempted school and its owners, managers, supervisor, principal and teachers are exempted from the requirements of the provisions specified in Part 1 of Schedule 1 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "Part 1 of Schedule 1 subject to compliance with the conditions specified in",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "1",
+     "cross_context": false,
+     "block_text": "An exempted school and its owners, managers, supervisor, principal and teachers are exempted from the requirements of the provisions specified in Part 1 of Schedule 1 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Part 2 of that",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "An exempted school and its owners, managers, supervisor, principal and teachers are exempted from the requirements of the provisions specified in Part 1 of Schedule 1 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Schedule.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "An exempted school and its owners, managers, supervisor, principal and teachers are exempted from the requirements of the provisions specified in Part 1 of Schedule 1 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s4",
+   "num": "4",
+   "heading": "Exemption in respect of employment of teachers",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s4",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 3,
+   "text": "4.Exemption in respect of employment of teachers(1)Subject to subsection (2), an exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Part 1 of Schedule 2 subject to compliance with the conditions specified in Part 2 of that Schedule.(2)The exemption under subsection (1) does not apply in relation to a person who is required—(a)in the course of teaching, to carry out or supervise practical experiments or demonstrations in a science laboratory;(b)in the course of teaching, to carry out or supervise practical activities in a school workshop; or(c)to teach physical education.",
+   "full_text": "4.Exemption in respect of employment of teachers(1)Subject to subsection (2), an exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Part 1 of Schedule 2 subject to compliance with the conditions specified in Part 2 of that Schedule.(2)The exemption under subsection (1) does not apply in relation to a person who is required—(a)in the course of teaching, to carry out or supervise practical experiments or demonstrations in a science laboratory;(b)in the course of teaching, to carry out or supervise practical activities in a school workshop; or(c)to teach physical education.",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "Part 1 of Schedule 2 subject to compliance with the conditions specified in",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "2",
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), an exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Part 1 of Schedule 2 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Part 2 of that",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), an exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Part 1 of Schedule 2 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Schedule.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), an exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Part 1 of Schedule 2 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s5",
+   "num": "5",
+   "heading": "Exemption in respect of teachers’ qualifications",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s5",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 3,
+   "text": "5.Exemption in respect of teachers’ qualifications(1)Subject to subsection (2), the teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 3 subject to compliance with the conditions specified in Part 2 of that Schedule.(2)The exemption under subsection (1) does not apply in relation to a teacher who is required—(a)in the course of teaching, to carry out or supervise practical experiments or demonstrations in a science laboratory;(b)in the course of teaching, to carry out or supervise practical activities in a school workshop; or(c)to teach physical education.",
+   "full_text": "5.Exemption in respect of teachers’ qualifications(1)Subject to subsection (2), the teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 3 subject to compliance with the conditions specified in Part 2 of that Schedule.(2)The exemption under subsection (1) does not apply in relation to a teacher who is required—(a)in the course of teaching, to carry out or supervise practical experiments or demonstrations in a science laboratory;(b)in the course of teaching, to carry out or supervise practical activities in a school workshop; or(c)to teach physical education.",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "Part 1 of Schedule 3 subject to compliance with the conditions specified in",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "3",
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), the teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 3 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Part 2 of that",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), the teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 3 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Schedule.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Subject to subsection (2), the teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 3 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s6",
+   "num": "6",
+   "heading": "Exemption in respect of principals",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s6",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "6.Exemption in respect of principalsThe managers, supervisor, principal and teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 4 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+   "full_text": "6.Exemption in respect of principalsThe managers, supervisor, principal and teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 4 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "Part 1 of Schedule 4 subject to compliance with the conditions specified in",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "4",
+     "cross_context": false,
+     "block_text": "The managers, supervisor, principal and teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 4 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Part 2 of that",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The managers, supervisor, principal and teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 4 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "Schedule.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "The managers, supervisor, principal and teachers of an exempted school are exempted from the requirements of the provisions specified in Part 1 of Schedule 4 subject to compliance with the conditions specified in Part 2 of that Schedule.",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s7",
+   "num": "7",
+   "heading": "Exemption in respect of holidays and hours of instruction",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s7",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "7.Exemption in respect of holidays and hours of instructionAn exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Schedule 5.",
+   "full_text": "7.Exemption in respect of holidays and hours of instructionAn exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Schedule 5.",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "Schedule 5.",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "5",
+     "cross_context": false,
+     "block_text": "An exempted school and its managers, supervisor and principal are exempted from the requirements of the provisions specified in Schedule 5.",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "name": "sch1",
+   "num": "Schedule 1",
+   "heading": "Fees",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an equal monthly basis. Other than the first instalment, each instalment of the fees shall be collected on or after the first school day of each month of the period during which the educational course is conducted.2.The inclusive fees for each of the courses offered, including the fees for each instalment and number of instalments, shall be displayed at a prominent place in the exempted school premises.3.On payment of the fees, a pupil shall be given a formal receipt, stamped with the chop of the exempted school, signed by the supervisor of the school and containing information on—(a)the school name as specified in the certificate of registration or provisional registration of the school;(b)the pupil’s name;(c)the course name;(d)the course venue in the school premises as specified in the certificate of registration or provisional registration of the school;(e)the date and amount of fees collected; and(f)the month covered by the fees paid.4.Before enrolling for a course, a pupil shall be given a leaflet containing the course particulars, fees, information on the principal and teachers of the exempted school, and refund policies and procedures.",
+   "refs": [
+    {
+     "text": "s. 3]",
+     "href": "/hk/cap279F/s3",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s14",
+     "target_subref": "(1)(d)",
+     "targets": [
+      {
+       "section": "s14",
+       "subref": "(1)(d)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "Cap. 279 sub. leg. A)—",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "regulation 61 (Fees other than inclusive fee prohibited);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "regulation 62(1) (Method of payment);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "regulation 65 (Approval for change in fee);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "regulation 66 (Prohibition of collections without permission of Permanent Secretary);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    },
+    {
+     "text": "regulation 67 (Duty to exhibit certificate).",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 1[s. 3]FeesPart 1Provisions Exempted1.Section 14(1)(d), (g) and (p) (Grounds for refusal to register school) of the Ordinance.2.The following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 61 (Fees other than inclusive fee prohibited);(b)regulation 62(1) (Method of payment);(c)regulation 65 (Approval for change in fee);(d)regulation 66 (Prohibition of collections without permission of Permanent Secretary);(e)regulation 67 (Duty to exhibit certificate).Part 2Conditions for Exemption1.The inclusive fees for an educational course shall be calculated on an eq"
+    }
+   ]
+  },
+  {
+   "name": "sch2",
+   "num": "Schedule 2",
+   "heading": "Employment of Teachers",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a higher grade, including— (i)English Language (Syllabus B), or of a standard which in the opinion of the Permanent Secretary is equivalent to Grade E or a higher grade in that certificate; or(ii)Chinese Language; or (b)one or two certificates of the Hong Kong Diploma of Secondary Education Examination with an aggregate of 5 separate subjects consisting of—(i)English Language or Chinese Language at Level 2 or a higher level;(ii)2 subjects each of which is—(A)a subject from the New Senior Secondary subjects at Level 2 or a higher level;(B)a subject from the Applied Learning subjects with an “Attained” or “Attained with Distinction” result; or(C)a subject from the Other Language subjects at Grade E or a higher grade; and(iii)2 subjects each of which is—(A)a subject from the New Senior Secondary subjects at Level 2 or a higher level; or(B)a subject from the Other Language subjects at Grade E or a higher grade. 2.A teacher who teaches secondary 4 or 5 level in an exempted school shall possess—(a)a higher diploma issued by a specified institution or an associate degree of a specified institution; or(b)a qualification which in the opinion of the Permanent Secretary is equivalent to a higher diploma or an associate degree.3.A teacher who teaches secondary 6 or 7 level or post secondary courses in an exempted school shall possess—(a)an approved degree of a specified institution; or(b)a qualification which in the opinion of the Permanent Secretary is equivalent to an approved degree.4.The subjects that a teacher is required to teach shall only be the ones in which the teacher obtains qualifications or has passed the public examinations.5.A supervisor of an exempted school shall—(a)within one month after any teacher commences to teach in the school, report to the Permanent Secretary in writing of the name, identity card number, qualifications and date of first appointment of the teacher;(b)include in the report a statement in writing certifying that the information on the teacher is correct; and(c)take reasonable steps to ensure that the qualifications the teacher claims to have obtained are genuine.6.A person specified in section 7 of this Part may not teach in an exempted school unless the person—(a)is a registered teacher whose registration has not been cancelled under section 47 of the Ordinance; or(b)has a permit to teach which has not been cancelled under section 52 of the Ordinance.7.The person referred to in section 6 of this Part is one who—(a)has been convicted, whether in Hong Kong or elsewhere, of an offence against the persons or involving violence or maltreatment of children;(b)has been convicted of an offence under Part XII of the Crimes Ordinance (Cap. 200) (which deals with sexual offences) or under the Prevention of Child Pornography Ordinance (Cap. 579); or (c)without prejudice to paragraphs (a) and (b), has been convicted, whether in Hong Kong or elsewhere, of any offence and received a custodial sentence, a probation order, a community service order or a fine exceeding $10,000.",
+   "refs": [
+    {
+     "text": "s. 4]",
+     "href": "/hk/cap279F/s4",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 39(2)(d) and (e) (Duties of supervisor);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s39",
+     "target_subref": "(2)(d)",
+     "targets": [
+      {
+       "section": "s39",
+       "subref": "(2)(d)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 42 (Teachers to be registered or permitted teachers);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s42",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s42",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 48 (Circumstances in which application to employ permitted teacher may be made);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s48",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s48",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 49 (Application to employ permitted teacher);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s49",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s49",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 50 (Permit to teach);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s50",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s50",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 51 (Grounds for refusal to issue permit to teach);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s51",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s51",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 52 (Grounds for cancellation of permit to teach);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 87(3)(f) and (5) (Offences and penalties).",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s87",
+     "target_subref": "(3)(f)",
+     "targets": [
+      {
+       "section": "s87",
+       "subref": "(3)(f)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 7 of this Part may not teach in an exempted school unless the person—",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s7",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s7",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 47 of the Ordinance; or",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s47",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s47",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 52 of the Ordinance.",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "section 6 of this Part is one who—",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s6",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s6",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "Cap. 200) (which deals with sexual offences) or under the Prevention of Child Pornography Ordinance (",
+     "href": "/hk/cap200",
+     "kind": "cap_ref",
+     "target_cap": "200",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "Cap. 579); or",
+     "href": "/hk/cap579",
+     "kind": "cap_ref",
+     "target_cap": "579",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    },
+    {
+     "text": "L.N. 113 of 2004)",
+     "href": "/hk/2004/ln113",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 2[s. 4]Employment of TeachersPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(d) and (e) (Duties of supervisor);(b)section 42 (Teachers to be registered or permitted teachers);(c)section 48 (Circumstances in which application to employ permitted teacher may be made);(d)section 49 (Application to employ permitted teacher);(e)section 50 (Permit to teach);(f)section 51 (Grounds for refusal to issue permit to teach);(g)section 52 (Grounds for cancellation of permit to teach);(h)section 87(3)(f) and (5) (Offences and penalties).Part 2Conditions for Exempt"
+    }
+   ]
+  },
+  {
+   "name": "sch3",
+   "num": "Schedule 3",
+   "heading": "Teachers’ Qualifications",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a higher grade, including— (i)English Language (Syllabus B), or of a standard which in the opinion of the Permanent Secretary is equivalent to Grade E or a higher grade in that certificate; or(ii)Chinese Language; or (b)one or two certificates of the Hong Kong Diploma of Secondary Education Examination with an aggregate of 5 separate subjects consisting of—(i)English Language or Chinese Language at Level 2 or a higher level;(ii)2 subjects each of which is—(A)a subject from the New Senior Secondary subjects at Level 2 or a higher level;(B)a subject from the Applied Learning subjects with an “Attained” or “Attained with Distinction” result; or(C)a subject from the Other Language subjects at Grade E or a higher grade; and(iii)2 subjects each of which is—(A)a subject from the New Senior Secondary subjects at Level 2 or a higher level; or(B)a subject from the Other Language subjects at Grade E or a higher grade. 2.A teacher who teaches secondary 4 or 5 level in an exempted school shall possess—(a)a higher diploma issued by a specified institution or an associate degree of a specified institution; or(b)a qualification which in the opinion of the Permanent Secretary is equivalent to a higher diploma or an associate degree.3.A teacher who teaches secondary 6 or 7 level or post secondary courses in an exempted school shall possess—(a)an approved degree of a specified institution; or(b)a qualification which in the opinion of the Permanent Secretary is equivalent to an approved degree.4.The subjects that a teacher is required to teach shall only be the ones in which the teacher obtains qualifications or has passed the public examinations.5.A person specified in section 6 of this Part may not teach in an exempted school unless the person—(a)is a registered teacher whose registration has not been cancelled under section 47 of the Ordinance; or(b)has a permit to teach which has not been cancelled under section 52 of the Ordinance.6.The person referred to in section 5 of this Part is one who—(a)has been convicted, whether in Hong Kong or elsewhere, of an offence against the persons or involving violence or maltreatment of children;(b)has been convicted of an offence under Part XII of the Crimes Ordinance (Cap. 200) (which deals with sexual offences) or under the Prevention of Child Pornography Ordinance (Cap. 579); or (c)without prejudice to paragraphs (a) and (b), has been convicted, whether in Hong Kong or elsewhere, of any offence and received a custodial sentence, a probation order, a community service order or a fine exceeding $10,000.",
+   "refs": [
+    {
+     "text": "s. 5]",
+     "href": "/hk/cap279F/s5",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 42 (Teachers to be registered or permitted teachers);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s42",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s42",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 67(d) (Permanent Secretary may require interview or further information);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s67",
+     "target_subref": "(d)",
+     "targets": [
+      {
+       "section": "s67",
+       "subref": "(d)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 87(3)(e) and (5) (Offences and penalties).",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s87",
+     "target_subref": "(3)(e)",
+     "targets": [
+      {
+       "section": "s87",
+       "subref": "(3)(e)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "L.N. 24 of 2012)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 6 of this Part may not teach in an exempted school unless the person—",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s6",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s6",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 47 of the Ordinance; or",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s47",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s47",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 52 of the Ordinance.",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "section 5 of this Part is one who—",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s5",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s5",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "Cap. 200) (which deals with sexual offences) or under the Prevention of Child Pornography Ordinance (",
+     "href": "/hk/cap200",
+     "kind": "cap_ref",
+     "target_cap": "200",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "Cap. 579); or",
+     "href": "/hk/cap579",
+     "kind": "cap_ref",
+     "target_cap": "579",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    },
+    {
+     "text": "L.N. 113 of 2004)",
+     "href": "/hk/2004/ln113",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 3[s. 5]Teachers’ QualificationsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 42 (Teachers to be registered or permitted teachers);(b)section 67(d) (Permanent Secretary may require interview or further information);(c)section 87(3)(e) and (5) (Offences and penalties).Part 2Conditions for Exemption1.A teacher who teaches in an exempted school shall possess the minimum qualifications for a permitted teacher, that is— (a)one or two certificates of the Hong Kong Certificate of Education Examination with an aggregate of 5 separate subjects at Grade E or a hig"
+    }
+   ]
+  },
+  {
+   "name": "sch4",
+   "num": "Schedule 4",
+   "heading": "Principals",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school shall—(a)appoint a teacher to be the principal of the school;(b)within one month after the appointment of the principal, inform the Permanent Secretary in writing of the following particulars concerning the principal—(i)name;(ii)identity card number;(iii)qualifications;(iv)date of birth;(v)effective date of appointment to be a principal; and(vi)any other information required by the Permanent Secretary under regulation 94 of the Education Regulations (Cap. 279 sub. leg. A);(c)if there is any change to the particulars under paragraph (b), within one month of becoming aware of the change, inform the Permanent Secretary in writing of the change.",
+   "refs": [
+    {
+     "text": "s. 6]",
+     "href": "/hk/cap279F/s6",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 39(2)(c) (Duties of supervisor);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s39",
+     "target_subref": "(2)(c)",
+     "targets": [
+      {
+       "section": "s39",
+       "subref": "(2)(c)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 53 (Approval of first principal of school);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s53",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s53",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 54 (Grounds for refusal to approve principal);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s54",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s54",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 55 (Tenure of office of principal);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s55",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s55",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 56 (Grounds for withdrawal of approval of principal);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s56",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s56",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 57 (Approval of subsequent principals);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s57",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s57",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 58AA (Performance of functions of principal by candidate);",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s58AA",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s58AA",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "section 87(2)(c) and (3)(g) (Offences and penalties).",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s87",
+     "target_subref": "(2)(c)",
+     "targets": [
+      {
+       "section": "s87",
+       "subref": "(2)(c)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "regulation 94 of the Education Regulations (",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    },
+    {
+     "text": "Cap. 279 sub. leg. A);",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 4[s. 6]PrincipalsPart 1Provisions ExemptedThe following provisions of the Ordinance—(a)section 39(2)(c) (Duties of supervisor);(b)section 53 (Approval of first principal of school);(c)section 54 (Grounds for refusal to approve principal);(d)section 55 (Tenure of office of principal);(e)section 56 (Grounds for withdrawal of approval of principal);(f)section 57 (Approval of subsequent principals);(g)section 58AA (Performance of functions of principal by candidate);(h)section 87(2)(c) and (3)(g) (Offences and penalties).Part 2Conditions for ExemptionThe supervisor of an exempted school s"
+    }
+   ]
+  },
+  {
+   "name": "sch5",
+   "num": "Schedule 5",
+   "heading": "Holidays and Hours of Instruction",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction).",
+   "refs": [
+    {
+     "text": "s. 7]",
+     "href": "/hk/cap279F/s7",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "Cap. 279 sub. leg. A)—",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 79 (Notice of school holidays);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 80 (Restriction on holidays);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 81 (Permanent Secretary may disapprove);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 82 (Permanent Secretary may require grant of holiday);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 83 (List of holidays to be posted);",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    },
+    {
+     "text": "regulation 89 (Hours of instruction).",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "Schedule 5[s. 7]Holidays and Hours of InstructionProvisions ExemptedThe following provisions of the Education Regulations (Cap. 279 sub. leg. A)—(a)regulation 79 (Notice of school holidays);(b)regulation 80 (Restriction on holidays);(c)regulation 81 (Permanent Secretary may disapprove);(d)regulation 82 (Permanent Secretary may require grant of holiday);(e)regulation 83 (List of holidays to be posted);(f)regulation 89 (Hours of instruction)."
+    }
+   ]
+  }
+ ]
+}

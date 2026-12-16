@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-12-16T16:07:38+08:00",
+ "items": [
+  {
+   "class": "HK-D2",
+   "cap": "279",
+   "section": "s100",
+   "decision": "dismissed",
+   "reason": "historical reference in savings/repeal context",
+   "detail": {
+    "target": "23",
+    "lang": "en",
+    "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("
+   }
+  },
+  {
+   "class": "HK-D2",
+   "cap": "279",
+   "section": "s100",
+   "decision": "dismissed",
+   "reason": "historical reference in savings/repeal context",
+   "detail": {
+    "target": "26",
+    "lang": "en",
+    "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("
+   }
+  }
+ ]
+}

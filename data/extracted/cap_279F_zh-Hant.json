@@ -1,0 +1,1664 @@
+{
+ "cap": "279F",
+ "is_subsidiary": true,
+ "lang": "zh-Hant",
+ "title": "第279章，附屬法例F",
+ "doc_status": "In effect",
+ "doc_date": "2026-08-01",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/zh-Hant/cap_279F_20260801000000_zh-Hant_c.xml",
+ "xml_sha256": "c58d6d8344a24a43b5230ec1591e3a0bd62e26f18467113e2c97b4f495ccde08",
+ "xml_bytes": 39529,
+ "extracted_at": "2026-12-16T16:07:37+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "",
+   "reason": "omittedAsSpent",
+   "status": "omitted",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.",
+   "full_text": "1.(已失時效而略去——2012年第2號編輯修訂紀錄)",
+   "notes": [
+    "(已失時效而略去——2012年第2號編輯修訂紀錄)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "2012年第2號編輯修訂紀錄)",
+     "href": "/hk/2012/er2",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "釋義",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2026-08-01",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 18,
+   "text": "2.釋義在本命令中，除文意另有所指外 ——公開考試 (public examination)指 ——(a)香港中學會考；(ab)香港中學文憑考試； (b)香港高等程度會考；(c)香港高級程度會考；或(d)常任秘書長認為頒授的成績與在(a)、(ab)、(b)或(c)段所提及的考試中取得的成績相等的任何考試； 指明院校 (specified institution)指以下任何院校 —— (a)由《嶺南大學條例》(第1165章)設立的嶺南大學； (b)由《香港敎育大學條例》(第444章)設立的香港敎育大學； (c)由《香港大學條例》(第1053章)設立的香港大學； (d)由《香港理工大學條例》(第1075章)設立的香港理工大學； (e)由《香港中文大學條例》(第1109章)設立的香港中文大學； (f)由《香港浸會大學條例》(第1126章)設立的香港浸會大學； (g)由《香港城市大學條例》(第1132章)設立的香港城市大學； (h)由《香港演藝學院條例》(第1135章)設立的香港演藝學院； (i)由《香港科技大學條例》(第1141章)設立的香港科技大學； (j)由《香港都會大學條例》(第1145章)設立的香港都會大學； (k)任何《專上學院條例》(第320章)所界定的註冊學院； 科學實驗室 (science laboratory)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；學校工場 (school workshop)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；獲豁免學校 (exempted school)指符合以下規定的學校 ——(a)提供幼兒、幼稚園、小學、中學或專上教育以外的任何教育課程；及(b)並非全部或局部由政府津貼所資助。",
+   "full_text": "2.釋義在本命令中，除文意另有所指外 ——公開考試 (public examination)指 ——(a)香港中學會考；(ab)香港中學文憑考試； (2012年第24號法律公告)(b)香港高等程度會考；(c)香港高級程度會考；或(d)常任秘書長認為頒授的成績與在(a)、(ab)、(b)或(c)段所提及的考試中取得的成績相等的任何考試； (2012年第24號法律公告) 指明院校 (specified institution)指以下任何院校 —— (a)由《嶺南大學條例》(第1165章)設立的嶺南大學； (b)由《香港敎育大學條例》(第444章)設立的香港敎育大學； (2016年第6號第2條) (c)由《香港大學條例》(第1053章)設立的香港大學； (d)由《香港理工大學條例》(第1075章)設立的香港理工大學； (e)由《香港中文大學條例》(第1109章)設立的香港中文大學； (f)由《香港浸會大學條例》(第1126章)設立的香港浸會大學； (g)由《香港城市大學條例》(第1132章)設立的香港城市大學； (h)由《香港演藝學院條例》(第1135章)設立的香港演藝學院； (i)由《香港科技大學條例》(第1141章)設立的香港科技大學； (j)由《香港都會大學條例》(第1145章)設立的香港都會大學； (2021年第22號第2條) (k)任何《專上學院條例》(第320章)所界定的註冊學院； (2025年第28號第40條) 科學實驗室 (science laboratory)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；學校工場 (school workshop)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；獲豁免學校 (exempted school)指符合以下規定的學校 ——(a)提供幼兒、幼稚園、小學、中學或專上教育以外的任何教育課程；及(b)並非全部或局部由政府津貼所資助。",
+   "notes": [
+    "(2012年第24號法律公告)",
+    "(2012年第24號法律公告)",
+    "(2016年第6號第2條)",
+    "(2021年第22號第2條)",
+    "(2025年第28號第40條)"
+   ],
+   "defs": [
+    {
+     "term": "公開考試 (",
+     "term_en": "public examination)指 ——",
+     "name": "公開考試",
+     "text": "公開考試 (public examination)指 ——(a)香港中學會考；(ab)香港中學文憑考試； (2012年第24號法律公告)(b)香港高等程度會考；(c)香港高級程度會考；或(d)常任秘書長認為頒授的成績與在(a)、(ab)、(b)或(c)段所提及的考試中取得的成績相等的任何考試； (2012年第24號法律公告)"
+    },
+    {
+     "term": "指明院校 (",
+     "term_en": "specified institution)指以下任何院校 ——",
+     "name": "指明院校",
+     "text": "指明院校 (specified institution)指以下任何院校 —— (a)由《嶺南大學條例》(第1165章)設立的嶺南大學； (b)由《香港敎育大學條例》(第444章)設立的香港敎育大學； (2016年第6號第2條) (c)由《香港大學條例》(第1053章)設立的香港大學； (d)由《香港理工大學條例》(第1075章)設立的香港理工大學； (e)由《香港中文大學條例》(第1109章)設立的香港中文大學； (f)由《香港浸會大學條例》(第1126章)設立的香港浸會大學； (g)由《香港城市大學條例》(第1132章)設立的香港城市大學； (h)由《香港演藝學院條例》(第1135章)設立的香港演藝學院； (i)由《香港科技大學條例》(第1141章)設立的香港科技大學； (j)由《香港都會大學條例》(第1145章)設立的香港都會大學； (2021年第22號第2條) (k)任何《專上學院條例》(第320章)所界定的註冊學院； (2025年第28號第40條)"
+    },
+    {
+     "term": "科學實驗室 (",
+     "term_en": "science laboratory)的涵義與《教育規例》(",
+     "name": "科學實驗室",
+     "text": "科學實驗室 (science laboratory)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；"
+    },
+    {
+     "term": "學校工場 (",
+     "term_en": "school workshop)的涵義與《教育規例》(",
+     "name": "學校工場",
+     "text": "學校工場 (school workshop)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；"
+    },
+    {
+     "term": "獲豁免學校 (",
+     "term_en": "exempted school)指符合以下規定的學校 ——",
+     "name": "獲豁免學校",
+     "text": "獲豁免學校 (exempted school)指符合以下規定的學校 ——(a)提供幼兒、幼稚園、小學、中學或專上教育以外的任何教育課程；及(b)並非全部或局部由政府津貼所資助。"
+    }
+   ],
+   "refs": [
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "香港中學文憑考試；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "常任秘書長認為頒授的成績與在(a)、(ab)、(b)或(c)段所提及的考試中取得的成績相等的任何考試；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1165章)設立的嶺南大學；",
+     "href": "/hk/cap1165",
+     "kind": "cap_ref",
+     "target_cap": "1165",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《嶺南大學條例》(第1165章)設立的嶺南大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第444章)設立的香港敎育大學；",
+     "href": "/hk/cap444",
+     "kind": "cap_ref",
+     "target_cap": "444",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港敎育大學條例》(第444章)設立的香港敎育大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2016年第6號第2條)",
+     "href": "hk/2016/6",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港敎育大學條例》(第444章)設立的香港敎育大學；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1053章)設立的香港大學；",
+     "href": "/hk/cap1053",
+     "kind": "cap_ref",
+     "target_cap": "1053",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港大學條例》(第1053章)設立的香港大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1075章)設立的香港理工大學；",
+     "href": "/hk/cap1075",
+     "kind": "cap_ref",
+     "target_cap": "1075",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港理工大學條例》(第1075章)設立的香港理工大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1109章)設立的香港中文大學；",
+     "href": "/hk/cap1109",
+     "kind": "cap_ref",
+     "target_cap": "1109",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港中文大學條例》(第1109章)設立的香港中文大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1126章)設立的香港浸會大學；",
+     "href": "/hk/cap1126",
+     "kind": "cap_ref",
+     "target_cap": "1126",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港浸會大學條例》(第1126章)設立的香港浸會大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1132章)設立的香港城市大學；",
+     "href": "/hk/cap1132",
+     "kind": "cap_ref",
+     "target_cap": "1132",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港城市大學條例》(第1132章)設立的香港城市大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1135章)設立的香港演藝學院；",
+     "href": "/hk/cap1135",
+     "kind": "cap_ref",
+     "target_cap": "1135",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港演藝學院條例》(第1135章)設立的香港演藝學院；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1141章)設立的香港科技大學；",
+     "href": "/hk/cap1141",
+     "kind": "cap_ref",
+     "target_cap": "1141",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港科技大學條例》(第1141章)設立的香港科技大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1145章)設立的香港都會大學；",
+     "href": "/hk/cap1145",
+     "kind": "cap_ref",
+     "target_cap": "1145",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港都會大學條例》(第1145章)設立的香港都會大學；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2021年第22號第2條)",
+     "href": "/hk/2021/22",
+     "kind": "ordinance_ref",
+     "target_cap": "2021/22",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "由《香港都會大學條例》(第1145章)設立的香港都會大學；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第320章)所界定的註冊學院；",
+     "href": "/hk/cap320",
+     "kind": "cap_ref",
+     "target_cap": "320",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何《專上學院條例》(第320章)所界定的註冊學院；",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "2025年第28號第40條)",
+     "href": "/hk/2025/28",
+     "kind": "ordinance_ref",
+     "target_cap": "2025/28",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "任何《專上學院條例》(第320章)所界定的註冊學院；",
+     "in_source_note": true,
+     "block_kind": "content"
+    },
+    {
+     "text": "第279章，附屬法例A)",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "科學實驗室 (science laboratory)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第2條中該詞的涵義相同；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s2",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s2",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "科學實驗室 (science laboratory)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第279章，附屬法例A)",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "學校工場 (school workshop)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；",
+     "in_source_note": false,
+     "block_kind": "def"
+    },
+    {
+     "text": "第2條中該詞的涵義相同；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s2",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s2",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "學校工場 (school workshop)的涵義與《教育規例》(第279章，附屬法例A)第2條中該詞的涵義相同；",
+     "in_source_note": false,
+     "block_kind": "def"
+    }
+   ]
+  },
+  {
+   "name": "s3",
+   "num": "3",
+   "heading": "關於費用的豁免",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s3",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "3.關於費用的豁免獲豁免學校及其擁有人、校董、校監、校長及教員，在符合附表1第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+   "full_text": "3.關於費用的豁免獲豁免學校及其擁有人、校董、校監、校長及教員，在符合附表1第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表1第2部所指明的條件下，均獲豁免受該",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "1",
+     "cross_context": false,
+     "block_text": "獲豁免學校及其擁有人、校董、校監、校長及教員，在符合附表1第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "附表",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲豁免學校及其擁有人、校董、校監、校長及教員，在符合附表1第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1部所指明的條文規定管限。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲豁免學校及其擁有人、校董、校監、校長及教員，在符合附表1第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s4",
+   "num": "4",
+   "heading": "關於僱用教員的豁免",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s4",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 3,
+   "text": "4.關於僱用教員的豁免(1)除第(2)款另有規定外，獲豁免學校及其校董、校監及校長，在符合附表2第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。(2)第(1)款所指的豁免並不就以下的人而適用 ——(a)須在教學過程中於科學實驗室內進行或督導實驗或示範的人；(b)須在教學過程中於學校工場內進行或督導實習活動的人；或(c)須任教體育科的人。",
+   "full_text": "4.關於僱用教員的豁免(1)除第(2)款另有規定外，獲豁免學校及其校董、校監及校長，在符合附表2第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。(2)第(1)款所指的豁免並不就以下的人而適用 ——(a)須在教學過程中於科學實驗室內進行或督導實驗或示範的人；(b)須在教學過程中於學校工場內進行或督導實習活動的人；或(c)須任教體育科的人。",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表2第2部所指明的條件下，均獲豁免受該",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "2",
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校及其校董、校監及校長，在符合附表2第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "附表",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校及其校董、校監及校長，在符合附表2第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1部所指明的條文規定管限。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校及其校董、校監及校長，在符合附表2第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s5",
+   "num": "5",
+   "heading": "關於教員資格的豁免",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s5",
+   "part": null,
+   "part_heading": null,
+   "subsections": [
+    "1",
+    "2"
+   ],
+   "paragraph_count": 3,
+   "text": "5.關於教員資格的豁免(1)除第(2)款另有規定外，獲豁免學校的教員，在符合附表3第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。(2)第(1)款所指的豁免並不就以下的教員而適用 ——(a)須在教學過程中於科學實驗室內進行或督導實驗或示範的教員；(b)須在教學過程中於學校工場內進行或督導實習活動的教員；或(c)須任教體育科的教員。",
+   "full_text": "5.關於教員資格的豁免(1)除第(2)款另有規定外，獲豁免學校的教員，在符合附表3第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。(2)第(1)款所指的豁免並不就以下的教員而適用 ——(a)須在教學過程中於科學實驗室內進行或督導實驗或示範的教員；(b)須在教學過程中於學校工場內進行或督導實習活動的教員；或(c)須任教體育科的教員。",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表3第2部所指明的條件下，均獲豁免受該",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "3",
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校的教員，在符合附表3第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "附表",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校的教員，在符合附表3第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1部所指明的條文規定管限。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "除第(2)款另有規定外，獲豁免學校的教員，在符合附表3第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s6",
+   "num": "6",
+   "heading": "關於校長的豁免",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s6",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "6.關於校長的豁免獲豁免學校的校董、校監、校長及教員，在符合附表4第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+   "full_text": "6.關於校長的豁免獲豁免學校的校董、校監、校長及教員，在符合附表4第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表4第2部所指明的條件下，均獲豁免受該",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "4",
+     "cross_context": false,
+     "block_text": "獲豁免學校的校董、校監、校長及教員，在符合附表4第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "附表",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲豁免學校的校董、校監、校長及教員，在符合附表4第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    },
+    {
+     "text": "第1部所指明的條文規定管限。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "獲豁免學校的校董、校監、校長及教員，在符合附表4第2部所指明的條件下，均獲豁免受該附表第1部所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  },
+  {
+   "name": "s7",
+   "num": "7",
+   "heading": "關於假期及授課時間的豁免",
+   "reason": "inEffect",
+   "status": "operational",
+   "startPeriod": "2012-08-02",
+   "temporalId": "s7",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "7.關於假期及授課時間的豁免獲豁免學校及其校董、校監及校長，均獲豁免受附表5所指明的條文規定管限。",
+   "full_text": "7.關於假期及授課時間的豁免獲豁免學校及其校董、校監及校長，均獲豁免受附表5所指明的條文規定管限。",
+   "notes": [],
+   "defs": [],
+   "refs": [
+    {
+     "text": "附表5所指明的條文規定管限。",
+     "href": null,
+     "kind": "schedule_ref",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": "5",
+     "cross_context": false,
+     "block_text": "獲豁免學校及其校董、校監及校長，均獲豁免受附表5所指明的條文規定管限。",
+     "in_source_note": false,
+     "block_kind": "content"
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "name": "sch1",
+   "num": "附表1",
+   "heading": "費用",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。",
+   "refs": [
+    {
+     "text": "第3條]",
+     "href": "/hk/cap279F/s3",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第279章，附屬法例A)的以下條文 ——",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第61條(禁止收取費用總額以外的其他費用)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s61",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s61",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第62(1)條(繳費方法)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s62",
+     "target_subref": "(1)",
+     "targets": [
+      {
+       "section": "s62",
+       "subref": "(1)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第65條(批准更改費用)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s65",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s65",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第66條(禁止未經常任秘書長准許而收費)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s66",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s66",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    },
+    {
+     "text": "第67條(展示證明書的職責)。",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s67",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s67",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表1[第3條]費用第1部獲豁免的條文1.本條例第14(1)(d)、(g)及(p)條(拒絕為學校註冊的理由)。2.《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第61條(禁止收取費用總額以外的其他費用)；(b)第62(1)條(繳費方法)；(c)第65條(批准更改費用)；(d)第66條(禁止未經常任秘書長准許而收費)；(e)第67條(展示證明書的職責)。第2部豁免條件1.教育課程的費用總額須按每月等額計算。除第一期的費用外，每期的費用須在該教育課程進行期間的每月的首個上學日或之後收取。2.每個提供的課程的費用總額(包括每期的費用及期數)均須在獲豁免學校的校舍內的顯眼處展示。3.在繳付費用後，學生須獲發正式收據，該收據須蓋上獲豁免學校的印章及由該校校監簽署，並須載有以下資料 ——(a)在該校的註冊證明書或臨時註冊證明書內指明的學校名稱；(b)學生姓名；(c)課程名稱；(d)在該校的註冊證明書或臨時註冊證明書內指明的在校舍內的上課地點；(e)收取費用的日期及款額；及(f)繳付費用所涵蓋的月份。4.學生在報讀任何課程前，須獲發一份載有課程詳情、費用、獲豁免學校的校長及教員的資料和退款政策及程序的單張。"
+    }
+   ]
+  },
+  {
+   "name": "sch2",
+   "num": "附表2",
+   "heading": "僱用教員",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備 ——(a)任何指明院校的認可學位；或(b)常任秘書長認為相當於認可學位的資格。4.教員被要求教授的科目，只可以是該教員取得資格或在公開考試中取得合格成績的科目。5.獲豁免學校的校監須 ——(a)於任何教員開始在該校任教的一個月內，將該教員的姓名、身分證號碼、資格及首次聘任的日期，以書面向常任秘書長作出報告；(b)在報告內包括一項書面陳述，證明關於該教員的資料屬正確；及(c)採取合理步驟以確保該教員聲稱取得的資格是真確的。6.本部第7條所指明的人除非符合以下規定，否則不得在獲豁免學校任教 ——(a)該人是檢定教員，而其註冊並沒有根據本條例第47條被取消；或(b)該人有准用教員許可證，而該許可證並沒有根據本條例第52條被取消。7.本部第6條所提述的人為 ——(a)在香港或其他地方被裁定犯侵害人身、涉及暴力對待兒童或虐待兒童的罪行的人；(b)被裁定犯《刑事罪行條例》(第200章)第XII部(該部處理性罪行)或《防止兒童色情物品條例》(第579章)所訂的罪行的人；或 (c)(在不影響(a)及(b)段的原則下)在香港或其他地方被裁定犯任何罪行並被判處扣押刑罰、感化令、社會服務令或罰款超過$10,000的人。",
+   "refs": [
+    {
+     "text": "第4條]",
+     "href": "/hk/cap279F/s4",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "39(2)(d)及(e)條(校監的職責)；",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第42條(教員須為檢定教員或准用教員)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s42",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s42",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第48條(可申請僱用准用教員的情況)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s48",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s48",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第49條(僱用准用教員的申請)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s49",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s49",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第50條(准用教員許可證)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s50",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s50",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第51條(拒絕發出准用教員許可證的理由)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s51",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s51",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第52條(取消准用教員許可證的理由)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "87(3)(f)及(5)條(罪行及刑罰)。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第7條所指明的人除非符合以下規定，否則不得在獲豁免學校任教 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s7",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s7",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第47條被取消；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s47",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s47",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第52條被取消。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第6條所提述的人為 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s6",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s6",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第200章)第XII部(該部處理性罪行)或《防止兒童色情物品條例》(",
+     "href": "/hk/cap200",
+     "kind": "cap_ref",
+     "target_cap": "200",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "第579章)所訂的罪行的人；或",
+     "href": "/hk/cap579",
+     "kind": "cap_ref",
+     "target_cap": "579",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    },
+    {
+     "text": "2004年第113號法律公告)",
+     "href": "/hk/2004/ln113",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2[第4條]僱用教員第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(d)及(e)條(校監的職責)；(b)第42條(教員須為檢定教員或准用教員)；(c)第48條(可申請僱用准用教員的情況)；(d)第49條(僱用准用教員的申請)；(e)第50條(准用教員許可證)；(f)第51條(拒絕發出准用教員許可證的理由)；(g)第52條(取消准用教員許可證的理由)；(h)第87(3)(f)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中"
+    }
+   ]
+  },
+  {
+   "name": "sch3",
+   "num": "附表3",
+   "heading": "教員資格",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備 ——(a)任何指明院校的認可學位；或(b)常任秘書長認為相當於認可學位的資格。4.教員被要求教授的科目，只可以是該教員取得資格或在公開考試中取得合格成績的科目。5.本部第6條所指明的人除非符合以下規定，否則不得在獲豁免學校任教 ——(a)該人是檢定教員，而其註冊並沒有根據本條例第47條被取消；或(b)該人有准用教員許可證，而該許可證並沒有根據本條例第52條被取消。6.本部第5條所提述的人為 ——(a)在香港或其他地方被裁定犯侵害人身、涉及暴力對待兒童或虐待兒童的罪行的人；(b)被裁定犯《刑事罪行條例》(第200章)第XII部(該部處理性罪行)或《防止兒童色情物品條例》(第579章)所訂的罪行的人；或 (c)(在不影響(a)及(b)段的原則下)在香港或其他地方被裁定犯任何罪行並被判處扣押刑罰、感化令、社會服務令或罰款超過$10,000的人。",
+   "refs": [
+    {
+     "text": "第5條]",
+     "href": "/hk/cap279F/s5",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第42條(教員須為檢定教員或准用教員)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s42",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s42",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第67(d)條(常任秘書長可要求會晤或更詳盡資料)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s67",
+     "target_subref": "(d)",
+     "targets": [
+      {
+       "section": "s67",
+       "subref": "(d)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "87(3)(e)及(5)條(罪行及刑罰)。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "2012年第24號法律公告)",
+     "href": "/hk/2012/ln24",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第6條所指明的人除非符合以下規定，否則不得在獲豁免學校任教 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s6",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s6",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第47條被取消；或",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s47",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s47",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第52條被取消。",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s52",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s52",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第5條所提述的人為 ——",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s5",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s5",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第200章)第XII部(該部處理性罪行)或《防止兒童色情物品條例》(",
+     "href": "/hk/cap200",
+     "kind": "cap_ref",
+     "target_cap": "200",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "第579章)所訂的罪行的人；或",
+     "href": "/hk/cap579",
+     "kind": "cap_ref",
+     "target_cap": "579",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    },
+    {
+     "text": "2004年第113號法律公告)",
+     "href": "/hk/2004/ln113",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表3[第5條]教員資格第1部獲豁免的條文本條例的以下條文 ——(a)第42條(教員須為檢定教員或准用教員)；(b)第67(d)條(常任秘書長可要求會晤或更詳盡資料)；(c)第87(3)(e)及(5)條(罪行及刑罰)。第2部豁免條件1.在獲豁免學校任教的教員須具備准用教員的最低資格，即 —— (a)持有一張或兩張香港中學會考證書，其中總共有5個不同科目成績達E級或以上，包括 —— (i)英國語文(課程乙)，或常任秘書長認為相當於該證書E級或以上水平的英國語文程度；或(ii)中國語文；或 (b)持有一張或兩張香港中學文憑考試證書，其中總共有5個不同的下述科目 ——(i)英國語文或中國語文，成績達第2級或以上；(ii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；(B)一個應用學習科目中的科目，成績為“達標”或“達標並表現優異”；或(C)一個其他語言科目中的科目，成績達E級或以上；及(iii)2個科目，其中每個科目均是 ——(A)一個新高中科目中的科目，成績達第2級或以上；或(B)一個其他語言科目中的科目，成績達E級或以上。 2.在獲豁免學校任教中四或中五年級的教員須具備 ——(a)任何指明院校所發出的高級文憑，或任何指明院校的副學士學位；或(b)常任秘書長認為相當於高級文憑或副學士學位的資格。3.在獲豁免學校任教中六或中七年級或專上課程的教員須具備"
+    }
+   ]
+  },
+  {
+   "name": "sch4",
+   "num": "附表4",
+   "heading": "校長",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。",
+   "refs": [
+    {
+     "text": "第6條]",
+     "href": "/hk/cap279F/s6",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第39(2)(c)條(校監的職責)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s39",
+     "target_subref": "(2)(c)",
+     "targets": [
+      {
+       "section": "s39",
+       "subref": "(2)(c)"
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第53條(學校首任校長的批准)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s53",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s53",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第54條(拒絕批准出任校長的理由)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s54",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s54",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第55條(校長的任期)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s55",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s55",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第56條(撤回批准校長的理由)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s56",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s56",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第57條(其後的校長的批准)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s57",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s57",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第58AA條(獲推薦的人執行校長的職能)；",
+     "href": null,
+     "kind": "internal",
+     "target_cap": null,
+     "target_section": "s58AA",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s58AA",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "87(2)(c)及",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "(3)(g)條(罪行及刑罰)。",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第279章，附屬法例A)",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    },
+    {
+     "text": "第94條要求的任何其他資料；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s94",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s94",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表4[第6條]校長第1部獲豁免的條文本條例的以下條文 ——(a)第39(2)(c)條(校監的職責)；(b)第53條(學校首任校長的批准)；(c)第54條(拒絕批准出任校長的理由)；(d)第55條(校長的任期)；(e)第56條(撤回批准校長的理由)；(f)第57條(其後的校長的批准)；(g)第58AA條(獲推薦的人執行校長的職能)；(h)第87(2)(c)及(3)(g)條(罪行及刑罰)。第2部豁免條件獲豁免學校的校監須 ——(a)委任一位教員出任該校的校長；(b)於委任校長後的一個月內，將關於該校長的以下詳情以書面通知常任秘書長 ——(i)姓名；(ii)身分證號碼；(iii)資格；(iv)出生日期；(v)校長的委任的生效日期；及(vi)常任秘書長根據《教育規例》(第279章，附屬法例A)第94條要求的任何其他資料；(c)在(b)段所指的詳情有任何更改的情況下，於得悉有關更改的一個月內，將有關更改以書面通知常任秘書長。"
+    }
+   ]
+  },
+  {
+   "name": "sch5",
+   "num": "附表5",
+   "heading": "假期及授課時間",
+   "status": "inEffect",
+   "startPeriod": "2012-08-02",
+   "text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。",
+   "refs": [
+    {
+     "text": "第7條]",
+     "href": "/hk/cap279F/s7",
+     "kind": "other_href",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第279章，附屬法例A)的以下條文 ——",
+     "href": "/hk/cap279A",
+     "kind": "cap_ref",
+     "target_cap": "279A",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第79條(學校假期的通知)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s79",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s79",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第80條(假期的限制)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s80",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s80",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第81條(常任秘書長可拒絕批准)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s81",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s81",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第82條(常任秘書長可規定學校批假)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s82",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s82",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第83條(張貼假期表)；",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s83",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s83",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    },
+    {
+     "text": "第89條(授課時間)。",
+     "href": null,
+     "kind": "internal_cross_context",
+     "target_cap": null,
+     "target_section": "s89",
+     "target_subref": null,
+     "targets": [
+      {
+       "section": "s89",
+       "subref": null
+      }
+     ],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "附表5[第7條]假期及授課時間獲豁免的條文《教育規例》(第279章，附屬法例A)的以下條文 ——(a)第79條(學校假期的通知)；(b)第80條(假期的限制)；(c)第81條(常任秘書長可拒絕批准)；(d)第82條(常任秘書長可規定學校批假)；(e)第83條(張貼假期表)；(f)第89條(授課時間)。"
+    }
+   ]
+  }
+ ]
+}

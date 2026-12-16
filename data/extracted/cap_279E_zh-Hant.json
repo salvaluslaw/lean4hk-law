@@ -1,0 +1,168 @@
+{
+ "cap": "279E",
+ "is_subsidiary": true,
+ "lang": "zh-Hant",
+ "title": "第279章，附屬法例E",
+ "doc_status": "Repealed",
+ "doc_date": "1997-12-01",
+ "doc_type": "cap",
+ "xml_file": "corpus/raw/xml/zh-Hant/cap_279E_19971201000000_zh-Hant_c.xml",
+ "xml_sha256": "00ff47ff9f1d35474a5cc574df9c2fb2f895f07be3794000caca16df10c530e5",
+ "xml_bytes": 2774,
+ "extracted_at": "2026-12-16T16:07:37+08:00",
+ "extractor": "lean4HKLaw/0.1 extract_sections.py",
+ "parts": [],
+ "sections": [
+  {
+   "name": "s1",
+   "num": "1",
+   "heading": "",
+   "reason": "repealed",
+   "status": "repealed",
+   "startPeriod": "1997-12-01",
+   "temporalId": "s1",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "1.",
+   "full_text": "1.(由1996年第50號第44條廢除)",
+   "notes": [
+    "(由1996年第50號第44條廢除)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1996年第50號第44條廢除)",
+     "href": "/hk/1996/50",
+     "kind": "ordinance_ref",
+     "target_cap": "1996/50",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s2",
+   "num": "2",
+   "heading": "",
+   "reason": "repealed",
+   "status": "repealed",
+   "startPeriod": "1997-12-01",
+   "temporalId": "s2",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "2.",
+   "full_text": "2.(由1996年第50號第44條廢除)",
+   "notes": [
+    "(由1996年第50號第44條廢除)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1996年第50號第44條廢除)",
+     "href": "/hk/1996/50",
+     "kind": "ordinance_ref",
+     "target_cap": "1996/50",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  },
+  {
+   "name": "s3",
+   "num": "3",
+   "heading": "",
+   "reason": "repealed",
+   "status": "repealed",
+   "startPeriod": "1997-12-01",
+   "temporalId": "s3",
+   "part": null,
+   "part_heading": null,
+   "subsections": [],
+   "paragraph_count": 0,
+   "text": "3.",
+   "full_text": "3.(由1996年第50號第44條廢除)",
+   "notes": [
+    "(由1996年第50號第44條廢除)"
+   ],
+   "defs": [],
+   "refs": [
+    {
+     "text": "1996年第50號第44條廢除)",
+     "href": "/hk/1996/50",
+     "kind": "ordinance_ref",
+     "target_cap": "1996/50",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "",
+     "in_source_note": true,
+     "block_kind": "sourceNote"
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "name": "sch1",
+   "num": "附表1",
+   "heading": "",
+   "status": "repealed",
+   "startPeriod": "1997-12-01",
+   "text": "附表1",
+   "refs": [
+    {
+     "text": "1996年第50號第44條廢除)",
+     "href": "/hk/1996/50",
+     "kind": "ordinance_ref",
+     "target_cap": "1996/50",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表1"
+    }
+   ]
+  },
+  {
+   "name": "sch2",
+   "num": "附表2",
+   "heading": "",
+   "status": "repealed",
+   "startPeriod": "1997-12-01",
+   "text": "附表2",
+   "refs": [
+    {
+     "text": "1996年第50號第44條廢除)",
+     "href": "/hk/1996/50",
+     "kind": "ordinance_ref",
+     "target_cap": "1996/50",
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": false,
+     "block_text": "附表2"
+    }
+   ]
+  }
+ ]
+}

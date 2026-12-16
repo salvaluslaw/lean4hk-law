@@ -1,0 +1,6 @@
+name = "Lean4HKLaw"
+version = "0.1.0"
+defaultTargets = ["Lean4HKLaw"]
+
+[[lean_lib]]
+name = "Lean4HKLaw"
