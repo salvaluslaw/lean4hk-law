@@ -139,6 +139,6 @@ Tools：`search_sections`、`get_section`、`list_findings`、`statute_status`�
 
 ## 七、授權與免責
 
-- 本專案代碼／文件：MIT License（見 `LICENSE`）。
+- 本專案代碼／文件：MIT License（見 `LICENSE`；只適用於本專案代碼／文件）。
 - 香港法例文本：© 香港特別行政區政府（HKeL / data.gov.hk 開放數據條款），本 repo 唔主張版權。
 - 本專案僅供研究；**唔係法律意見**。
