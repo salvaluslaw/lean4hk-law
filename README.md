@@ -1,5 +1,7 @@
 # Lean4HK_Law — 香港教學法律 Lean 4 形式化（agent 流水線 + Lean 驗證）
 
+**GitHub**：https://github.com/salvaluslaw/lean4hk-law · CI：Lean build + zero-trust audit（passing）· Licence：MIT（code/docs）
+
 > **範圍（phase 1）**：香港教學法律（Hong Kong education / teaching law），以官方
 > Hong Kong e-Legislation（HKeL）open data XML 為唯一語料來源。
 > 其他法律範疇留待後續 phase（見 `data/scope_education.json` 的 `next_phase`）。
