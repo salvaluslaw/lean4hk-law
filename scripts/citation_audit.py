@@ -38,8 +38,9 @@ from common import (  # noqa: E402
     CITATIONS, EXTRACTED, FINDINGS, INDEX_DIR, LANG_CODES, load_scope, now_iso,
     read_json, write_json,
 )
+from normalize import numeric_tokens as _normalised_numeric_tokens  # noqa: E402
 
-DETECTOR_VERSION = "0.1.0"
+DETECTOR_VERSION = "0.2.0"
 NUM_RE = re.compile(r"\$[\d,]+|\d+(?:\.\d+)?")
 HISTORICAL_RE_ZH = re.compile(r"(?:廢除|撤銷|刪除)[^。；]{0,40}$")
 HISTORICAL_RE_EN = re.compile(r"repeal(?:ed|s|ing)?[^.;]{0,60}$", re.I)
@@ -67,8 +68,9 @@ def index_status() -> dict[str, dict]:
     return out
 
 
-def numeric_tokens(text: str) -> Counter:
-    return Counter(NUM_RE.findall(text or ""))
+def numeric_tokens(text: str, lang: str = "en") -> Counter:
+    """Normalised numeric token multiset (see scripts/normalize.py)."""
+    return _normalised_numeric_tokens(text or "", lang)
 
 
 def load_scope_caps(scope: dict) -> list[str]:
@@ -89,12 +91,23 @@ class Findings:
         self.items: list[dict] = []
         self.triage: list[dict] = []
         self._counters: Counter = Counter()
+        self._used_ids: set[str] = set()
+
+    def _make_id(self, cls: str, cap: str, section: str | None, subtype: str) -> str:
+        slug = f"{cls}-{cap}-{section or 'all'}-{subtype}"
+        fid = slug
+        n = 1
+        while fid in self._used_ids:
+            n += 1
+            fid = f"{slug}-{n}"
+        self._used_ids.add(fid)
+        return fid
 
     def add(self, cls: str, cap: str, section: str | None, subtype: str, detail: dict,
             quote_zh: str = "", quote_en: str = "", triage: str = "candidate",
             triage_note: str = "") -> None:
         self._counters[cls] += 1
-        fid = f"{cls}-{self._counters[cls]:04d}"
+        fid = self._make_id(cls, cap, section, subtype)
         self.items.append({
             "id": fid,
             "class": cls,
@@ -196,11 +209,23 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
             F.add("HK-D7", cap, name, "heading_presence_divergence",
                   {"zh_heading": z.get("heading"), "en_heading": e.get("heading")})
         # numeric token divergence (body text only, notes excluded)
-        nz, ne = numeric_tokens(z.get("text", "")), numeric_tokens(e.get("text", ""))
+        nz = numeric_tokens(z.get("text", ""), "zh-Hant")
+        ne = numeric_tokens(e.get("text", ""), "en")
         if nz != ne:
-            F.add("HK-D4", cap, name, "numeric_token_divergence",
-                  {"only_zh": dict(nz - ne), "only_en": dict(ne - nz)},
-                  quote_zh=z["text"][:240], quote_en=e["text"][:240])
+            diff_keys = set(nz - ne) | set(ne - nz)
+            if diff_keys <= {"1"}:
+                F.dismiss("HK-D4", cap, name,
+                          "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+                          {"only_zh": dict(nz - ne), "only_en": dict(ne - nz)})
+            else:
+                F.add("HK-D4", cap, name, "numeric_token_divergence",
+                      {"only_zh": dict(nz - ne), "only_en": dict(ne - nz),
+                       "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label v1"},
+                      quote_zh=z["text"][:240], quote_en=e["text"][:240])
+        # Official XML metadata defect: @name/@value disagrees with displayed <num>.
+        for mm in (z.get("subsection_attr_mismatches") or []):
+            F.dismiss("HK-D4", cap, name, "official XML subsection @name attribute disagrees with displayed <num> label; extractor uses displayed label",
+                      {"lang": "zh-Hant", **mm})
         # HK-D5 reference-set divergence
         def refset(s, kinds):
             vals = set()
@@ -216,11 +241,23 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
                     vals.add(r.get("target_cap") or "")
             vals.discard("")
             return sorted(vals)
+        def ref_target_in_text(num: str, text: str) -> bool:
+            if not num:
+                return False
+            return re.search(r"(?<![0-9A-Za-z])" + re.escape(num) + r"(?![0-9A-Za-z])", text or "") is not None
         zi, ei = refset(z, {"internal"}), refset(e, {"internal"})
         if zi != ei:
-            F.add("HK-D5", cap, name, "internal_ref_set_divergence",
-                  {"only_zh": sorted(set(zi) - set(ei)), "only_en": sorted(set(ei) - set(zi))},
-                  quote_zh=z["text"][:240], quote_en=e["text"][:240])
+            only_zh, only_en = sorted(set(zi) - set(ei)), sorted(set(ei) - set(zi))
+            markup_only = all(ref_target_in_text(t[1:], e.get("text", "")) for t in only_zh) and \
+                          all(ref_target_in_text(t[1:], z.get("text", "")) for t in only_en)
+            if markup_only:
+                F.dismiss("HK-D5", cap, name,
+                          "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+                          {"only_zh": only_zh, "only_en": only_en})
+            else:
+                F.add("HK-D5", cap, name, "internal_ref_set_divergence",
+                      {"only_zh": only_zh, "only_en": only_en},
+                      quote_zh=z["text"][:240], quote_en=e["text"][:240])
         zc, ec = refset(z, {"cap_ref"}), refset(e, {"cap_ref"})
         if zc != ec:
             F.add("HK-D5", cap, name, "cap_ref_set_divergence",

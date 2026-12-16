@@ -6,7 +6,8 @@ on:
       - "Lean4HKLaw/**"
       - "Lean4HKLaw.lean"
       - "Audit.lean"
-      - "data/extracted/**"
+      - "data/**"
+      - "corpus/raw/xml/**"
       - "scripts/**"
       - "tests/**"
   pull_request:
@@ -19,7 +20,18 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: "."
-      - name: Zero-trust audit
+      - name: Verify committed corpus XML hashes
+        run: python3 scripts/verify_corpus.py
+      - name: Fetch official HKeL index (titles/statuses only)
+        run: python3 scripts/fetch_legislation.py --index-only
+      - name: Reproducible extract + generate
+        run: |
+          python3 scripts/extract_sections.py --all
+          python3 scripts/gen_lean.py
+          python3 scripts/gen_audit.py
+      - name: Generated artifacts must match committed files
+        run: git diff --exit-code -- data/extracted Lean4HKLaw/Generated Audit.lean
+      - name: Zero-trust audit (exact theorem set + axiom audit)
         run: python3 scripts/audit.py
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v

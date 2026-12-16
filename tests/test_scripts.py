@@ -15,7 +15,14 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import extract_sections as ex  # noqa: E402
 import audit as audit_mod  # noqa: E402
+import gen_audit  # noqa: E402
+import gen_lean  # noqa: E402
+import normalize as nz  # noqa: E402
+import snapshot_manifest  # noqa: E402
 from common import EXTRACTED, FINDINGS, load_scope, read_json  # noqa: E402
+
+NSDECL = 'xmlns:h="http://www.xml.gov.hk/schemas/hklm/1.0"'
+FIXTURES = ROOT / "tests" / "fixtures" / "triage_cases.json"
 
 
 class TestRefParsing(unittest.TestCase):
@@ -88,6 +95,126 @@ class TestCorpus(unittest.TestCase):
         self.assertEqual(len(d["sections"]), 165)
         repealed = [s["num"] for s in d["sections"] if s["reason"] == "repealed"]
         self.assertEqual(repealed, ["4", "7", "7A", "23", "24", "25", "26", "68", "69", "70", "75", "76", "77"])
+
+
+class TestNormalizerFixtures(unittest.TestCase):
+    def test_labelled_cases(self):
+        data = read_json(FIXTURES)
+        self.assertIsNotNone(data)
+        for c in data["cases"]:
+            z = nz.numeric_tokens(c["zh"], "zh-Hant")
+            e = nz.numeric_tokens(c["en"], "en")
+            self.assertEqual(z == e, c["expect_equal"],
+                             f"{c['name']}: zh={dict(z)} en={dict(e)}")
+
+    def test_only_token_one_cases_flagged(self):
+        data = read_json(FIXTURES)
+        one_only = [c for c in data["cases"] if c.get("dismissal_rule") == "token_one_only"]
+        self.assertTrue(one_only)
+        for c in one_only:
+            z = nz.numeric_tokens(c["zh"], "zh-Hant")
+            e = nz.numeric_tokens(c["en"], "en")
+            self.assertFalse(z == e, c["name"])
+            self.assertLessEqual(set(z - e) | set(e - z), {"1"}, c["name"])
+
+
+class TestExtractionFixes(unittest.TestCase):
+    def test_subsection_uses_display_label_and_records_mismatch(self):
+        xml = (f'<section name="s101" reason="inEffect" {NSDECL}>'
+               '<subsection name="5B"><h:num value="5B">(5A)</h:num><content>x</content></subsection>'
+               '<subsection name="5B"><h:num value="5B">(5B)</h:num><content>y</content></subsection>'
+               '</section>')
+        rec = ex.section_record(ex.ET.fromstring(xml), None, "zh-Hant")
+        self.assertEqual(rec["subsections"], ["5A", "5B"])
+        self.assertEqual(rec["subsection_attr_mismatches"],
+                         [{"attr_name": "5B", "display_label": "5A"}])
+
+    def test_zh_ref_fragments_merged(self):
+        xml = (f'<section name="s17" reason="inEffect" {NSDECL}>'
+               '<subsection name="1"><content><leadIn>即使有<ref>第13</ref>及<ref>15條</ref>的規定'
+               '</leadIn></content></subsection></section>')
+        rec = ex.section_record(ex.ET.fromstring(xml), None, "zh-Hant")
+        refs = [r for r in rec["refs"] if r["kind"] == "internal"]
+        self.assertEqual(len(refs), 1)
+        self.assertEqual([t["section"] for t in refs[0]["targets"]], ["s13", "s15"])
+        self.assertEqual(len(refs[0]["merged_fragments"]), 2)
+
+    def test_en_ref_fragments_merged(self):
+        xml = (f'<section name="s17" reason="inEffect" {NSDECL}>'
+               '<subsection name="1"><content><leadIn>Despite <ref>sections 13 and</ref> <ref>15</ref>, '
+               'the Permanent Secretary</leadIn></content></subsection></section>')
+        rec = ex.section_record(ex.ET.fromstring(xml), None, "en")
+        refs = [r for r in rec["refs"] if r["kind"] == "internal"]
+        self.assertEqual(len(refs), 1)
+        self.assertEqual([t["section"] for t in refs[0]["targets"]], ["s13", "s15"])
+
+
+class TestSnapshotManifest(unittest.TestCase):
+    def test_committed_manifest_matches_current_snapshot(self):
+        built = snapshot_manifest.build_manifest()
+        saved = read_json(snapshot_manifest.MANIFEST)
+        self.assertIsNotNone(saved)
+        self.assertEqual(built["caps"], saved["caps"])
+
+    def test_compare_detects_section_count_drift(self):
+        built = snapshot_manifest.build_manifest()
+        mutated = json.loads(json.dumps(built))
+        mutated["caps"]["279"]["zh-Hant"]["sections"] += 1
+        diffs = snapshot_manifest.compare(built, mutated)
+        self.assertTrue(any("sections" in d for d in diffs))
+
+    def test_missing_manifest_cap_fails(self):
+        with self.assertRaises(SystemExit):
+            gen_lean.load_manifest(["NO_SUCH_CAP"])
+
+    def test_missing_index_fails(self):
+        import common
+        old = common.INDEX_DIR
+        try:
+            common.INDEX_DIR = ROOT / "tests" / "_no_such_index_dir"
+            with self.assertRaises(SystemExit):
+                gen_lean.load_index()
+        finally:
+            common.INDEX_DIR = old
+
+
+class TestAuditAutoList(unittest.TestCase):
+    def test_audit_list_is_exact_set(self):
+        self.assertEqual(audit_mod.audit_list_check(), [])
+        self.assertEqual(gen_audit.expected_audited_set(), gen_audit.audited_set_from_file())
+        self.assertGreaterEqual(len(gen_audit.expected_audited_set()), 80)
+
+
+class TestTriageArtifacts(unittest.TestCase):
+    def test_finding_ids_unique_and_stable_shape(self):
+        d = read_json(FINDINGS / "findings.json")
+        ids = [f["id"] for f in d["findings"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        for i in ids:
+            self.assertRegex(i, r"^HK-D\d-")
+
+    def test_agent_triage_records_complete(self):
+        tri = read_json(FINDINGS / "agent_triage.json")
+        self.assertIsNotNone(tri)
+        self.assertTrue(tri["items"])
+        allowed = {"confirmed_candidate", "dismissed", "escalate_lawyer", "outside_scope"}
+        fids = {f["id"] for f in read_json(FINDINGS / "findings.json")["findings"]}
+        for it in tri["items"]:
+            for key in ("id", "class", "cap", "decision", "reason", "reviewer", "reviewed_at", "evidence_url"):
+                self.assertIn(key, it)
+            self.assertIn(it["decision"], allowed)
+            self.assertTrue(it["evidence_url"].startswith("https://www.elegislation.gov.hk/"))
+            if it["id"] not in fids:
+                # only the structurally resolved s.101 item may be absent from live findings
+                self.assertIn("resolved", it["reason"].lower() + it["id"].lower())
+
+    def test_auto_triage_log_has_reasons(self):
+        d = read_json(FINDINGS / "findings.json")
+        log = d.get("triage_log") or []
+        self.assertTrue(log)
+        for t in log:
+            self.assertEqual(t["decision"], "dismissed")
+            self.assertTrue(t["reason"])
 
 
 if __name__ == "__main__":

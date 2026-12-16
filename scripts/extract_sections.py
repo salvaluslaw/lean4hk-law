@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    EXTRACTED, LANG_CODES, NS, RAW_XML, norm_space, now_iso, write_json,
+    EXTRACTED, LANG_CODES, NS, RAW_XML, ROOT, norm_space, now_iso, read_json, write_json,
 )
 
 ZH_REF_RE = re.compile(r"第\s*([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)\s*條")
@@ -183,8 +183,9 @@ def cross_context(block: str, ref_text: str, lang: str, is_subsidiary: bool = Fa
     return False
 
 
-def classify_ref(ref: ET.Element, lang: str, block: str, is_subsidiary: bool = False) -> dict:
-    t = text_of(ref)
+def classify_ref(ref: ET.Element, lang: str, block: str, is_subsidiary: bool = False,
+                 text: str | None = None) -> dict:
+    t = text_of(ref) if text is None else text
     href = ref.get("href")
     rec = {
         "text": t,
@@ -262,7 +263,7 @@ def enclosing_block_text(ref: ET.Element, parent_map: dict) -> tuple[str, str]:
 
 def section_refs(sec: ET.Element, lang: str, is_subsidiary: bool = False) -> list[dict]:
     parent_map = {c: p for p in sec.iter() for c in p}
-    out = []
+    entries: list[tuple[ET.Element | None, dict, ET.Element]] = []
     for ref in sec.iter():
         if tag(ref) != "ref":
             continue
@@ -277,7 +278,73 @@ def section_refs(sec: ET.Element, lang: str, is_subsidiary: bool = False) -> lis
         rec = classify_ref(ref, lang, block, is_subsidiary)
         rec["in_source_note"] = in_note
         rec["block_kind"] = block_kind
-        out.append(rec)
+        entries.append((parent_map.get(ref), rec, ref))
+
+    # XML hyperlink fragments: the official XML sometimes splits one reference
+    # across two adjacent <ref> elements ("第13及" + "15條", "sections 13 and" +
+    # "15"). Merge immediately adjacent sibling fragments whose connecting text
+    # is only a conjunction, when the combined text parses as an internal
+    # reference and keeps every target parsed alone.
+    sep = " " if lang == "en" else ""
+    def own_text(el: ET.Element) -> str:
+        return norm_space("".join(el.itertext()))
+    children_cache: dict[int, list[ET.Element]] = {}
+    def adjacent_fragment(a: ET.Element, b: ET.Element) -> bool:
+        if a.get("href") is not None or b.get("href") is not None:
+            return False
+        p = parent_map.get(a)
+        if p is None or parent_map.get(b) is not p:
+            return False
+        ch = children_cache.setdefault(id(p), list(p))
+        try:
+            ia, ib = ch.index(a), ch.index(b)
+        except ValueError:
+            return False
+        if ib != ia + 1:
+            return False
+        tail = (a.tail or "").strip()
+        if len(tail) > 15:
+            return False
+        if not tail:
+            return True
+        return re.fullmatch(r"(?:及|至|或|和|、|,|and|to|or|-)", tail, re.I) is not None
+    out: list[dict] = []
+    i = 0
+    while i < len(entries):
+        parent, rec, first_el = entries[i]
+        run_recs = [rec]
+        run_els = [first_el]
+        j = i + 1
+        while j < len(entries) and adjacent_fragment(run_els[-1], entries[j][2]):
+            run_els.append(entries[j][2])
+            run_recs.append(entries[j][1])
+            j += 1
+        merged_rec = None
+        if len(run_els) > 1:
+            # rebuild with the visible connecting tails: ref1 + tail1 + ref2 ...
+            parts = [own_text(run_els[0])]
+            for k, el in enumerate(run_els[1:], start=1):
+                tail = (run_els[k - 1].tail or "").strip()
+                parts.append(tail)
+                parts.append(own_text(el))
+            combined = norm_space(" ".join(p for p in parts if p))
+            block, block_kind = enclosing_block_text(first_el, parent_map)
+            cand = classify_ref(first_el, lang, block, is_subsidiary, text=combined)
+            alone_targets = {t.get("section") for r in run_recs if r["kind"] == "internal"
+                             for t in (r.get("targets") or [])}
+            cand_targets = {t.get("section") for t in (cand.get("targets") or [])}
+            if cand["kind"] == "internal" and cand_targets >= alone_targets and (
+                    any(r["kind"] == "internal_other" for r in run_recs) or any(r["kind"] != "internal" for r in run_recs)):
+                cand["in_source_note"] = all(r.get("in_source_note") for r in run_recs)
+                cand["block_kind"] = block_kind
+                cand["merged_fragments"] = [r["text"] for r in run_recs]
+                merged_rec = cand
+        if merged_rec is not None:
+            out.append(merged_rec)
+            i = j
+        else:
+            out.append(rec)
+            i += 1
     return out
 
 
@@ -325,10 +392,20 @@ def section_record(sec: ET.Element, part: dict | None, lang: str, is_subsidiary:
         m = re.match(r"s(.+)$", sec.get("name"))
         num = m.group(1) if m else sec.get("name")
     subs = []
+    sub_attr_mismatches = []
     for sub in sec.iter():
         if tag(sub) == "subsection":
             nm = sub.get("name") or ""
-            if nm:
+            num_el = sub.find("h:num", NS)
+            display = norm_space(text_of(num_el)) if num_el is not None else ""
+            label = display.strip("() ")
+            if label and re.fullmatch(r"[0-9]+[A-Za-z]*", label):
+                if nm and nm != label:
+                    # The official XML sometimes carries a wrong @name/@value
+                    # attribute while displaying the correct label in <num>.
+                    sub_attr_mismatches.append({"attr_name": nm, "display_label": label})
+                subs.append(label)
+            elif nm:
                 subs.append(nm)
     paras = [p.get("name") or "" for p in sec.iter() if tag(p) == "paragraph"]
     defs = []
@@ -356,6 +433,7 @@ def section_record(sec: ET.Element, part: dict | None, lang: str, is_subsidiary:
         "part": part["name"] if part else None,
         "part_heading": part["heading"] if part else None,
         "subsections": subs,
+        "subsection_attr_mismatches": sub_attr_mismatches,
         "paragraph_count": len(paras),
         "text": text_of(sec, skip_notes=True),
         "full_text": text_of(sec),
@@ -416,6 +494,10 @@ def extract_file(xml_path: Path, lang: str) -> dict:
                 continue
         sections.append(section_record(sec, part, lang, is_subsidiary))
     doc_number = meta_text("docNumber") or xml_path.name.split("_")[1]
+    # Deterministic provenance stamp: reuse the fetch timestamp recorded in
+    # data/sources.json so that re-running extraction is byte-reproducible for CI.
+    src = read_json(ROOT / "data" / "sources.json", {}) or {}
+    fetch_meta = ((src.get("caps") or {}).get(cap_from_name) or {}).get(lang, {}) or {}
     return {
         "cap": doc_number,
         "is_subsidiary": is_subsidiary,
@@ -427,7 +509,7 @@ def extract_file(xml_path: Path, lang: str) -> dict:
         "xml_file": str(xml_path.relative_to(xml_path.parents[4])).replace("\\", "/") if len(xml_path.parents) >= 5 else xml_path.name,
         "xml_sha256": hashlib.sha256(raw).hexdigest(),
         "xml_bytes": len(raw),
-        "extracted_at": now_iso(),
+        "extracted_at": fetch_meta.get("extracted_at") or "",
         "extractor": "lean4HKLaw/0.1 extract_sections.py",
         "parts": list(parts.values()),
         "sections": sections,

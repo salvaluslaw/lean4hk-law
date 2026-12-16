@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T16:07:39+08:00",
- "detector_version": "0.1.0",
+ "generated_at": "2026-12-16T21:36:45+08:00",
+ "detector_version": "0.2.0",
  "snapshot": {
   "279": {
    "zh-Hant": "2026-08-01",
@@ -52,19 +52,36 @@
  ],
  "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
  "counts": {
-  "findings": 181,
+  "findings": 38,
   "by_class": {
-   "HK-D4": 104,
-   "HK-D5": 77
+   "HK-D4": 38
   },
   "by_cap": {
-   "1": 15,
-   "221": 41,
-   "279": 44,
-   "279A": 26,
-   "279C": 27,
-   "279D": 28
+   "1": 4,
+   "221": 16,
+   "279": 11,
+   "279C": 3,
+   "279D": 4
   },
-  "triage_dismissed": 2
- }
+  "triage_dismissed": 279,
+  "agent_triage_items": 15
+ },
+ "auto_triage_reasons": {
+  "historical reference in savings/repeal context": 2,
+  "numeric difference limited to token '1' (zh numeral-one vs E": 199,
+  "XML <ref> markup asymmetry: every differing section number a": 67,
+  "official XML subsection @name attribute disagrees with displ": 11
+ },
+ "agent_triage_precision_sample": {
+  "detector": "HK-D4 numeric_token_divergence",
+  "population": 36,
+  "sampled": 12,
+  "confirmed_candidate": 4,
+  "dismissed": 8,
+  "dismissed_because_normaliser_fixed_after_review": 2,
+  "precision_estimate": 0.33,
+  "note": "deterministic hand review sample of 12 after normaliser v1.1; small n, indicative only. Reviewed items: 2 became resolved by the L.N. normaliser fix, 6 are translation/numeral style, 4 are genuine text differences (cross-reference counts / repeated numbers), all low legal significance."
+ },
+ "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279 and 279A only; other phase-1 Caps have section-count checks only",
+ "snapshot_manifest": "data/snapshot_manifest.json"
 }

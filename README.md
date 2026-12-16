@@ -34,19 +34,23 @@ bot 設定真源：`hermes project\bot\lean4hk-law\README.md`（Google Drive 同
 | Phase-1 文書 | 9 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221 |
 | 語料來源 | DOJ open data ZIP（en + zh-Hant，cap 1–300 current version），**已對官方 `sha256` + `fileSize` 驗證** |
 | XML 抽取 | 279：165 條（13 已廢除）／279A：115 條（9 已廢除）／221：266 條／1：121 條 … 中英對齊 |
-| Lean | Lean 4.36.0，零外部依賴（無 Mathlib），`lake build` **成功**（~17 秒，14 jobs） |
-| Kernel theorems | 49 條，`scripts/audit.py` **PASS**：零 `sorry`／零 `native_decide`／零自訂 axiom，只用 Lean 標準三公理或無公理 |
-| 覆核候選 | 181 條（HK-D4 中英結構/數字差異 104、HK-D5 中英引用集差異 77），另有 2 條自動 triage 剔除（附原因）；HK-D1/D2/D3 現時 0 |
-| 報告 | `report/FINDINGS.md`（逐條列證據與中英引文） |
+| Lean | Lean 4.36.0，零外部依賴（無 Mathlib），`lake build` **成功**（14 jobs） |
+| Kernel theorems | 80 條（Lean 源碼 theorem 宣告 80；`Audit.lean` 由 `scripts/gen_audit.py` 自動生成，`scripts/audit.py` 做 exact-set 檢查），**PASS**：零 `sorry`／零 `native_decide`／零自訂 axiom，只用 Lean 標準三公理或無公理 |
+| 覆核候選 | 38 條（全部 HK-D4：numeric 36、paragraph 2），另 279 條自動 triage 剔除（附原因：token-1 翻譯風格 179、XML `<ref>` markup 不對稱 67、XML subsection `@name` 屬性瑕疵 11、歷史保留引用 2）；HK-D1/D2/D3 現時 0 |
+| 人手抽樣覆核 | `data/findings/agent_triage.json`：15 條（3 條核心結構／paragraph 覆核 + 12 條 numeric precision sample，6/12 後經 normaliser 修正為 dismissed，剩 4/12 genuine text difference） |
 
-⚠️ 候選數字會隨官方 XML 更新而變；每次重跑 `pipeline.py` 會重新 pin snapshot。
+⚠️ 候選數字會隨官方 XML 更新而變。**「官方文本一變，theorem 就 fail」嘅機制而家真正成立**：
+`data/snapshot_manifest.json` 係獨立、經審核嘅 snapshot manifest（section counts、doc dates、repealed lists、internal-ref 數目），
+`Checks.lean` 嘅期望值由 manifest 生成（唔係由即場 extract 生成），所以 corpus 一變但 manifest 未經 `--accept`，`lake build` 會 fail。
+**覆蓋範圍分清楚**：Lean 內完整 section detail、內部引用圖同 kernel 引用檢查只涵蓋 **Cap. 279、279A**；其餘 phase-1 Cap 只有條文數量／狀態檢查。
 
 ### 值得留意嘅候選（未經律師覆核）
 
-- **279A s.101**：中文 XML subsection 清單係 `5B, 5B`（英文係 `5A, 5B`）——結構不對稱候選。
-- **279 s.14** / **221 s.9B**：中英 paragraph 數目不同（14 vs 15；8 vs 5）——排版定實質差異，要對照 verified copy。
-- **279A s.88(c)**：條文字面「設有法團校董會學校除外」——已 formality encode 成 `classSizeCap ...WithIMC = none`（L3 觀察，需法律覆核）。
-- 大量 HK-D4「數字差異」其實係日期格式（`8月15日` vs `15 August`）或修訂條例年份寫法——所以必須經上下文 triage，唔可以機器直接當裁決。
+- **279A s.101**：原本 HK-D4 subsection 候選（zh `5B, 5B` vs en `5A, 5B`）已查明係官方 zh XML 嘅 `@name`/`@value` 屬性將顯示為 `(5A)` 嘅款誤標為 `5B`；extractor 已改用顯示 `<num>` label 並記錄 `subsection_attr_mismatches`，候選已解決（可上報 HKeL 資料瑕疵）。
+- **279 s.14** / **221 s.9B**：中英 paragraph 元素數目不同（14 vs 15；8 vs 5）——已覆核，純屬 XML paragraph markup 差異（內容、編號一致），triage `dismissed`。
+- **279A s.88(c)**：條文字面「設有法團校董會學校除外」——已 encode 成明確 sum type `ClassSizeRule.notApplicable`（唔再同「冇上限／未建模」共用 `none`）；L3 觀察，需法律覆核。
+- **常數定理**（例如 `aidedTeacherAgeLimit = 60`）只係防止意外改動嘅 regression guard，唔證明「60」係正確法律編碼；每條 L3 規則有 `RuleAnchor`（cap／provision／versionDate）以便對照官方原文。
+- 剩餘 36 條 numeric 候選全部係 **normaliser 之後仍然存在嘅文字數字差異**（主要係中文用數字「1」對應英文冠詞、重複引述條號等），並非「36 個法例錯誤」；preview 抽樣 precision 約 1/3，法律意義普遍偏低。
 
 ---
 
@@ -60,28 +64,34 @@ lean4HK_Law/
 │  ├─ Rules/Education.lean   # L3 硬規則：罰款級數、期限、IMC 60%、班額、年齡限制…
 │  ├─ Generated/Data.lean    # 由 corpus JSON 生成（唔好手改）
 │  └─ Generated/Checks.lean  # 生成嘅 kernel `decide` 定理
-├─ Audit.lean                # #print axioms 全部 public theorems
+├─ Audit.lean                # #print axioms 全部 theorem（由 gen_audit.py 生成，唔好手改）
 ├─ scripts/
-│  ├─ fetch_legislation.py   # 下載＋SHA-256 驗證官方 ZIP、抽 XML（大 cache 放 %LOCALAPPDATA%）
+│  ├─ fetch_legislation.py   # 下載＋SHA-256 驗證官方 ZIP；預設只 stage 候選 snapshot，--accept-snapshot 才 commit
+│  ├─ verify_corpus.py       # 核對已提交 XML sha256/size 同 data/sources.json 一致
 │  ├─ extract_sections.py    # XML → data/extracted/cap_<CAP>_<lang>.json（sections/defs/refs/schedules）
+│  ├─ normalize.py           # HK-D4 數字比較前嘅正規化（日期、中文數字、條例年份、英文數詞、格式）
 │  ├─ citation_audit.py      # HK-D1…D7 detectors → data/findings（候選 + triage log）
-│  ├─ gen_lean.py            # JSON → Lean Generated/{Data,Checks}.lean
-│  ├─ audit.py               # zero-trust 詞法掃描 + axiom audit + 語料對齊
-│  ├─ report.py              # report/FINDINGS.md + data/reports/summary.json
-│  ├─ pipeline.py            # 一鍵：fetch → extract → audit → gen → build → audit.py → report
+│  ├─ snapshot_manifest.py   # 產出／核對 data/snapshot_manifest.json（經審核期望值；--accept 才更新）
+│  ├─ gen_lean.py            # JSON + manifest → Lean Generated/{Data,Checks}.lean（缺 index/manifest 即 fail）
+│  ├─ gen_audit.py           # 枚舉 Lean theorem 宣告 → Audit.lean（#print axioms）
+│  ├─ audit.py               # zero-trust 詞法掃描 + exact audit set + axiom audit + 語料對齊
+│  ├─ report.py              # report/FINDINGS.md + data/reports/summary.json（合併 agent_triage）
+│  ├─ pipeline.py            # 一鍵：verify → extract → audit → gen → gen_audit → build → audit.py → report
 │  └─ mcp_server.py          # 只讀 stdio MCP server（5 個 tools）
 ├─ data/
 │  ├─ scope_education.json   # phase-1 / next_phase 範圍（唯一權威）
 │  ├─ sources.json           # provenance：URL / sha256 / 版本日期 / web link
+│  ├─ snapshot_manifest.json # 經審核 snapshot 期望值（Checks.lean 嘅真源）
 │  ├─ extracted/             # cap_<CAP>_{zh-Hant,en}.json
 │  ├─ citations/             # citation_edges.json
-│  ├─ findings/              # findings.json/.csv、triage_log.json/.csv
+│  ├─ findings/              # findings.json/.csv、triage_log.json/.csv、agent_triage.json
 │  └─ reports/summary.json
 ├─ corpus/raw/xml/           # 已抽取官方 XML（en / zh-Hant，phase-1 scope）
+├─ corpus/staging/           # fetch 候選 snapshot（未 commit；--accept-snapshot 才寫入 raw/xml）
 ├─ report/FINDINGS.md        # 候選報告（生成）
 ├─ docs/                     # 架構／階梯／缺陷分類／來源／重現／agent pipeline
 ├─ skills/hk-law-lean/       # bot 專屬 skill（同步去 profile + bot\lean4hk-law\skills）
-├─ tests/test_scripts.py     # 單元測試
+├─ tests/test_scripts.py     # 單元測試（含 tests/fixtures/triage_cases.json 標註 fixtures）
 └─ .github/workflows/lean.yml
 ```
 
@@ -93,14 +103,26 @@ lean4HK_Law/
 # Lean 工具鏈（首次）：https://leanprover.github.io/lean4/doc/setup.html 裝 elan
 export PATH="$USERPROFILE/.elan/bin:$PATH"
 
-# 1) 下載／驗證官方語料（首次；之後可用 cache）
-python scripts/fetch_legislation.py --scope
-# 2) 抽取 → 偵測 → 生成 Lean → build → audit → 報告
-python scripts/pipeline.py --skip-fetch
-# 3) 只跑 Lean
+# 1) 全流水線（verify → extract → citation_audit → gen_lean → gen_audit → lake build → audit.py → report）
+python scripts/pipeline.py
+# 2) 只跑 Lean
 lake build && python scripts/audit.py
-# 4) 單元測試
+# 3) 單元測試
 python -m unittest discover -s tests -v
+```
+
+### 更新官方 snapshot（兩步，唔會自動 commit）
+
+```bash
+# 第一步：下載＋驗證官方 ZIP，只 stage 候選（corpus/staging/、data/staging/）
+python scripts/fetch_legislation.py --scope
+# 睇 diff 後，第二步：明確接受候選 snapshot 為 committed corpus
+python scripts/fetch_legislation.py --scope --accept-snapshot
+# 然後重新 extract，並由人手／agent 明確 accept 新 manifest（睇 drift 報告）
+python scripts/extract_sections.py --all
+python scripts/snapshot_manifest.py                 # 顯示 drift
+python scripts/snapshot_manifest.py --accept --note "reason..."
+python scripts/pipeline.py
 ```
 
 大型官方 ZIP（約 220–240 MB，cap 1–300；301–600 更大）唔入 repo、唔入 Drive：
@@ -138,6 +160,11 @@ Tools：`search_sections`、`get_section`、`list_findings`、`statute_status`�
 3. 任何公開 finding 必須：(a) 附 pinned 官方原文引文＋出處；(b) 經上下文閱讀 triage；(c) 律師人手覆核；(d) 保留「候選、非裁決」字眼。
 4. 唔准改 `data/scope_education.json` 以外嘅範圍定義；加新 Cap 要同時更新 scope、重跑 pipeline、更新本 README 數據。
 5. 官方 XML 版本／hash 變咗，`Checks.lean` 嘅 `decide` 定理會 fail —— 呢個係設計，唔好繞過。
+   官方更新流程係：`fetch_legislation.py --scope`（只 stage）→ `--accept-snapshot`（明確 commit）→
+   `snapshot_manifest.py` 顯示 drift → `--accept`（明確審核新期望值）→ 重新 gen/build/audit。
+   CI 會重跑 extract／gen_lean／gen_audit 再 `git diff --exit-code`，確保已提交生成物一致。
+6. L3 常數定理只係 regression guard，唔係法律正確性證明；每條規則要有 `RuleAnchor`（cap／provision／versionDate）。
+   L5（事實、裁量、判例、法律權威、送達日／期間計算如 Cap. 1 s.71）永遠留喺 kernel 外。
 
 ## 七、授權與免責
 

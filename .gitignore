@@ -10,4 +10,7 @@ build/
 # Local corpus cache (re-download with scripts/fetch_legislation.py)
 corpus/raw/zips/
 corpus/raw/index/
+# Candidate snapshots staged by fetch_legislation.py (not committed)
+corpus/staging/
+data/staging/
 .env

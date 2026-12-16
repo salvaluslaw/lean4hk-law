@@ -1,0 +1,111 @@
+{
+ "_comment": "Labelled true/false-positive fixtures for HK-D4 numeric normalisation (scripts/normalize.py).",
+ "cases": [
+  {
+   "name": "date_full",
+   "zh": "該通知在2028年8月1日生效",
+   "en": "The notice takes effect on 1 August 2028",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "date_month_year",
+   "zh": "自2028年8月起",
+   "en": "from August 2028",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "editorial_amendment_note",
+   "zh": "該條文 (由1993年第42號第7條修訂) 仍然有效",
+   "en": "the provision (Amended 42 of 1993 s. 7) remains in force",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "zh_numeral_days",
+   "zh": "須於九十日內提出",
+   "en": "must be made within 90 days",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "ordinance_year_citation",
+   "zh": "《1993年教育(修訂)條例》(1993年第42號)",
+   "en": "Education (Amendment) Ordinance 1993 (42 of 1993)",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "ln_number",
+   "zh": "《2020年全國性法律公布》(2020年第136號)",
+   "en": "Promulgation of National Law 2020 (L.N. 136 of 2020)",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "percent_zh",
+   "zh": "補助學校為100分之五十",
+   "en": "50 per cent for grant schools",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "or_more_duplicate_digits",
+   "zh": "向20人或多於20人提供教育",
+   "en": "provides education for 20 or more persons",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "or_exceed_zh_numerals",
+   "zh": "有兩個或超過兩個人擔任",
+   "en": "2 or more persons are holding the office",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "unit_exponent",
+   "zh": "不少於0.9平方米",
+   "en": "not less than 0.9 m2",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "english_number_word",
+   "zh": "可處監禁2年",
+   "en": "liable to imprisonment for two years",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "english_ordinal",
+   "zh": "在第2次會議日或之前",
+   "en": "on or before the second meeting",
+   "expect_equal": true,
+   "label": "false_positive_format"
+  },
+  {
+   "name": "article_one_translation_style",
+   "zh": "向該兒童的1名家長發出通知",
+   "en": "give notice to a parent of the child",
+   "expect_equal": false,
+   "label": "false_positive_translation_style",
+   "dismissal_rule": "token_one_only"
+  },
+  {
+   "name": "true_positive_width_threshold",
+   "zh": "闊度最少2.3米",
+   "en": "at least 2.5 m in width",
+   "expect_equal": false,
+   "label": "true_positive"
+  },
+  {
+   "name": "true_positive_appeal_days",
+   "zh": "可於21天內提出上訴",
+   "en": "may appeal within 20 days",
+   "expect_equal": false,
+   "label": "true_positive"
+  }
+ ]
+}

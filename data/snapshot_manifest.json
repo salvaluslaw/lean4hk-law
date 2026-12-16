@@ -1,0 +1,367 @@
+{
+ "manifest_version": 1,
+ "detail_caps": [
+  "279",
+  "279A"
+ ],
+ "caps": {
+  "279": {
+   "detail": true,
+   "zh-Hant": {
+    "sections": 165,
+    "doc_date": "2026-08-01",
+    "repealed": [
+     "4",
+     "7",
+     "7A",
+     "23",
+     "24",
+     "25",
+     "26",
+     "68",
+     "69",
+     "70",
+     "75",
+     "76",
+     "77"
+    ],
+    "internal_refs": 215
+   },
+   "status": "InEffect",
+   "version_date": "2026-08-01",
+   "en": {
+    "sections": 165,
+    "doc_date": "2026-08-01",
+    "repealed": [
+     "4",
+     "7",
+     "7A",
+     "23",
+     "24",
+     "25",
+     "26",
+     "68",
+     "69",
+     "70",
+     "75",
+     "76",
+     "77"
+    ],
+    "internal_refs": 231
+   }
+  },
+  "279A": {
+   "detail": true,
+   "zh-Hant": {
+    "sections": 115,
+    "doc_date": "2026-08-01",
+    "repealed": [
+     "59",
+     "71",
+     "72",
+     "73",
+     "74",
+     "89",
+     "95",
+     "99",
+     "103"
+    ],
+    "internal_refs": 16
+   },
+   "status": "InEffect",
+   "version_date": "2026-08-01",
+   "en": {
+    "sections": 115,
+    "doc_date": "2026-08-01",
+    "repealed": [
+     "59",
+     "71",
+     "72",
+     "73",
+     "74",
+     "89",
+     "95",
+     "99",
+     "103"
+    ],
+    "internal_refs": 0
+   }
+  },
+  "279B": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 2,
+    "doc_date": "2018-04-26",
+    "repealed": [],
+    "internal_refs": 0
+   },
+   "status": "InEffect",
+   "version_date": "2018-04-26",
+   "en": {
+    "sections": 2,
+    "doc_date": "2018-04-26",
+    "repealed": [],
+    "internal_refs": 0
+   }
+  },
+  "279C": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 23,
+    "doc_date": "2025-05-01",
+    "repealed": [],
+    "internal_refs": 33
+   },
+   "status": "InEffect",
+   "version_date": "2025-05-01",
+   "en": {
+    "sections": 23,
+    "doc_date": "2025-05-01",
+    "repealed": [],
+    "internal_refs": 0
+   }
+  },
+  "279D": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 22,
+    "doc_date": "2025-05-01",
+    "repealed": [],
+    "internal_refs": 32
+   },
+   "status": "InEffect",
+   "version_date": "2025-05-01",
+   "en": {
+    "sections": 22,
+    "doc_date": "2025-05-01",
+    "repealed": [],
+    "internal_refs": 0
+   }
+  },
+  "279E": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 3,
+    "doc_date": "1997-12-01",
+    "repealed": [
+     "1",
+     "2",
+     "3"
+    ],
+    "internal_refs": 0
+   },
+   "status": "NoLongerInEffect",
+   "version_date": "1997-12-01",
+   "en": {
+    "sections": 3,
+    "doc_date": "1997-12-01",
+    "repealed": [
+     "1",
+     "2",
+     "3"
+    ],
+    "internal_refs": 0
+   }
+  },
+  "279F": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 7,
+    "doc_date": "2026-08-01",
+    "repealed": [],
+    "internal_refs": 0
+   },
+   "status": "InEffect",
+   "version_date": "2026-08-01",
+   "en": {
+    "sections": 7,
+    "doc_date": "2026-08-01",
+    "repealed": [],
+    "internal_refs": 0
+   }
+  },
+  "1": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 121,
+    "doc_date": "2026-07-31",
+    "repealed": [
+     "4",
+     "10",
+     "12",
+     "14",
+     "22",
+     "26",
+     "30",
+     "33",
+     "60",
+     "65",
+     "68",
+     "77",
+     "79",
+     "91",
+     "91A",
+     "92",
+     "93",
+     "94",
+     "95",
+     "96",
+     "97",
+     "98A",
+     "98B",
+     "98C",
+     "99",
+     "100"
+    ],
+    "internal_refs": 16
+   },
+   "status": "InEffect",
+   "version_date": "2026-07-31",
+   "en": {
+    "sections": 121,
+    "doc_date": "2026-07-31",
+    "repealed": [
+     "4",
+     "10",
+     "12",
+     "14",
+     "22",
+     "26",
+     "30",
+     "33",
+     "60",
+     "65",
+     "68",
+     "77",
+     "79",
+     "91",
+     "91A",
+     "92",
+     "93",
+     "94",
+     "95",
+     "96",
+     "97",
+     "98A",
+     "98B",
+     "98C",
+     "99",
+     "100"
+    ],
+    "internal_refs": 18
+   }
+  },
+  "221": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 266,
+    "doc_date": "2026-05-14",
+    "repealed": [
+     "3",
+     "4",
+     "6",
+     "8",
+     "12A",
+     "12B",
+     "12C",
+     "13",
+     "13A",
+     "13AA",
+     "13B",
+     "24",
+     "39",
+     "40",
+     "43",
+     "44",
+     "48",
+     "52",
+     "61",
+     "62",
+     "65",
+     "66",
+     "66A",
+     "67",
+     "70",
+     "71",
+     "72",
+     "73A",
+     "77",
+     "78",
+     "79H",
+     "79I",
+     "79J",
+     "79K",
+     "79L",
+     "83XX",
+     "83ZA",
+     "87",
+     "92",
+     "93",
+     "94",
+     "98",
+     "99",
+     "101B",
+     "109H"
+    ],
+    "internal_refs": 124
+   },
+   "status": "InEffect",
+   "version_date": "2026-05-14",
+   "en": {
+    "sections": 266,
+    "doc_date": "2026-05-14",
+    "repealed": [
+     "3",
+     "4",
+     "6",
+     "8",
+     "12A",
+     "12B",
+     "12C",
+     "13",
+     "13A",
+     "13AA",
+     "13B",
+     "24",
+     "39",
+     "40",
+     "43",
+     "44",
+     "48",
+     "52",
+     "61",
+     "62",
+     "65",
+     "66",
+     "66A",
+     "67",
+     "70",
+     "71",
+     "72",
+     "73A",
+     "77",
+     "78",
+     "79H",
+     "79I",
+     "79J",
+     "79K",
+     "79L",
+     "83XX",
+     "83ZA",
+     "87",
+     "92",
+     "93",
+     "94",
+     "98",
+     "99",
+     "101B",
+     "109H"
+    ],
+    "internal_refs": 134
+   }
+  }
+ },
+ "accepted_at": "2026-12-16",
+ "accepted_by": "lean4hk-law (agent review via snapshot_manifest.py --accept)",
+ "note": "Initial reviewed snapshot manifest for the pinned 2026-12-16 HKeL corpus (Cap 279/279A/279B/279C/279D/279E/279F/1/221); section counts, doc dates, repealed lists and internal-ref edge counts accepted. Also records extractor fixes (displayed subsection labels; merged XML ref fragments)."
+}

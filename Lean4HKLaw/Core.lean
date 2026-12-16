@@ -57,6 +57,14 @@ structure RefEdge where
   target : String
   deriving DecidableEq, Repr
 
+/-- Provenance anchor attached to an L3 encoded rule: instrument, provision and
+pinned version date of the official text the encoding was read from. -/
+structure RuleAnchor where
+  cap : String
+  provision : String
+  versionDate : String
+  deriving DecidableEq, Repr
+
 /-- Targets that do not exist in the instrument's section census. -/
 def danglingTargets (sectionNums : List String) (edges : List RefEdge) : List RefEdge :=
   edges.filter (fun e => !sectionNums.contains e.target)

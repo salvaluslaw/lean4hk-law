@@ -1,7 +1,12 @@
 import Lean4HKLaw.Core
 import Lean4HKLaw.Generated.Data
 
-/-! # Generated kernel checks (do not edit — run scripts/gen_lean.py) -/
+/-! # Generated kernel checks (do not edit — run scripts/gen_lean.py)
+
+Expected values in this file come from `data/snapshot_manifest.json`, the
+reviewed snapshot manifest — *not* from the freshly extracted corpus. If
+the official text drifts, these `decide` theorems fail the build.
+-/
 
 namespace Lean4HKLaw.Generated.Checks
 open Lean4HKLaw
@@ -9,7 +14,7 @@ open Lean4HKLaw
 set_option maxRecDepth 200000
 set_option maxHeartbeats 800000
 
-/-- 9 phase-1 instruments in the pinned census. -/
+/-- 9 phase-1 instruments in the reviewed manifest. -/
 theorem scopeCaps_count : Lean4HKLaw.Generated.scopeCaps.length = 9 := by decide
 theorem cap279_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279" = some .inForce := by decide
 theorem cap279A_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279A" = some .inForce := by decide
@@ -24,16 +29,18 @@ theorem cap221_status : capStatus? Lean4HKLaw.Generated.scopeCaps "221" = some .
 theorem cap279_section_count_zh : Lean4HKLaw.Generated.cap279SectionsZh.length = 165 := by decide
 theorem cap279_section_count_en : Lean4HKLaw.Generated.cap279SectionsEn.length = 165 := by decide
 theorem cap279_zh_en_section_parity : Lean4HKLaw.Generated.cap279SectionsZh = Lean4HKLaw.Generated.cap279SectionsEn := by decide
-/-- Repealed sections of Cap 279 as marked in the official XML. -/
+/-- Repealed sections of Cap 279 accepted in the snapshot manifest. -/
 theorem cap279_repealed_sections : (Lean4HKLaw.Generated.cap279SectionsDetail.filter Section.isRepealed).map Section.num = ["4", "7", "7A", "23", "24", "25", "26", "68", "69", "70", "75", "76", "77"] := by decide
+theorem cap279_internal_ref_count : Lean4HKLaw.Generated.cap279InternalRefs.length = 215 := by decide
 theorem cap279_no_dangling_internal_refs : danglingTargets (Lean4HKLaw.Generated.cap279SectionsDetail.map Section.num) Lean4HKLaw.Generated.cap279InternalRefs = [] := by decide
 theorem cap279_no_repealed_internal_targets : repealedTargets Lean4HKLaw.Generated.cap279SectionsDetail Lean4HKLaw.Generated.cap279InternalRefs = [] := by decide
 
 theorem cap279A_section_count_zh : Lean4HKLaw.Generated.cap279ASectionsZh.length = 115 := by decide
 theorem cap279A_section_count_en : Lean4HKLaw.Generated.cap279ASectionsEn.length = 115 := by decide
 theorem cap279A_zh_en_section_parity : Lean4HKLaw.Generated.cap279ASectionsZh = Lean4HKLaw.Generated.cap279ASectionsEn := by decide
-/-- Repealed sections of Cap 279A as marked in the official XML. -/
+/-- Repealed sections of Cap 279A accepted in the snapshot manifest. -/
 theorem cap279A_repealed_sections : (Lean4HKLaw.Generated.cap279ASectionsDetail.filter Section.isRepealed).map Section.num = ["59", "71", "72", "73", "74", "89", "95", "99", "103"] := by decide
+theorem cap279A_internal_ref_count : Lean4HKLaw.Generated.cap279AInternalRefs.length = 16 := by decide
 theorem cap279A_no_dangling_internal_refs : danglingTargets (Lean4HKLaw.Generated.cap279ASectionsDetail.map Section.num) Lean4HKLaw.Generated.cap279AInternalRefs = [] := by decide
 theorem cap279A_no_repealed_internal_targets : repealedTargets Lean4HKLaw.Generated.cap279ASectionsDetail Lean4HKLaw.Generated.cap279AInternalRefs = [] := by decide
 

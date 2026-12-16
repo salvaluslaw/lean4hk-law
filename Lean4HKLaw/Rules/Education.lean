@@ -1,3 +1,5 @@
+import Lean4HKLaw.Core
+
 /-!
 # Lean4HKLaw.Rules.Education — L3 executable rules, Hong Kong education law
 
@@ -7,10 +9,15 @@ Cap. 221 of 2026-05-14). Theorems record consequences of the encoding.
 
 ⚠️ Epistemic status: these are models of hard rules (thresholds, deadlines,
 quorums, penalties). They do NOT model discretion, defences, or
-interpretation — those sit at L5 outside the kernel. "設有法團校董會學校除外"
-in Cap. 279A s.88(c) is encoded literally as `classSizeCap ... = none`; it is
-a candidate observation for review, not a legal conclusion.
--/
+interpretation — those sit at L5 outside the kernel. The literal reading of
+"設有法團校董會學校除外" in Cap. 279A s.88(c) is encoded as the distinct case
+`ClassSizeRule.notApplicable`; it is a candidate observation for review, not a
+legal conclusion.
+
+⚠️ Constant theorems such as `aidedTeacherAgeLimit = 60` are regression guards
+for the encoding: they catch an accidental edit of the constant, they do not
+prove that 60 is the legally correct rule. Legal correctness needs review
+against the anchored official text (see `RuleAnchor`). -/
 namespace Lean4HKLaw.Rules.Education
 
 -- ============================================================
@@ -39,10 +46,18 @@ theorem fineLevel_7_none : fineLevel 7 = none := by decide
 -- Cap. 279 s.61 — appeal to the Appeal Board within 21 days
 -- ============================================================
 
-/-- `true` iff the appeal notice is served within 21 days after the s.60 notice. -/
-def appealWithin21 (noticeDay appealDay : Nat) : Bool :=
-  appealDay ≤ noticeDay + 21
+/-- `true` iff an appeal day falls on or after the s.60 notice day and no later
+than 21 days after it (encoded model: day numbers only, inclusive of both ends).
 
+Not modelled (L5 / separate rules): the day of service, how days are counted
+under Cap. 1 (Interpretation and General Clauses Ordinance) s.71, and any
+extension of time. Those must be added to the model explicitly. -/
+def appealWithin21 (noticeDay appealDay : Nat) : Bool :=
+  noticeDay ≤ appealDay && appealDay ≤ noticeDay + 21
+
+-- Boundary cases: before notice, same day, day 21 (in time), day 22 (late).
+theorem appeal_day_before_notice_out_of_time : appealWithin21 100 99 = false := by decide
+theorem appeal_day0_same_day_ok : appealWithin21 100 100 = true := by decide
 theorem appeal_day21_ok : appealWithin21 100 121 = true := by decide
 theorem appeal_day22_out_of_time : appealWithin21 100 122 = false := by decide
 
@@ -50,9 +65,15 @@ theorem appeal_day22_out_of_time : appealWithin21 100 122 = false := by decide
 -- Cap. 279 s.65 — further appeal to CE in Council within 14 days
 -- ============================================================
 
+/-- `true` iff an appeal day falls on or after the s.64 notice day and no later
+than 14 days after it (encoded model; day-of-service and Cap. 1 s.71 day
+counting are not modelled). -/
 def furtherAppealWithin14 (noticeDay appealDay : Nat) : Bool :=
-  appealDay ≤ noticeDay + 14
+  noticeDay ≤ appealDay && appealDay ≤ noticeDay + 14
 
+-- Boundary cases: before notice, same day, day 14 (in time), day 15 (late).
+theorem further_appeal_day_before_notice_out_of_time : furtherAppealWithin14 100 99 = false := by decide
+theorem further_appeal_day0_same_day_ok : furtherAppealWithin14 100 100 = true := by decide
 theorem further_appeal_day14_ok : furtherAppealWithin14 100 114 = true := by decide
 theorem further_appeal_day15_late : furtherAppealWithin14 100 115 = false := by decide
 
@@ -141,20 +162,45 @@ inductive SchoolKind where
   | primarySecondaryOrOtherWithIMC
   deriving DecidableEq, Repr
 
-/-- Cap. 279A s.88: statutory per-teacher maxima (unless special permission). -/
-def classSizeCap : SchoolKind → Option Nat
-  | .earlyChildhood => some 20
-  | .kindergarten => some 30
-  | .fullDayKindergarten => some 20
-  | .primarySecondaryOrOtherNoIMC => some 45
-  | .primarySecondaryOrOtherWithIMC => none
+/-- Explicit result type for an encoded class-size rule.
 
-theorem classSize_earlyChildhood : classSizeCap .earlyChildhood = some 20 := by decide
-theorem classSize_kindergarten : classSizeCap .kindergarten = some 30 := by decide
-theorem classSize_fullDayKindergarten : classSizeCap .fullDayKindergarten = some 20 := by decide
-theorem classSize_primaryNoIMC : classSizeCap .primarySecondaryOrOtherNoIMC = some 45 := by decide
+`s.capped n`  — a flat statutory maximum of `n` students per teacher,
+`notApplicable` — the provision expressly does not apply to this school kind,
+`permissionDependent` — the provision depends on a permission/approval we have
+                       not modelled,
+`notModelled` — the rule is not yet encoded.
+
+Keeping these cases distinct stops "the section does not apply" from being
+silently read as "no limit" or "not yet encoded". -/
+inductive ClassSizeRule where
+  | notApplicable
+  | capped (students : Nat)
+  | permissionDependent
+  | notModelled
+  deriving DecidableEq, Repr
+
+/-- Provenance anchor for the s.88 class-size encoding. -/
+def classSizeRuleAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.88", versionDate := "2026-08-01" }
+
+/-- Cap. 279A s.88: statutory per-teacher maxima (unless special permission). -/
+def classSizeCap : SchoolKind → ClassSizeRule
+  | .earlyChildhood => .capped 20
+  | .kindergarten => .capped 30
+  | .fullDayKindergarten => .capped 20
+  | .primarySecondaryOrOtherNoIMC => .capped 45
+  | .primarySecondaryOrOtherWithIMC => .notApplicable
+
+theorem classSize_earlyChildhood : classSizeCap .earlyChildhood = .capped 20 := by decide
+theorem classSize_kindergarten : classSizeCap .kindergarten = .capped 30 := by decide
+theorem classSize_fullDayKindergarten : classSizeCap .fullDayKindergarten = .capped 20 := by decide
+theorem classSize_primaryNoIMC : classSizeCap .primarySecondaryOrOtherNoIMC = .capped 45 := by decide
 /-- Literal reading of s.88(c): the 45 cap expressly excludes schools with an IMC. -/
-theorem classSize_primaryWithIMC_unset : classSizeCap .primarySecondaryOrOtherWithIMC = none := by decide
+theorem classSize_primaryWithIMC_notApplicable :
+    classSizeCap .primarySecondaryOrOtherWithIMC = .notApplicable := by decide
+/-- "not applicable" is a distinct case from "capped 0" and from "not modelled". -/
+theorem classSize_notApplicable_distinct :
+    ClassSizeRule.notApplicable ≠ .capped 0 ∧ ClassSizeRule.notApplicable ≠ .notModelled := by decide
 
 -- ============================================================
 -- Cap. 279A s.19 / s.28 / s.89A — other hard numeric rules

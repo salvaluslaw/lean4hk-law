@@ -126,3 +126,24 @@ def status_code_to_kind(status_category: str | None) -> str:
         "Omitted": "omitted",
     }
     return m.get(status_category or "", "unknown")
+
+
+def internal_ref_edges(section_data: dict) -> list[tuple[str, str]]:
+    """Unique (source, target) internal reference edges for one language JSON."""
+    edges: list[tuple[str, str]] = []
+    for s in section_data.get("sections", []):
+        for r in s.get("refs", []):
+            if r.get("kind") != "internal" or r.get("in_source_note"):
+                continue
+            tg = r.get("targets") or ([{"section": r.get("target_section")}] if r.get("target_section") else [])
+            for t in tg:
+                sec = (t.get("section") or "")[1:]
+                if sec:
+                    edges.append((s["name"], sec))
+    seen: set[tuple[str, str]] = set()
+    out: list[tuple[str, str]] = []
+    for e in edges:
+        if e not in seen:
+            seen.add(e)
+            out.append(e)
+    return out

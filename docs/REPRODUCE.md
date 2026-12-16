@@ -9,16 +9,20 @@ export PATH="$USERPROFILE/.elan/bin:$PATH"   # Windows git-bash（Linux/macOS �
 curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
 sh elan-init.sh -y --default-toolchain leanprover/lean4:v4.36.0
 
-# 1) 官方語料（index + ZIP 驗證 + 抽 XML；ZIP 大，cache 喺 %LOCALAPPDATA%\lean4HKLaw\cache）
-python scripts/fetch_legislation.py --scope
+# 1) 首次／更新官方語料（index + ZIP 驗證；ZIP 大，cache 喺 %LOCALAPPDATA%\lean4HKLaw\cache）
+python scripts/fetch_legislation.py --index-only
+python scripts/fetch_legislation.py --scope                 # 只 stage 候選 snapshot，唔 commit
+#    睇完 diff 才：python scripts/fetch_legislation.py --scope --accept-snapshot
 
-# 2) 全流水線（extract → citation_audit → gen_lean → lake build → audit.py → report）
-python scripts/pipeline.py --skip-fetch
+# 2) 全流水線（verify → extract → citation_audit → gen_lean → gen_audit → lake build → audit.py → report）
+python scripts/pipeline.py
 
 # 3) 分步（debug）
+python scripts/verify_corpus.py
 python scripts/extract_sections.py --all
 python scripts/citation_audit.py
 python scripts/gen_lean.py
+python scripts/gen_audit.py
 lake build
 python scripts/audit.py
 python scripts/report.py
@@ -29,15 +33,22 @@ python -m unittest discover -s tests -v
 
 ## 預期輸出
 
-- `lake build`：`Build completed successfully`（約 17 秒，14 jobs；`Checks.lean` 嘅 kernel decide 佔大部分）。
-- `scripts/audit.py`：`AUDIT PASSED`（49 theorems，零問題）。
-- `scripts/citation_audit.py`（snapshot 2026-12-14 ZIP）：`findings: 181 … HK-D4 104, HK-D5 77`（數字隨官方 XML 更新會變）。
-- `tests`：15 tests OK。
+- `scripts/verify_corpus.py`：`CORPUS VERIFIED: 18 XML files match data/sources.json (sha256 + size)`。
+- `lake build`：`Build completed successfully`（14 jobs；`Checks.lean` 嘅 kernel decide 佔大部分）。
+- `scripts/audit.py`：`AUDIT PASSED`（80 theorems，exact audit set + axiom audit + corpus parity）。
+- `scripts/citation_audit.py`（snapshot 2026-12-16）：`findings: 38 … HK-D4 38`，另有 279 條自動 triage 剔除（附原因）。
+- `tests`：28 tests OK。
 
 ## 版本與 hash
 
-- ZIP 驗證對照官方 list JSON 內 `DataSet[].DataResource.sha256` / `fileSize`（2026-12-14）。
-- 每個 Cap XML 嘅 sha256 喺 `data/sources.json`。
-- 若 `lake build` 有 `decide` 定理 fail：官方文本變咗。流程係
-  `python scripts/fetch_legislation.py --scope --force` → `pipeline.py --skip-fetch` → 處理新差異
-  （**唔好**改 theorem 去迎合舊預期；要重新審視）。
+- ZIP 驗證對照官方 list JSON 內 `DataSet[].DataResource.sha256` / `fileSize`。
+- 每個 Cap XML 嘅 sha256 喺 `data/sources.json`；`verify_corpus.py` 會核對 committed XML。
+- `data/snapshot_manifest.json` 記錄經審核嘅期望值（section counts／doc dates／repealed／internal-ref count），
+  `Checks.lean` 由 manifest 生成 —— **官方文本變但 manifest 未 accept，`lake build` 會 fail**（已實測）。
+- Drift 流程：
+  `python scripts/fetch_legislation.py --scope`（stage）→ `--accept-snapshot`（commit corpus）→
+  `python scripts/extract_sections.py --all` → `python scripts/snapshot_manifest.py`（睇 drift）→
+  `python scripts/snapshot_manifest.py --accept --note "..."` → `python scripts/pipeline.py`。
+  **唔好**改 theorem 去迎合舊預期。
+- 唔好手改 `Audit.lean`／`Generated/*.lean`：前者由 `scripts/gen_audit.py` 重新生成，
+  後者由 `scripts/gen_lean.py` 生成；CI 會重跑並用 `git diff --exit-code` 檢查。

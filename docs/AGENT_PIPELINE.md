@@ -22,18 +22,21 @@ Lean4HK Law 照呢個模式：
 1. **讀狀態**：`git status`（如有 git）／`data/sources.json` 版本、`data/reports/summary.json`、
    `bot\lean4hk-law\README.md` 交接狀態。
 2. **重跑確定性 pipeline**（fast path）：
-   `python scripts/pipeline.py --skip-fetch`
-   （會 regeneration + lake build + audit.py + report）。
+   `python scripts/pipeline.py`
+   （verify → extract → citation_audit → gen_lean → gen_audit → lake build → audit.py → report）。
 3. **揀工作項**：
-   - 新 Cap：更新 `data/scope_education.json` → `python scripts/fetch_legislation.py --scope`（注意 301+ 要新 ZIP，可能大）→ extract → pipeline。
+   - 新 Cap：更新 `data/scope_education.json` → `python scripts/fetch_legislation.py --scope`（只 stage；確認後 `--accept-snapshot`）→
+     `extract_sections.py --all` → `snapshot_manifest.py --accept --note "..."` → pipeline。
    - 新 L3 規則：讀 `data/extracted/cap_279_zh-Hant.json`（＋en）確認條文最新版本；喺
-     `Lean4HKLaw/Rules/Education.lean`（或新 module）寫 `def` + theorem，`Audit.lean` 加 `#print axioms`。
+     `Lean4HKLaw/Rules/Education.lean`（或新 module）寫 `def` + theorem + `RuleAnchor`；
+     跑 `python scripts/gen_audit.py` 自動更新 `Audit.lean`（唔好手改）。
    - 候選 triage：逐條用 `data/extracted/...` 讀上下文＋`statute_status` 查狀態；
-     結果寫 `data/findings/agent_triage.json`（唔好改 `findings.json`），每條附 reason + 官方 link。
+     結果寫 `data/findings/agent_triage.json`（唔好改 `findings.json`），每條附 reviewer／reason／官方 link／reviewed_at。
 4. **Lean 撰寫規矩**（詳見 skill `skills/hk-law-lean/references/lean-conventions.md`）：
    - 零依賴、零 sorry/native_decide/自訂 axiom；證明用 `decide` / `omega` / `rfl` / 結構歸納。
-   - theorem 名要有意義（`cap279_no_dangling_internal_refs`），docstring 講明「encoded model」＋引條號＋版本日期。
-   - 所有新 theorem 必須加入 `Audit.lean` 嘅 `#print axioms` 列表（否則 audit.py 唔會檢查佢）。
+   - theorem 名要有意義（`cap279_no_dangling_internal_refs`），docstring 講明「encoded model」＋條號＋版本日期。
+   - 每個 theorem 自動入 `Audit.lean`（gen_audit.py）；`audit.py` 做 exact-set 檢查，漏一個即 fail。
+   - 常數定理只係 regression guard，唔係法律正確性證明；要用 `RuleAnchor` 對照官方原文。
    - `set_option maxRecDepth` 已喺 Generated/Checks.lean 設定；新 large-list 定理要自己加。
 5. **必跑驗收**：`lake build` → `python scripts/audit.py` → `python -m unittest discover -s tests -v`。
 6. **更新** `report/FINDINGS.md`（自動生成）、README 數據表（如變）、`bot\lean4hk-law\README.md` 交接狀態。

@@ -32,8 +32,12 @@ def main() -> None:
         raise SystemExit("no data/findings/findings.json — run scripts/citation_audit.py first")
     items = data["findings"]
     triage = data.get("triage_log", [])
+    agent_triage = read_json(FINDINGS / "agent_triage.json", {}) or {}
+    at_items = agent_triage.get("items", [])
+    at_by_id = {x.get("id"): x for x in at_items}
     by_class = Counter(f["class"] for f in items)
     by_cap = Counter(f["cap"] for f in items)
+    by_reason = Counter((t.get("reason") or "")[:60] for t in triage)
     summary = {
         "generated_at": now_iso(),
         "detector_version": data.get("detector_version"),
@@ -41,7 +45,12 @@ def main() -> None:
         "scope_caps": data.get("scope_caps"),
         "epistemic_status": data.get("epistemic_status"),
         "counts": {"findings": len(items), "by_class": dict(sorted(by_class.items())),
-                   "by_cap": dict(sorted(by_cap.items())), "triage_dismissed": len(triage)},
+                   "by_cap": dict(sorted(by_cap.items())), "triage_dismissed": len(triage),
+                   "agent_triage_items": len(at_items)},
+        "auto_triage_reasons": dict(by_reason),
+        "agent_triage_precision_sample": agent_triage.get("summary", {}).get("precision_sample"),
+        "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279 and 279A only; other phase-1 Caps have section-count checks only",
+        "snapshot_manifest": "data/snapshot_manifest.json",
     }
     write_json(REPORTS / "summary.json", summary)
 
@@ -56,9 +65,13 @@ def main() -> None:
     L.append("")
     L.append("## 一、範圍（phase-1：香港教學法律）")
     L.append("")
-    L.append("| Cap | 版本日期 | 條文數 (中/英) | 候選數 |")
-    L.append("|---|---|---|---|")
+    L.append("> **覆蓋範圍分清楚**：Lean 內完整 section detail、內部引用圖同 kernel 引用檢查只涵蓋 **Cap. 279 同 279A**；")
+    L.append("> 其餘 phase-1 Cap 只有條文數量／狀態檢查。以下「候選數」係 detector 輸出，唔係法例問題數量。")
+    L.append("")
+    L.append("| Cap | 版本日期 | 條文數 (中/英) | 候選數 | Lean 覆蓋 |")
+    L.append("|---|---|---|---|---|")
     ext_info = {}
+    detail_caps = {"279", "279A"}
     for cap in data.get("scope_caps", []):
         snap = (data.get("snapshot") or {}).get(cap, {})
         try:
@@ -68,7 +81,8 @@ def main() -> None:
         except Exception:
             nz, ne = "?", "?"
         ext_info[cap] = (snap.get("zh-Hant") or snap.get("en") or "", nz, ne)
-        L.append(f"| {cap} | {ext_info[cap][0]} | {nz} / {ne} | {by_cap.get(cap, 0)} |")
+        cov = "section detail + refs + checks" if cap in detail_caps else "section count + status only"
+        L.append(f"| {cap} | {ext_info[cap][0]} | {nz} / {ne} | {by_cap.get(cap, 0)} | {cov} |")
     L.append("")
     L.append("## 二、候選統計")
     L.append("")
@@ -77,6 +91,11 @@ def main() -> None:
     for cls, n in sorted(by_class.items()):
         L.append(f"| {CLASS_TITLES.get(cls, cls)} | {n} |")
     L.append(f"| 已自動剔除（triage log，附原因） | {len(triage)} |")
+    L.append("")
+    L.append("自動剔除原因分類：" + "；".join(f"{r} × {c}" for r, c in by_reason.most_common()) if by_reason else "")
+    L.append("")
+    L.append("> 每個候選嘅 `id` 係穩定 slug（class-cap-section-subtype），重跑 pipeline 唔會重新編號。")
+    L.append("> `data/findings/agent_triage.json` 記錄人手抽樣覆核（reviewer／理由／官方 evidence URL／決定）。")
     L.append("")
     L.append("## 三、候選明細")
     L.append("")
@@ -104,7 +123,21 @@ def main() -> None:
         for t in triage:
             L.append(f"- {t['class']} Cap. {t['cap']} {t.get('section') or '—'} — {t['reason']} · {json.dumps(t.get('detail', {}), ensure_ascii=False)[:200]}")
         L.append("")
-    L.append("## 五、重現")
+    if at_items:
+        L.append("## 五、人手抽樣覆核（agent_triage.json）")
+        L.append("")
+        ps = agent_triage.get("summary", {}).get("precision_sample") or {}
+        if ps:
+            L.append(f"Precision sample: {ps.get('detector')} · population {ps.get('population')} · sampled {ps.get('sampled')} · "
+                     f"confirmed {ps.get('confirmed_candidate')} · dismissed {ps.get('dismissed')} — {ps.get('note', '')}")
+            L.append("")
+        L.append(f"Reviewer: {agent_triage.get('reviewer')} · reviewed_at: {agent_triage.get('generated_at')}")
+        L.append("")
+        for it in at_items:
+            L.append(f"- **{it['id']}** → `{it['decision']}` — {it['reason']}")
+            L.append(f"  - 官方來源：{it.get('evidence_url')}" + (f" · EN: {it['evidence_url_en']}" if it.get('evidence_url_en') else ""))
+        L.append("")
+    L.append("## 六、重現")
     L.append("")
     L.append("```bash")
     L.append("python scripts/pipeline.py --skip-fetch   # extract → audit → gen_lean → lake build → audit.py → report")

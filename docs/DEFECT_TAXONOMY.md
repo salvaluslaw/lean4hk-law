@@ -15,8 +15,8 @@ Detector 分類改編自 `polish-law-lean`（D 類）、`lawlean`（review candi
 | **HK-D1** | dangling internal reference | href-less `<ref>` 解析到嘅 section 唔存在於該文書 | 「第5D條」可能其實係另一條例（context 過濾：`internal_cross_context` 已排除） |
 | **HK-D2** | reference to repealed section | 內部引用目標 `reason="repealed"`（排除 sourceNote；context 有 repeal/廢除 字樣 → triage dismissed「historical/savings reference」） | 例：Cap. 279 s.100「Notwithstanding the repeal of sections 23 to 26…」（保留條文，已自動剔除） |
 | **HK-D3** | reference to repealed / unknown Cap | `<ref href="/hk/capNNN">` 目標 Cap 喺官方 index 唔係 `InEffect` 或唔存在 | 例：引用已廢除嘅 279E、422、1111 等 |
-| **HK-D4** | bilingual divergence（結構／數字） | 中英 section 集、subsection 清單、paragraph 數、正文 numeric token multiset 比較 | **噪音最多**：日期格式（`8月15日` vs `15 August`）、修訂條例年份寫法、表格排版；真正差異例如 279A s.101 zh `5B,5B` vs en `5A,5B` |
-| **HK-D5** | bilingual reference-set divergence | 同一 section 中英內部引用目標集／cap 引用集比較 | 可能係翻譯時一條引兩條、或者 parser 抓唔到（range/list 已支援 `第13及15條`、`sections 40AD to 40BI`） |
+| **HK-D4** | bilingual divergence（結構／數字） | 中英 section 集、subsection 清單、paragraph 數、正文 numeric token multiset 比較（`scripts/normalize.py` 先正規化日期、中文數字、條例年份、英文數詞、格式） | numeric 噪音已大幅收窄；剩餘差異主要係中文數字「1」對應英文冠詞、重複引述條號；真正差異例子：279A s.101 zh XML `@name` 誤標 5B（已修 extractor） |
+| **HK-D5** | bilingual reference-set divergence | 同一 section 中英內部引用目標集／cap 引用集比較 | 若差異目標號碼其實兩邊文本都有（只係 XML `<ref>` markup 不對稱），會自動 triage dismissed；剩餘才係候選 |
 | **HK-D6** | duplicate section number | 同一文書 section `num` 重複 | 正常係 0 |
 | **HK-D7** | heading presence divergence | 中英一邊有 heading 一邊冇 | 例：Cap. 279 s.58C 中文 heading 藏喺 subsection 內 |
 | **HK-D8（規劃）** | internal inconsistency across whole text | 定義術語用法不一致、兩條規則同一情形唔同結果、對廢除條文嘅間接依賴（似 polish D6） | 需要 LLM 長上下文通讀＋agent triage |

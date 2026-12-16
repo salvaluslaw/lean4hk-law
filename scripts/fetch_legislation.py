@@ -40,6 +40,9 @@ INDEX_FILENAMES = {
     "zh-Hant": "hkel_list_c_all_zh-Hant.json",
 }
 SOURCES_FILE = Path(__file__).resolve().parent.parent / "data" / "sources.json"
+ROOT = SOURCES_FILE.parent.parent
+STAGING_XML = ROOT / "corpus" / "staging" / "xml"
+STAGING_SOURCES = ROOT / "data" / "staging" / "sources_candidate.json"
 
 
 def download(url: str, dest: Path, timeout: int = 300) -> int:
@@ -117,8 +120,19 @@ def find_member(zf: zipfile.ZipFile, cap: str, lang: str, filename: str) -> str 
     return None
 
 
-def extract_caps(caps: list[str], force: bool = False) -> dict:
-    sources = read_json(SOURCES_FILE, {}) or {}
+def extract_caps(caps: list[str], force: bool = False, accept: bool = False) -> dict:
+    """Fetch ZIPs and extract XML.
+
+    Default (accept=False): download and verify, then write candidate XML to
+    `corpus/staging/xml/` and metadata to `data/staging/sources_candidate.json`.
+    The committed corpus and `data/sources.json` are NOT touched — accepting an
+    updated official snapshot is a separate, explicit step
+    (`--accept-snapshot`), followed by `python scripts/snapshot_manifest.py --accept`.
+    """
+    if accept:
+        sources = read_json(SOURCES_FILE, {}) or {}
+    else:
+        sources = read_json(STAGING_SOURCES, {}) or {}
     sources.setdefault("caps", {})
     sources.setdefault("index", {})
     sources.setdefault("zips", {})
@@ -139,7 +153,7 @@ def extract_caps(caps: list[str], force: bool = False) -> dict:
     for lang in LANG_CODES:
         chapters = index_chapters(lang)
         zm = zip_meta_by_name(lang)
-        outdir = RAW_XML / lang
+        outdir = (RAW_XML / lang) if accept else (STAGING_XML / lang)
         outdir.mkdir(parents=True, exist_ok=True)
         # group by zip url
         by_zip: dict[str, list[tuple[str, dict]]] = {}
@@ -191,8 +205,9 @@ def extract_caps(caps: list[str], force: bool = False) -> dict:
                     "xml_bytes": len(data),
                     "extracted_at": now_iso(),
                 }
-                print(f"  ok Cap {cap} [{lang}] {dest.name} ({len(data)} bytes)")
-    write_json(SOURCES_FILE, sources)
+                print(f"  ok Cap {cap} [{lang}] {dest.name} ({len(data)} bytes) -> {'committed' if accept else 'staging'}")
+    target = SOURCES_FILE if accept else STAGING_SOURCES
+    write_json(target, sources)
     return sources
 
 
@@ -202,6 +217,8 @@ def main() -> None:
     ap.add_argument("--caps", help="comma-separated Cap numbers, e.g. 279,279A")
     ap.add_argument("--index-only", action="store_true", help="download/verify index JSON only")
     ap.add_argument("--force", action="store_true", help="re-download ZIPs and re-extract XML")
+    ap.add_argument("--accept-snapshot", action="store_true",
+                    help="explicitly accept the fetched XML as the committed corpus and update data/sources.json")
     ap.add_argument("--status", action="store_true", help="print cached index summary")
     args = ap.parse_args()
 
@@ -226,8 +243,13 @@ def main() -> None:
         caps = [c.strip() for c in args.caps.split(",") if c.strip()]
     if not caps:
         raise SystemExit("nothing to fetch: pass --scope, --caps, or --index-only")
-    extract_caps(sorted(set(caps)), force=args.force)
-    print("sources recorded ->", SOURCES_FILE)
+    extract_caps(sorted(set(caps)), force=args.force, accept=args.accept_snapshot)
+    if args.accept_snapshot:
+        print("committed corpus + data/sources.json updated ->", SOURCES_FILE)
+        print("next: review the diff, then run `python scripts/snapshot_manifest.py --accept --note \"...\"`")
+    else:
+        print("candidate snapshot staged ->", STAGING_SOURCES)
+        print("nothing committed; review corpus/staging/xml, then re-run with --accept-snapshot to commit")
 
 
 if __name__ == "__main__":

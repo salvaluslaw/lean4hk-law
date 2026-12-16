@@ -129,21 +129,45 @@ def run_axiom_audit() -> list[str]:
     errors: list[str] = []
     if proc.returncode != 0:
         errors.append(f"lake env lean Audit.lean failed (exit {proc.returncode}):\n{out[-2000:]}")
-    checked = 0
-    for line in out.splitlines():
-        m = re.match(r"'([^']+)' depends on axioms: \[(.*)\]", line.strip())
-        if m:
-            checked += 1
-            axioms = {a.strip() for a in m.group(2).split(",") if a.strip()}
-            bad = axioms - ALLOWED_AXIOMS
-            if bad:
-                errors.append(f"{m.group(1)} depends on non-standard axioms: {sorted(bad)}")
-            continue
-        if "does not depend on any axioms" in line:
-            checked += 1
-    if checked == 0:
+    checked: set[str] = set()
+    for m in re.finditer(r"'([^']+)' depends on axioms: \[(.*?)\]", out, re.S):
+        name = m.group(1)
+        checked.add(name)
+        axioms = {a.strip() for a in m.group(2).replace("\n", " ").split(",") if a.strip()}
+        bad = axioms - ALLOWED_AXIOMS
+        if bad:
+            errors.append(f"{name} depends on non-standard axioms: {sorted(bad)}")
+    for m in re.finditer(r"'([^']+)' does not depend on any axioms", out):
+        checked.add(m.group(1))
+    if not checked:
         errors.append("axiom audit produced no #print axioms results")
-    print(f"axiom audit: {checked} theorems checked, {len(errors)} problem(s)")
+    else:
+        import gen_audit  # local import: scripts/ is on sys.path
+        expected = gen_audit.expected_audited_set()
+        missing = sorted(expected - checked)
+        unexpected = sorted(checked - expected)
+        if missing:
+            errors.append(f"theorems declared but not axiom-checked: {missing}")
+        if unexpected:
+            errors.append(f"axiom-checked names that are not declared theorems: {unexpected}")
+    print(f"axiom audit: {len(checked)} theorems checked, {len(errors)} problem(s)")
+    return errors
+
+
+def audit_list_check() -> list[str]:
+    """Audit.lean must list exactly the theorems declared in the Lean sources."""
+    import gen_audit
+    expected = gen_audit.expected_audited_set()
+    actual = gen_audit.audited_set_from_file()
+    errors: list[str] = []
+    missing = sorted(expected - actual)
+    extra = sorted(actual - expected)
+    if missing:
+        errors.append(f"Audit.lean missing #print axioms for: {missing}")
+    if extra:
+        errors.append(f"Audit.lean lists unknown #print axioms: {extra}")
+    if not missing and not extra:
+        print(f"audit list: exact set match on {len(actual)} theorems")
     return errors
 
 
@@ -155,6 +179,19 @@ def parity_check() -> list[str]:
             p = ROOT / "data" / "extracted" / f"cap_{cap}_{lang}.json"
             if not p.exists():
                 errors.append(f"missing extracted corpus: {p.relative_to(ROOT)}")
+    manifest_path = ROOT / "data" / "snapshot_manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else None
+    if not manifest:
+        errors.append("missing reviewed snapshot manifest: data/snapshot_manifest.json")
+    else:
+        for cap in scope.get("phase1", []):
+            entry = (manifest.get("caps") or {}).get(cap)
+            if not entry:
+                errors.append(f"snapshot manifest has no entry for Cap {cap}")
+                continue
+            for lang in ("zh-Hant", "en"):
+                if not (entry.get(lang) or {}).get("sections"):
+                    errors.append(f"snapshot manifest Cap {cap} [{lang}] missing section count")
     for rel in ("Lean4HKLaw/Generated/Data.lean", "Lean4HKLaw/Generated/Checks.lean", "Audit.lean"):
         if not (ROOT / rel).exists():
             errors.append(f"missing generated/lean file: {rel}")
@@ -164,6 +201,7 @@ def parity_check() -> list[str]:
 def main() -> int:
     errors: list[str] = []
     errors += lexical_audit()
+    errors += audit_list_check()
     errors += parity_check()
     errors += run_axiom_audit()
     if errors:
@@ -171,7 +209,7 @@ def main() -> int:
         for e in errors:
             print(" -", e)
         return 1
-    print("AUDIT PASSED: zero-trust lexical scan + axiom audit + corpus parity")
+    print("AUDIT PASSED: zero-trust lexical scan + exact audit list + axiom audit + corpus parity")
     return 0
 
 

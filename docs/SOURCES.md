@@ -45,7 +45,9 @@ Next phase（見 scope JSON）：320、444、480、486、487、493、527、592�
 ## 時間點（snapshot）
 
 - 官方 index 有 `UpdatedDateTime`、`pointOfTime`；每個 Cap 有 `version_date`。
-- `report/FINDINGS.md` 開頭會列 snapshot；重跑 pipeline 會 pin 新版本。
+- `report/FINDINGS.md` 開頭會列 snapshot；`data/snapshot_manifest.json` 係經審核嘅期望值真源。
+- 下載同接受係兩步：`fetch_legislation.py --scope` 只寫 `corpus/staging/` 同 `data/staging/sources_candidate.json`；
+  `--accept-snapshot` 才寫入 `corpus/raw/xml/` 同 `data/sources.json`；之後要再 `snapshot_manifest.py --accept`。
 - ⚠️ MT5 時間戳嗰類陷阱唔適用於此；但 e-Legislation 的「version date」係生效日期，
   唔一定等於「對你就某事件適用嘅版本」——涉及歷史適用問題屬 L5，要人手處理。
 

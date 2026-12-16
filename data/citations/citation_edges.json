@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T16:07:38+08:00",
- "detector_version": "0.1.0",
+ "generated_at": "2026-12-16T21:36:42+08:00",
+ "detector_version": "0.2.0",
  "scope_caps": [
   "279",
   "279A",
@@ -12,7 +12,7 @@
   "1",
   "221"
  ],
- "edge_count": 1579,
+ "edge_count": 1712,
  "edges": [
   {
    "cap": "279",
@@ -163,6 +163,26 @@
   {
    "cap": "279",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s3",
+   "target": "40BN",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s3",
+   "target": "40BX",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s3",
    "target_cap": "123",
@@ -215,6 +235,26 @@
    "kind": "internal",
    "source": "s3",
    "target": "29",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s3",
+   "target": "40AL",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s3",
+   "target": "40AS",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -516,6 +556,26 @@
    "cap": "279",
    "lang": "zh-Hant",
    "kind": "internal",
+   "source": "s17",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s17",
+   "target": "15",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
    "source": "s18",
    "target": "20",
    "exists": true,
@@ -676,6 +736,46 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s30",
+   "target": "40BK",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s30",
+   "target": "40BU",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s30",
+   "target": "40BM",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s30",
+   "target": "40BW",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s30",
    "target": "40AR",
    "exists": true,
    "target_repealed": false,
@@ -715,6 +815,26 @@
    "kind": "internal",
    "source": "s31",
    "target": "40BF",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s31",
+   "target": "39",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s31",
+   "target": "40AK",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -952,6 +1072,26 @@
   {
    "cap": "279",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AG",
+   "target": "53",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AG",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s40AK",
    "target_cap": "338",
@@ -993,6 +1133,46 @@
    "kind": "internal",
    "source": "s40AR",
    "target": "40BN",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AS",
+   "target": "56",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AS",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AT",
+   "target": "40BM",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40AT",
+   "target": "40BW",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -1098,6 +1278,36 @@
    "cap": "279",
    "lang": "zh-Hant",
    "kind": "internal",
+   "source": "s40BH",
+   "target": "40BF",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BH",
+   "target": "40BG",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BK",
+   "target": "40BJ",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
    "source": "s40BK",
    "target": "40BJ",
    "exists": true,
@@ -1119,7 +1329,17 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s40BK",
-   "target": "40BJ",
+   "target": "40BL",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BK",
+   "target": "40BM",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -1316,6 +1536,26 @@
    "cap": "279",
    "lang": "zh-Hant",
    "kind": "internal",
+   "source": "s40BU",
+   "target": "40BV",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BU",
+   "target": "40BW",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
    "source": "s40BV",
    "target": "84",
    "exists": true,
@@ -1378,6 +1618,26 @@
    "kind": "internal",
    "source": "s40BX",
    "target": "40BW",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BX",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s40BX",
+   "target": "15",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -1695,6 +1955,46 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s58AA",
+   "target": "53",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58AA",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58AA",
+   "target": "53",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58AA",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58AA",
    "target": "54",
    "exists": true,
    "target_repealed": false,
@@ -1716,6 +2016,26 @@
    "kind": "internal",
    "source": "s58B",
    "target": "58A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58C",
+   "target": "58A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58C",
+   "target": "58B",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -2322,6 +2642,26 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s87",
+   "target": "81",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s87",
+   "target": "81A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s87",
    "target": "81A",
    "exists": true,
    "target_repealed": false,
@@ -2503,6 +2843,26 @@
    "kind": "internal",
    "source": "s87",
    "target": "42",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s87",
+   "target": "44",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s87",
+   "target": "48",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -2877,6 +3237,16 @@
    "lang": "en",
    "kind": "internal",
    "source": "s3",
+   "target": "40BX",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s3",
    "target": "79",
    "exists": true,
    "target_repealed": false,
@@ -2898,6 +3268,16 @@
    "kind": "internal",
    "source": "s3",
    "target": "40AL",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s3",
+   "target": "40AS",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -2997,6 +3377,16 @@
    "kind": "internal",
    "source": "s3",
    "target": "34",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s3",
+   "target": "38",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -3191,6 +3581,16 @@
    "kind": "internal",
    "source": "s17",
    "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s17",
+   "target": "15",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -3399,7 +3799,27 @@
    "lang": "en",
    "kind": "internal",
    "source": "s30",
+   "target": "40BU",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s30",
    "target": "40BM",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s30",
+   "target": "40BW",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -3468,6 +3888,16 @@
    "kind": "internal",
    "source": "s31",
    "target": "39",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s31",
+   "target": "40AK",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -3705,6 +4135,16 @@
   {
    "cap": "279",
    "lang": "en",
+   "kind": "internal",
+   "source": "s40AG",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s40AK",
    "target_cap": "338",
@@ -3764,6 +4204,16 @@
    "cap": "279",
    "lang": "en",
    "kind": "internal",
+   "source": "s40AR",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
    "source": "s40AS",
    "target": "56",
    "exists": true,
@@ -3774,8 +4224,28 @@
    "cap": "279",
    "lang": "en",
    "kind": "internal",
+   "source": "s40AS",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
    "source": "s40AT",
    "target": "40BM",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s40AT",
+   "target": "40BW",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -3901,6 +4371,16 @@
    "cap": "279",
    "lang": "en",
    "kind": "internal",
+   "source": "s40BH",
+   "target": "40BG",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
    "source": "s40BK",
    "target": "40BJ",
    "exists": true,
@@ -3933,6 +4413,16 @@
    "kind": "internal",
    "source": "s40BK",
    "target": "40BL",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s40BK",
+   "target": "40BM",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -4129,6 +4619,16 @@
    "cap": "279",
    "lang": "en",
    "kind": "internal",
+   "source": "s40BU",
+   "target": "40BW",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
    "source": "s40BV",
    "target": "40BU",
    "exists": true,
@@ -4201,6 +4701,16 @@
    "kind": "internal",
    "source": "s40BX",
    "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s40BX",
+   "target": "15",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -4548,7 +5058,27 @@
    "lang": "en",
    "kind": "internal",
    "source": "s58AA",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s58AA",
    "target": "53",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s58AA",
+   "target": "57",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -4569,6 +5099,16 @@
    "kind": "internal",
    "source": "s58AA",
    "target": "40AL",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s58AA",
+   "target": "55",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -4599,6 +5139,16 @@
    "kind": "internal",
    "source": "s58C",
    "target": "58A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s58C",
+   "target": "58B",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -5117,6 +5667,16 @@
    "cap": "279",
    "lang": "en",
    "kind": "internal",
+   "source": "s72A",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
    "source": "s73",
    "target": "74",
    "exists": true,
@@ -5148,6 +5708,16 @@
    "kind": "internal",
    "source": "s74A",
    "target": "75",
+   "exists": true,
+   "target_repealed": true,
+   "in_source_note": true
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s74A",
+   "target": "76",
    "exists": true,
    "target_repealed": true,
    "in_source_note": true
@@ -5198,6 +5768,16 @@
    "kind": "internal",
    "source": "s81B",
    "target": "81",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s81B",
+   "target": "81A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -5266,6 +5846,16 @@
    "kind": "internal",
    "source": "s87",
    "target": "81",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s87",
+   "target": "81A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -5526,6 +6116,16 @@
    "kind": "internal",
    "source": "s87",
    "target": "44",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s87",
+   "target": "48",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -6314,7 +6914,47 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s13",
+   "target": "7B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s13",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s13",
    "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s13",
+   "target": "7B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s13",
+   "target": "18",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -6534,7 +7174,17 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s14",
-   "target": "12",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -6554,7 +7204,17 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s14",
-   "target": "12",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -6565,6 +7225,106 @@
    "kind": "internal",
    "source": "s14",
    "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279C",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -7376,7 +8136,17 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s14",
-   "target": "12",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -7396,7 +8166,17 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s14",
-   "target": "12",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -7407,6 +8187,106 @@
    "kind": "internal",
    "source": "s14",
    "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "279D",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s14",
+   "target": "13A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -9129,6 +10009,26 @@
   {
    "cap": "221",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s9G",
+   "target": "109D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s9G",
+   "target": "109E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s9G",
    "target_cap": "115",
@@ -9341,6 +10241,26 @@
   {
    "cap": "221",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s12",
+   "target": "10",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s12",
+   "target": "11",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s12",
    "target_cap": "227",
@@ -9501,6 +10421,26 @@
   {
    "cap": "221",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s16",
+   "target": "79G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s16",
+   "target": "81E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s16",
    "target_cap": "227",
@@ -9541,6 +10481,26 @@
    "source": "s24A",
    "target_cap": "227",
    "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s25",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s25",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
    "in_source_note": false
   },
   {
@@ -10066,6 +11026,46 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s67E",
+   "target": "67D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67E",
+   "target": "67C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67E",
+   "target": "67C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67E",
+   "target": "67D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67E",
    "target": "67C",
    "exists": true,
    "target_repealed": false,
@@ -10163,6 +11163,26 @@
    "source": "s67G",
    "target_cap": "524",
    "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67G",
+   "target": "67C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s67G",
+   "target": "67D",
+   "exists": true,
+   "target_repealed": false,
    "in_source_note": false
   },
   {
@@ -10246,6 +11266,26 @@
   {
    "cap": "221",
    "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
    "kind": "cap_ref",
    "source": "s76",
    "target_cap": "161",
@@ -10268,6 +11308,26 @@
    "source": "s76",
    "target_cap": "136",
    "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75A",
+   "exists": true,
+   "target_repealed": false,
    "in_source_note": false
   },
   {
@@ -10714,6 +11774,26 @@
    "cap": "221",
    "lang": "zh-Hant",
    "kind": "internal",
+   "source": "s81A",
+   "target": "81B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s81A",
+   "target": "81C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
    "source": "s81B",
    "target": "83V",
    "exists": true,
@@ -10823,6 +11903,26 @@
    "kind": "internal",
    "source": "s81DD",
    "target": "81DA",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s81E",
+   "target": "16",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s81E",
+   "target": "79G",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -10947,7 +12047,47 @@
    "lang": "zh-Hant",
    "kind": "internal",
    "source": "s83I",
+   "target": "83G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s83I",
    "target": "83H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s83I",
+   "target": "83H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s83I",
+   "target": "83H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s83I",
+   "target": "83G",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -12298,6 +13438,16 @@
   {
    "cap": "221",
    "lang": "en",
+   "kind": "internal",
+   "source": "s9G",
+   "target": "109E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s9G",
    "target_cap": "115",
@@ -12522,6 +13672,16 @@
    "lang": "en",
    "kind": "internal",
    "source": "s12",
+   "target": "11",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s12",
    "target": "10",
    "exists": true,
    "target_repealed": false,
@@ -12680,6 +13840,16 @@
   {
    "cap": "221",
    "lang": "en",
+   "kind": "internal",
+   "source": "s16",
+   "target": "81E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s16",
    "target_cap": "227",
@@ -12728,6 +13898,16 @@
    "kind": "internal",
    "source": "s25",
    "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s25",
+   "target": "23",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -13137,6 +14317,16 @@
   {
    "cap": "221",
    "lang": "en",
+   "kind": "internal",
+   "source": "s65H",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s67A",
    "target_cap": "298",
@@ -13295,6 +14485,16 @@
    "lang": "en",
    "kind": "internal",
    "source": "s67E",
+   "target": "67D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s67E",
    "target": "67C",
    "exists": true,
    "target_repealed": false,
@@ -13306,6 +14506,16 @@
    "kind": "internal",
    "source": "s67E",
    "target": "67C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s67E",
+   "target": "67D",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -13352,6 +14562,16 @@
   {
    "cap": "221",
    "lang": "en",
+   "kind": "internal",
+   "source": "s67F",
+   "target": "15",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s67F",
    "target_cap": "524",
@@ -13364,6 +14584,16 @@
    "kind": "internal",
    "source": "s67G",
    "target": "67B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s67G",
+   "target": "67C",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -13440,6 +14670,16 @@
    "kind": "internal",
    "source": "s67G",
    "target": "67C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s67G",
+   "target": "67D",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -13545,6 +14785,16 @@
   {
    "cap": "221",
    "lang": "en",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
    "kind": "cap_ref",
    "source": "s76",
    "target_cap": "161",
@@ -13575,6 +14825,16 @@
    "kind": "internal",
    "source": "s76",
    "target": "75",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s76",
+   "target": "75A",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -13958,6 +15218,16 @@
    "lang": "en",
    "kind": "internal",
    "source": "s81AAI",
+   "target": "81AAD",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s81AAI",
    "target": "81AAC",
    "exists": true,
    "target_repealed": false,
@@ -14055,6 +15325,16 @@
    "kind": "internal",
    "source": "s81A",
    "target": "81B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s81A",
+   "target": "81C",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -14326,7 +15606,27 @@
    "lang": "en",
    "kind": "internal",
    "source": "s83I",
+   "target": "83H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s83I",
    "target": "83G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s83I",
+   "target": "83H",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -14504,6 +15804,16 @@
    "kind": "internal",
    "source": "s83O",
    "target": "83",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s83O",
+   "target": "83K",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -14748,6 +16058,16 @@
    "kind": "internal",
    "source": "s83W",
    "target": "83A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s83W",
+   "target": "83B",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
@@ -15254,6 +16574,16 @@
    "kind": "internal",
    "source": "s109G",
    "target": "109B",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "221",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s109G",
+   "target": "109C",
    "exists": true,
    "target_repealed": false,
    "in_source_note": false
