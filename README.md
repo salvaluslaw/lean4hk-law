@@ -1,4 +1,4 @@
-# Lean4HK_Law — 香港教學法律 Lean 4 形式化（agent 流水線 + Lean 驗證）
+# Lean4HK_Law — 香港教學法律 Lean 4 形式化
 
 **GitHub**：https://github.com/salvaluslaw/lean4hk-law · CI：Lean build + zero-trust audit（passing）· Licence：MIT（code/docs）
 
