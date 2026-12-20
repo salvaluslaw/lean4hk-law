@@ -357,11 +357,32 @@
      "101B",
      "109H"
     ],
-    "internal_refs": 134
+    "internal_refs": 132
+   }
+  },
+  "486": {
+   "detail": false,
+   "zh-Hant": {
+    "sections": 124,
+    "doc_date": "2022-10-01",
+    "repealed": [
+     "34"
+    ],
+    "internal_refs": 112
+   },
+   "status": "InEffect",
+   "version_date": "2022-10-01",
+   "en": {
+    "sections": 124,
+    "doc_date": "2022-10-01",
+    "repealed": [
+     "34"
+    ],
+    "internal_refs": 127
    }
   }
  },
- "accepted_at": "2026-12-16",
+ "accepted_at": "2026-12-20",
  "accepted_by": "lean4hk-law (agent review via snapshot_manifest.py --accept)",
- "note": "Initial reviewed snapshot manifest for the pinned 2026-12-16 HKeL corpus (Cap 279/279A/279B/279C/279D/279E/279F/1/221); section counts, doc dates, repealed lists and internal-ref edge counts accepted. Also records extractor fixes (displayed subsection labels; merged XML ref fragments)."
+ "note": "add Cap 486 (option A) + refine English 'of that Ordinance' cross-context detection (486 s2; 221 en internal_refs 134->133)"
 }

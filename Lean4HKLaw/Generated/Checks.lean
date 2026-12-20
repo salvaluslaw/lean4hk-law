@@ -14,8 +14,8 @@ open Lean4HKLaw
 set_option maxRecDepth 200000
 set_option maxHeartbeats 800000
 
-/-- 9 phase-1 instruments in the reviewed manifest. -/
-theorem scopeCaps_count : Lean4HKLaw.Generated.scopeCaps.length = 9 := by decide
+/-- 10 phase-1 instruments in the reviewed manifest. -/
+theorem scopeCaps_count : Lean4HKLaw.Generated.scopeCaps.length = 10 := by decide
 theorem cap279_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279" = some .inForce := by decide
 theorem cap279A_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279A" = some .inForce := by decide
 theorem cap279B_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279B" = some .inForce := by decide
@@ -25,6 +25,7 @@ theorem cap279E_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279E" = some
 theorem cap279F_status : capStatus? Lean4HKLaw.Generated.scopeCaps "279F" = some .inForce := by decide
 theorem cap1_status : capStatus? Lean4HKLaw.Generated.scopeCaps "1" = some .inForce := by decide
 theorem cap221_status : capStatus? Lean4HKLaw.Generated.scopeCaps "221" = some .inForce := by decide
+theorem cap486_status : capStatus? Lean4HKLaw.Generated.scopeCaps "486" = some .inForce := by decide
 
 theorem cap279_section_count_zh : Lean4HKLaw.Generated.cap279SectionsZh.length = 165 := by decide
 theorem cap279_section_count_en : Lean4HKLaw.Generated.cap279SectionsEn.length = 165 := by decide
@@ -64,5 +65,8 @@ theorem cap1_section_count_en : Lean4HKLaw.Generated.cap1SectionsEn.length = 121
 
 theorem cap221_section_count_zh : Lean4HKLaw.Generated.cap221SectionsZh.length = 266 := by decide
 theorem cap221_section_count_en : Lean4HKLaw.Generated.cap221SectionsEn.length = 266 := by decide
+
+theorem cap486_section_count_zh : Lean4HKLaw.Generated.cap486SectionsZh.length = 124 := by decide
+theorem cap486_section_count_en : Lean4HKLaw.Generated.cap486SectionsEn.length = 124 := by decide
 
 end Lean4HKLaw.Generated.Checks

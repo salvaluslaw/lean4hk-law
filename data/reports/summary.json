@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:30:46+08:00",
+ "generated_at": "2026-12-20T20:42:36+08:00",
  "detector_version": "0.2.0",
  "snapshot": {
   "279": {
@@ -37,6 +37,10 @@
   "221": {
    "zh-Hant": "2026-05-14",
    "en": "2026-05-14"
+  },
+  "486": {
+   "zh-Hant": "2022-10-01",
+   "en": "2022-10-01"
   }
  },
  "scope_caps": [
@@ -48,28 +52,30 @@
   "279E",
   "279F",
   "1",
-  "221"
+  "221",
+  "486"
  ],
  "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
  "counts": {
-  "findings": 38,
+  "findings": 64,
   "by_class": {
-   "HK-D4": 38
+   "HK-D4": 64
   },
   "by_cap": {
    "1": 4,
    "221": 16,
    "279": 11,
    "279C": 3,
-   "279D": 4
+   "279D": 4,
+   "486": 26
   },
-  "triage_dismissed": 279,
+  "triage_dismissed": 326,
   "agent_triage_items": 15
  },
  "auto_triage_reasons": {
   "historical reference in savings/repeal context": 2,
-  "numeric difference limited to token '1' (zh numeral-one vs E": 199,
-  "XML <ref> markup asymmetry: every differing section number a": 67,
+  "numeric difference limited to token '1' (zh numeral-one vs E": 230,
+  "XML <ref> markup asymmetry: every differing section number a": 83,
   "official XML subsection @name attribute disagrees with displ": 11
  },
  "agent_triage_precision_sample": {

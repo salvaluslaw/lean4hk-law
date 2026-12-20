@@ -9,7 +9,7 @@
  "xml_file": "corpus/raw/xml/zh-Hant/cap_279D_20250501000000_zh-Hant_c.xml",
  "xml_sha256": "d39318dfbaf7c9640c9a97c5eb045f9ef228048cbe911c778f81333bb9cd965c",
  "xml_bytes": 95178,
- "extracted_at": "2026-12-16T16:03:55+08:00",
+ "extracted_at": "2026-12-20T20:37:52+08:00",
  "extractor": "lean4HKLaw/0.1 extract_sections.py",
  "parts": [],
  "sections": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:21:33+08:00",
+ "generated_at": "2026-12-20T20:39:56+08:00",
  "detector_version": "0.2.0",
  "scope_caps": [
   "279",
@@ -10,9 +10,10 @@
   "279E",
   "279F",
   "1",
-  "221"
+  "221",
+  "486"
  ],
- "edge_count": 1712,
+ "edge_count": 2112,
  "edges": [
   {
    "cap": "279",
@@ -14552,26 +14553,6 @@
   {
    "cap": "221",
    "lang": "en",
-   "kind": "internal",
-   "source": "s67F",
-   "target": "12",
-   "exists": true,
-   "target_repealed": false,
-   "in_source_note": false
-  },
-  {
-   "cap": "221",
-   "lang": "en",
-   "kind": "internal",
-   "source": "s67F",
-   "target": "15",
-   "exists": true,
-   "target_repealed": false,
-   "in_source_note": false
-  },
-  {
-   "cap": "221",
-   "lang": "en",
    "kind": "cap_ref",
    "source": "s67F",
    "target_cap": "524",
@@ -16660,6 +16641,3962 @@
    "source": "s123",
    "target_cap": "383",
    "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "136",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "37",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "22",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "1",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "67",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "27",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "9",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "66",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "41",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "426",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "485",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "588",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "5",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "15",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "11",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s2",
+   "target": "64A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s5",
+   "target_cap": "201",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s7",
+   "target": "5",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s7",
+   "target": "6",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s8",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s11A",
+   "target": "5",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s13",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s17",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s17A",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s19",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s19",
+   "target": "28",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s19",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s20",
+   "target": "67",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s20",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s20",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "4",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "442",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s20",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s20",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s21",
+   "target": "63",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s21",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s22",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s22",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s23",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s25",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s25",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s25",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s29",
+   "target": "68",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s30",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s31",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s31",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s32",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s33",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35K",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35E",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35E",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35G",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35G",
+   "target": "26",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35H",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35L",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35L",
+   "target": "26",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s35M",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s36",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s37",
+   "target": "28",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s37",
+   "target": "9",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s38",
+   "target": "39",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s39",
+   "target": "66C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s44",
+   "target": "45",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s44",
+   "target": "61",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s48",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s49",
+   "target": "47",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s49",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s49",
+   "target": "47",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s49",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s50A",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s51A",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s51A",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s51A",
+   "target_cap": "92",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s53",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s54",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s54",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s55",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s56",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s56",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s57",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s57",
+   "target_cap": "115",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s58",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "112",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "485",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "426",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s59",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s60",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s60A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s60A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s61",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s61",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s61",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s61",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63",
+   "target": "58",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s63A",
+   "target_cap": "561",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s63A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s64",
+   "target": "61",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s64",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s64B",
+   "target_cap": "227",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66A",
+   "target": "66",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66A",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66B",
+   "target": "66",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "91",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66D",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66F",
+   "target_cap": "200",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "42",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66H",
+   "target_cap": "232",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66H",
+   "target_cap": "115",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66J",
+   "target": "66L",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66J",
+   "target": "66K",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66K",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66K",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66M",
+   "target": "66N",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66M",
+   "target": "66O",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "cap_ref",
+   "source": "s66Q",
+   "target_cap": "4A",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "zh-Hant",
+   "kind": "internal",
+   "source": "s66R",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "1",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "5",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "11",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "37",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "22",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "14A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "66",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "571",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "41",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "426",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "485",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "588",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "27",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "9",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "15",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s2",
+   "target_cap": "136",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "67",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s2",
+   "target": "64A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s5",
+   "target_cap": "201",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s7",
+   "target": "5",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s7",
+   "target": "6",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s8",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s13",
+   "target": "12",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s17",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s17A",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s19",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s19",
+   "target": "28",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s19",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s20",
+   "target": "67",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s20",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s20",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s20",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "4",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s20",
+   "target_cap": "442",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s20",
+   "target": "13",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s21",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s21",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s21",
+   "target": "63",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s22",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s22",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s22",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s23",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s24",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s25",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s25",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s25",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "20",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "24",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "23",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "21",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "25",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s27",
+   "target": "70",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s28",
+   "target": "19",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s29",
+   "target": "68",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s30",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s31",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s31",
+   "target": "32",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s32",
+   "target": "31",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s33",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35A",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35C",
+   "target": "35D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35K",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35D",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35E",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35E",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35G",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35G",
+   "target": "26",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35H",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35H",
+   "target": "35C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35H",
+   "target": "35E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35K",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35L",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35L",
+   "target": "26",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35M",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35M",
+   "target": "35J",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s35M",
+   "target": "35K",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s36",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s37",
+   "target": "28",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s37",
+   "target": "9",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s39",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s39",
+   "target": "66C",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s44",
+   "target": "45",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s44",
+   "target": "61",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s47",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s48",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s49",
+   "target": "47",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s49",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s49",
+   "target": "47",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s49",
+   "target": "48",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s50A",
+   "target": "50",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s51A",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s51A",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s51A",
+   "target_cap": "92",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s52",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s52",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s53",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s54",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s54",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s55",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s56",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s57",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s57",
+   "target_cap": "115",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s58",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "112",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "485",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58",
+   "target_cap": "426",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s58A",
+   "target_cap": "589",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s59",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s60",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s61",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s61",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s61",
+   "target": "36",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s61",
+   "target": "38",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63",
+   "target": "57",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63",
+   "target": "58",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s63A",
+   "target_cap": "561",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s63A",
+   "target": "18",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s64",
+   "target": "61",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s64",
+   "target": "2",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s64A",
+   "target": "14",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s64A",
+   "target": "14A",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s64B",
+   "target_cap": "227",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s64C",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66A",
+   "target": "66",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66A",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66B",
+   "target": "66",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "91",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66B",
+   "target_cap": "336",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66C",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66D",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66E",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66E",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66F",
+   "target_cap": "200",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66F",
+   "target": "66D",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66G",
+   "target": "42",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66H",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66H",
+   "target_cap": "232",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66H",
+   "target_cap": "115",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66G",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66I",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66J",
+   "target": "66L",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66J",
+   "target": "66M",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66J",
+   "target": "66K",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66K",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66K",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66M",
+   "target": "66N",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66M",
+   "target": "66O",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66Q",
+   "target": "64",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "cap_ref",
+   "source": "s66Q",
+   "target_cap": "4A",
+   "target_status": "InEffect",
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66R",
+   "target": "66H",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s66R",
+   "target": "46",
+   "exists": true,
+   "target_repealed": false,
+   "in_source_note": false
+  },
+  {
+   "cap": "486",
+   "lang": "en",
+   "kind": "internal",
+   "source": "s70",
+   "target": "27",
+   "exists": true,
+   "target_repealed": false,
    "in_source_note": false
   }
  ]

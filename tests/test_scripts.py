@@ -26,6 +26,10 @@ FIXTURES = ROOT / "tests" / "fixtures" / "triage_cases.json"
 
 
 class TestRefParsing(unittest.TestCase):
+    def test_en_that_ordinance_cross_context(self):
+        block = "a person appointed under section 44A, 59O or 59Q of that Ordinance to be the guardian of that individual; or"
+        self.assertTrue(ex.cross_context(block, "section 44A , 59O or 59Q", "en"))
+
     def test_zh_single(self):
         self.assertEqual(ex.parse_internal_targets("第62(1)(aa)條", "zh-Hant"), [("62", "(1)(aa)")])
 

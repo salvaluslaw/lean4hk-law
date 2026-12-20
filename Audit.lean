@@ -26,6 +26,7 @@ no `sorry`, `admit`, `native_decide`, custom `axiom`, `@[extern`, `implemented_b
 #print axioms Lean4HKLaw.Generated.Checks.cap279F_status
 #print axioms Lean4HKLaw.Generated.Checks.cap1_status
 #print axioms Lean4HKLaw.Generated.Checks.cap221_status
+#print axioms Lean4HKLaw.Generated.Checks.cap486_status
 #print axioms Lean4HKLaw.Generated.Checks.cap279_section_count_zh
 #print axioms Lean4HKLaw.Generated.Checks.cap279_section_count_en
 #print axioms Lean4HKLaw.Generated.Checks.cap279_zh_en_section_parity
@@ -54,6 +55,8 @@ no `sorry`, `admit`, `native_decide`, custom `axiom`, `@[extern`, `implemented_b
 #print axioms Lean4HKLaw.Generated.Checks.cap1_section_count_en
 #print axioms Lean4HKLaw.Generated.Checks.cap221_section_count_zh
 #print axioms Lean4HKLaw.Generated.Checks.cap221_section_count_en
+#print axioms Lean4HKLaw.Generated.Checks.cap486_section_count_zh
+#print axioms Lean4HKLaw.Generated.Checks.cap486_section_count_en
 -- Lean4HKLaw/Ladder.lean
 #print axioms Lean4HKLaw.kernel_boundary_L5
 #print axioms Lean4HKLaw.kernel_boundary_L0

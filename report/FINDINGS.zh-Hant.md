@@ -2,7 +2,7 @@
 
 [English version](FINDINGS.en.md) · [語言索引](FINDINGS.md)
 
-生成時間：2026-12-20T20:21:33+08:00 · 偵測器 v0.2.0
+生成時間：2026-12-20T20:39:56+08:00 · 偵測器 v0.2.0
 
 > **認識論地位**：本報告全部條目均為 **覆核候選（review candidates），並非裁決，亦非法律意見**。
 > 偵測器只從 pinned 官方文本（HKeL open data XML）機械式抽取差異；每條候選必須先由代理閱讀上下文、
@@ -25,15 +25,16 @@
 | 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | 7 / 7 | 0 | 僅條文數量＋狀態 |
 | 1 | 《釋義及通則條例》 | 2026-07-31 | 121 / 121 | 4 | 僅條文數量＋狀態 |
 | 221 | 《刑事訴訟程序條例》 | 2026-05-14 | 266 / 266 | 16 | 僅條文數量＋狀態 |
+| 486 | 《個人資料(私隱)條例》 | 2022-10-01 | 124 / 124 | 26 | 僅條文數量＋狀態 |
 
 ## 二、候選統計
 
 | 類別 | 數量 |
 |---|---|
-| HK-D4 中英文本差異 — 結構／數字（bilingual structural / numeric divergence） | 38 |
-| 已自動剔除（triage log，附原因） | 279 |
+| HK-D4 中英文本差異 — 結構／數字（bilingual structural / numeric divergence） | 64 |
+| 已自動剔除（triage log，附原因） | 326 |
 
-自動剔除原因分類：數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） × 199；XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 × 67；官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 × 11；保留條文／廢除條文語境中的歷史引用 × 2
+自動剔除原因分類：數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） × 230；XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 × 83；官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 × 11；保留條文／廢除條文語境中的歷史引用 × 2
 
 > 每個候選的 `id` 為穩定 slug（class-cap-section-subtype），重跑 pipeline 不會重新編號。
 > `data/findings/agent_triage.json` 記錄人手抽樣覆核（覆核者、理由、官方 evidence URL、決定）。
@@ -194,6 +195,110 @@
   - 中文原文：9B.向證人支付津貼的規則(1)規則委員會經立法會批准，可訂立規則規定向在任何法庭席前進行的刑事法律程序中的證人支付津貼，該等規則特別可規定 —— (a)證人的分類；(b)向不同類別的證人支付不同款額的津貼；及(c)可支付予某一類別證人的津貼款額。(2)根據上述規則支付的津貼所需開支，由立法會的撥款支付。(3)在本條中 ——(a)法庭 (court)包括區域法院及裁判官； (b) 證人 (witness)指任何正式出庭以提供證據的人，不
   - 英文原文：9B.Rules for payment of allowance to witnesses(1)The Rules Committee may, with the approval of the Legislative Council, make rules providing for the payment of an allowance to witnesses in criminal proceedings before any
   - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 9B 條；Cap. 221 s.9B（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-486-s11-numeric_token_divergence** — Cap. 486 第 11 條 · `numeric_token_divergence` · only_zh={'1': 1, '5': 1} only_en={}
+  - 中文原文：11.個人資料(私隱)諮詢委員會的設立(1)現設立一個委員會，名為“個人資料(私隱)諮詢委員會”，諮詢委員會的設立目的為就任何與在個人資料方面的私隱有關的事宜，或在其他方面與本條例的施行有關的事宜，向專員提供意見。(2)諮詢委員會由以下人士組成 ——(a)專員，他須擔任主席；及(b)由政制及內地事務局局長委任的4名至8名其他人士，其中 ——(i)最少須有1名具備5年或5年以上處理資料的經驗；及(ii)公職人員不得多於1名。(3)根據第(
+  - 英文原文：11.Establishment of Personal Data (Privacy) Advisory Committee(1)There is hereby established a committee by the name of the Personal Data (Privacy) Advisory Committee for the purpose of advising the Commissioner upon any
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 11 條；Cap. 486 s.11（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s14-numeric_token_divergence** — Cap. 486 第 14 條 · `numeric_token_divergence` · only_zh={'1': 4, '2': 2} only_en={}
+  - 中文原文：14.資料使用者申報表(1)在符合第(2)款的規定下，專員可藉憲報公告指明本條所適用的某類別的資料使用者。(2)專員在根據第(1)款以公告指明某類別的資料使用者之前，須 ——(a)諮詢他認為合適的並代表屬於該類別的資料使用者的團體；及(b)諮詢他認為合適的其他有利害關係的人。(3)除非資料使用者屬正在生效的在第(1)款下的公告中指明某類別的資料使用者，否則本條不適用於該資料使用者。(4)資料使用者須向專員呈交一份申報表，該份申報表 ——
+  - 英文原文：14.Data user returns(1)Subject to subsection (2), the Commissioner may, by notice in the Gazette, specify a class of data users to which this section shall apply.(2)The Commissioner shall, before specifying a class of da
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 14 條；Cap. 486 s.14（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s15-numeric_token_divergence** — Cap. 486 第 15 條 · `numeric_token_divergence` · only_zh={'1': 2} only_en={'2': 1}
+  - 中文原文：15.資料使用者登記冊(1)專員須使用資料使用者申報表及變更通知的資訊，以備存及維持一份已呈交該等申報表的資料使用者的登記冊。 (2)登記冊須 ——(a)採用數據庫的形式；及(b)就每一名已呈交資料使用者申報表的資料使用者，載有在該申報表及任何變更通知中提供並且是專員認為合適的資訊的詳情。 (3)凡專員為在登記冊與某資料使用者有關的範圍內備存及維持登記冊而合理地需要關於該資料使用者的訂明資訊，專員可藉送達予該資料使用者的書面通知，要求該
+  - 英文原文：15.Register of data users(1)The Commissioner must keep and maintain a register of data users who have submitted data user returns, using information in those returns and in any change notices. (2)The register shall—(a)be
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 15 條；Cap. 486 s.15（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s2-numeric_token_divergence** — Cap. 486 第 2 條 · `numeric_token_divergence` · only_zh={'1': 10, '10': 1} only_en={'3': 1}
+  - 中文原文：2.釋義(1)在本條例中，除文意另有所指外 ——不利行動 (adverse action)，就個人而言，指可對該人的權利、利益、特權、責任或權益(包括合法期望)有不利影響的任何行動；不準確 (inaccurate)，就個人資料而言，指資料是不正確的、有誤導性的、不完全的或過時的；切實可行 (practicable)指合理地切實可行； 文件 (document)除包括書面文件外，包括 —— (a)包含視覺影像以外的資料的紀錄碟、紀錄帶或其
+  - 英文原文：2.Interpretation(1)In this Ordinance, unless the context otherwise requires—act (作為) includes a deliberate omission;adverse action (不利行動), in relation to an individual, means any action that may adversely affect the indi
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 2 條；Cap. 486 s.2（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s20-numeric_token_divergence** — Cap. 486 第 20 條 · `numeric_token_divergence` · only_zh={'1': 7, '2': 1} only_en={}
+  - 中文原文：20.資料使用者須在或可在何種情況下拒絕依從查閱資料要求(1)在以下情況，資料使用者須拒絕依從查閱資料要求 ——(a)該資料使用者不獲提供他合理地要求 ——(i)以令他信納提出要求者的身分的資訊；(ii)(如提出要求者看來是就另一名個人而屬有關人士)以令他 ——(A)信納該另一名個人的身分；及(B)信納提出要求者確是就該另一名個人而屬有關人士，的資訊；(b)(在符合第(2)款的規定下)該資料使用者不能在不披露另一名個人屬其資料當事人的個
+  - 英文原文：20.Circumstances in which data user shall or may refuse to comply with data access request(1)A data user shall refuse to comply with a data access request—(a)if the data user is not supplied with such information as the 
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 20 條；Cap. 486 s.20（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s22-numeric_token_divergence** — Cap. 486 第 22 條 · `numeric_token_divergence` · only_zh={'1': 1} only_en={'3': 2}
+  - 中文原文：22.改正資料要求(1)在不抵觸第(1A)及(2)款的條文下，如 —— (a)資料使用者已依從查閱資料要求而提供個人資料的複本；及(b)屬有關的資料當事人的個人或代表該名個人的有關人士認為該資料不準確， 則該名個人或有關人士(視屬何情況而定)可提出要該資料使用者對該資料作出所需的改正的要求。 (1A)如某名個人以書面授權某人代表該名個人作出查閱資料要求，而該人僅因為該項授權而屬該名個人的有關人士，該人無權提出改正資料要求。 (2)就個人
+  - 英文原文：22.Data correction request(1)Subject to subsections (1A) and (2), where— (a)a copy of personal data has been supplied by a data user in compliance with a data access request; and(b)the individual, or a relevant person on
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 22 條；Cap. 486 s.22（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s23-numeric_token_divergence** — Cap. 486 第 23 條 · `numeric_token_divergence` · only_zh={'1': 3} only_en={'3': 7}
+  - 中文原文：23.依從改正資料要求(1)除第(2)款及第24條另有規定外，如資料使用者信納改正資料要求所關乎的個人資料屬不準確，在收到該項要求後的40日內 ——(a)他須對該資料作出所需的改正；(b)他須向提出要求者提供經如此改正的該資料的複本一份；及(c)除第(3)款另有規定外，如 ——(i)在緊接作出有關改正之前的12個月內該資料曾披露予第三者；及(ii)該資料是為某目的(包括任何直接有關的目的)披露予該第三者，而該資料使用者沒有理由相信該第三
+  - 英文原文：23.Compliance with data correction request(1)Subject to subsection (2) and section 24, a data user who is satisfied that personal data to which a data correction request relates is inaccurate shall, not later than 40 day
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 23 條；Cap. 486 s.23（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s24-numeric_token_divergence** — Cap. 486 第 24 條 · `numeric_token_divergence` · only_zh={'1': 3, '2': 1} only_en={}
+  - 中文原文：24.資料使用者須在或可在何種情況下拒絕依從改正資料要求(1)除第(2)款另有規定外，如資料使用者不獲提供他合理地要求 ——(a)以令他信納提出有關的改正資料要求的人的身分的資訊；(b)(如提出要求者看來是就另一人而屬有關人士)以令他 ——(i)信納該另一人的身分；及(ii)信納提出要求者確是就該另一人而屬有關人士， 的資訊， 他須拒絕就該項要求遵守第23(1)條。(2)如改正資料要求是因為查閱資料要求而產生，而兩項要求是由同一人提出的
+  - 英文原文：24.Circumstances in which data user shall or may refuse to comply with data correction request(1)Subject to subsection (2), a data user shall refuse to comply with section 23(1) in relation to a data correction request i
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 24 條；Cap. 486 s.24（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s25-numeric_token_divergence** — Cap. 486 第 25 條 · `numeric_token_divergence` · only_zh={'1': 4} only_en={'3': 1}
+  - 中文原文：25.拒絕依從改正資料要求等的通知(1)依據第24條拒絕就某項改正資料要求遵守第23(1)條的資料使用者，須在收到該項要求後的40日內，於切實可行範圍內盡快以書面通知告知提出要求者 ——(a)拒絕該項要求一事及拒絕的理由；及(b)(如第24(3)(e)條適用)有關的另一資料使用者的地址及姓名或名稱。(2)在不損害第(1)款的概括性原則下，凡 ——(a)改正資料要求所關乎的個人資料是一項意見表達；而(b)有關的資料使用者不信納該項意見屬不
+  - 英文原文：25.Notification of refusal to comply with data correction request, etc.(1)A data user who pursuant to section 24 refuses to comply with section 23(1) in relation to a data correction request shall, as soon as practicable
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 25 條；Cap. 486 s.25（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s26-numeric_token_divergence** — Cap. 486 第 26 條 · `numeric_token_divergence` · only_zh={} only_en={'1': 1, '2': 1}
+  - 中文原文：26.刪除不再需要的個人資料(1)凡資料使用者持有的個人資料是用於某目的(包括與該目的有直接關係的目的)，但已不再為該等目的而屬有需要的，則除在以下情況外，該資料使用者須採取所有切實可行步驟刪除該資料 —— (a)該等刪除根據任何法律是被禁止的；或(b)不刪除該資料是符合公眾利益(包括歷史方面的利益)的。 (2)為免生疑問，現聲明 ——(a)即使任何其他資料使用者(前者)控制(不論是完全控制或部分控制)該資料的處理，持有有關資料的資料使
+  - 英文原文：26.Erasure of personal data no longer required(1)A data user must take all practicable steps to erase personal data held by the data user where the data is no longer required for the purpose (including any directly relat
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 26 條；Cap. 486 s.26（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s31-numeric_token_divergence** — Cap. 486 第 31 條 · `numeric_token_divergence` · only_zh={'2': 2, '1': 2} only_en={}
+  - 中文原文：31.核對程序要求(1)擬進行(不論是完全進行或部分進行)核對程序的資料使用者可作出符合以下說明的要求 ——(a)符合訂明格式的；(b)向專員作出的；及(c)尋求專員就該核對程序的進行根據第32條給予同意的。(2)如2名或2名以上的資料使用者可就同一核對程序各自提出一項核對程序要求，則任何該等資料使用者可代表所有該等資料使用者提出該項要求，而本條例的條文(包括第(1)款)須據此解釋。(3)在不損害第(2)款的概括性原則下，現聲明︰一項核
+  - 英文原文：31.Matching procedure request(1)A data user proposing to carry out, whether in whole or in part, a matching procedure may make a request—(a)in the specified form;(b)to the Commissioner; and(c)seeking the Commissioner’s c
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 31 條；Cap. 486 s.31（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s35D-numeric_token_divergence** — Cap. 486 第 35D 條 · `numeric_token_divergence` · only_zh={'1': 1} only_en={'3': 2}
+  - 中文原文：35D.在何種情況下第35C條不適用(1)如在本部生效日期之前 ——(a)某資料當事人已獲某資料使用者以易於理解和(如以書面方式告知)閱讀的方式明確告知，其個人資料擬在或在直接促銷中，就某類別的促銷標的而被使用；(b)該資料使用者已如此使用該當事人的任何資料；(c)該當事人沒有要求該資料使用者停止如此使用該當事人的任何資料；及(d)該資料使用者沒有就該項使用而違反於該項使用時有效的本條例的任何條文， 而該資料使用者在本部生效日期*當日或
+  - 英文原文：35D.Circumstances under which section 35C does not apply(1)If, before the commencement date—(a)a data subject had been explicitly informed by a data user in an easily understandable and, if informed in writing, easily re
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 35D 條；Cap. 486 s.35D（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s35G-numeric_token_divergence** — Cap. 486 第 35G 條 · `numeric_token_divergence` · only_zh={} only_en={'3': 1}
+  - 中文原文：35G.資料當事人可要求資料使用者停止將個人資料用於直接促銷(1)資料當事人可隨時要求資料使用者停止在直接促銷中使用該當事人的個人資料。(2)不論有關資料當事人 ——(a)是否已自有關資料使用者，收到第35C(2)條規定須就使用有關個人資料提供的資訊；或(b)有否在較早前，向該資料使用者或第三者給予對該項使用的同意， 第(1)款均適用。(3)資料使用者如收到資料當事人根據第(1)款作出的要求，須在不向該當事人收費的情況下，依從該項要求。
+  - 英文原文：35G.Data subject may require data user to cease to use personal data in direct marketing(1)A data subject may, at any time, require a data user to cease to use the data subject’s personal data in direct marketing.(2)Subs
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 35G 條；Cap. 486 s.35G（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s37-numeric_token_divergence** — Cap. 486 第 37 條 · `numeric_token_divergence` · only_zh={'2': 1, '1': 1} only_en={}
+  - 中文原文：37.投訴(1)任何個人或代表個人的任何有關人士可就符合以下說明的作為或行為向專員作出投訴 ——(a)在該項投訴中指明的；及(b)是 ——(i)已經或正在(視屬何情況而定)由在該項投訴中指明的資料使用者作出或從事的；(ii)關乎該名個人的個人資料的，而該人是或(如在有關個案中該資料使用者倚賴在第8部下的豁免)可能是有關的資料當事人；及(iii)可能屬違反本條例(包括第28(4)條)下的規定的。(2)凡2名或2名以上的個人可就同一作為或行
+  - 英文原文：37.Complaints(1)An individual, or a relevant person on behalf of an individual, may make a complaint to the Commissioner about an act or practice—(a)specified in the complaint; and(b)that—(i)has been done or engaged in, 
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 37 條；Cap. 486 s.37（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s44-numeric_token_divergence** — Cap. 486 第 44 條 · `numeric_token_divergence` · only_zh={'2': 1} only_en={}
+  - 中文原文：44.證據(1)在不抵觸第(2)款及第45條的條文下，專員可為調查的目的 ——(a)傳召他認為能夠提供任何關於該等目的的資訊的人到他席前；(b)在該項調查是由投訴引發的情況下，傳召有關的投訴人或(如投訴人是就某名個人而屬有關人士的有關人士)有關的個人或該兩人到其席前， 並可訊問該人及規定他向專員提交任何資訊，或向專員出示專員認為是與該等目的有關並由該人所管有或控制的文件或物品。(2)凡 ——(a)有任何調查已由投訴引發；(b)該項投訴的
+  - 英文原文：44.Evidence(1)Subject to subsection (2) and section 45, the Commissioner may, for the purposes of any investigation, summon before him any person who—(a)in the opinion of the Commissioner, is able to give any information
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 44 條；Cap. 486 s.44（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s49-numeric_token_divergence** — Cap. 486 第 49 條 · `numeric_token_divergence` · only_zh={'47': 1, '48': 1, '1': 1} only_en={}
+  - 中文原文：49.第47及48條不適用的情況凡 ——(a)專員已完成一項調查(不論是否由投訴引發的調查)；(b)調查的結果是︰屬調查對象的作為或行為因為第8部下的豁免，而不屬違反本條例下的規定；及(c)第47及48條如就該項調查而適用，便相當可能會損害受該項豁免所保障的利益， 則 ——(i)為47及48條不得就該項調查而適用；而(ii)專員須以他認為合適的方式及在他認為合適的時間 ——(A)將該項調查的結果及該項調查引致的、他認為合適的其他評論，告
+  - 英文原文：49.Cases in which sections 47 and 48 shall not applyWhere—(a)the Commissioner has completed an investigation (and whether or not the investigation was initiated by a complaint);(b)the result of the investigation is that 
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 49 條；Cap. 486 s.49（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s50A-numeric_token_divergence** — Cap. 486 第 50A 條 · `numeric_token_divergence` · only_zh={} only_en={'1': 1, '2': 1}
+  - 中文原文：50A.關乎執行通知的罪行(1)資料使用者違反執行通知，即屬犯罪 ——(a)一經首次定罪 ——(i)可處第5級罰款及監禁2年；及(ii)如罪行在定罪後持續，可處每日罰款$1,000；及(b)一經再次定罪 ——(i)可處第6級罰款及監禁2年；及(ii)如罪行在定罪後持續，可處每日罰款$2,000。(2)在為第(1)款所訂罪行而提起的法律程序中，被控告的資料使用者如證明自己已作出一切應作出的努力，以遵從有關執行通知，即可以此作為免責辯護。(
+  - 英文原文：50A.Offences relating to enforcement notices(1)A data user who contravenes an enforcement notice commits an offence and is liable—(a)on a first conviction—(i)to a fine at level 5 and to imprisonment for 2 years; and(ii)i
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 50A 條；Cap. 486 s.50A（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s56-numeric_token_divergence** — Cap. 486 第 56 條 · `numeric_token_divergence` · only_zh={'1': 1, '6': 1, '18': 1} only_en={}
+  - 中文原文：56.個人評介由資料使用者持有並包含符合以下說明的個人評介的個人資料 ——(a)由一名個人在其職業的正常過程以外作出的；及(b)與就現正出缺或可能會出缺的僱傭職位或其他職位的填補而言另一名個人的合適程度或其他條件有關的，獲豁免，而 ——(i)在任何情況下，不受第6保障資料原則及第18(1)(b)條的條文所管限，但如(a)段所提述的個人已以書面告知該資料使用者他不反對該評介被(b)段所提述的個人閱覽(或用相似意思的字句)，則屬例外；或(i
+  - 英文原文：56.Personal referencesPersonal data held by a data user which consists of a personal reference— (a)given by an individual other than in the ordinary course of his occupation; and(b)relevant to another individual’s suitab
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 56 條；Cap. 486 s.56（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s57-numeric_token_divergence** — Cap. 486 第 57 條 · `numeric_token_divergence` · only_zh={'3': 1, '1': 2} only_en={}
+  - 中文原文：57.關於香港的保安等(1)凡個人資料是為保障關於香港的保安、防衞或國際關係的目的而由政府或代政府持有，則如第6保障資料原則及第18(1)(b)條的條文適用於該資料，便相當可能會損害本款所述的任何事宜的話，該資料獲豁免而不受該等條文所管限。 (2)凡 ——(a)個人資料是為第(1)款所提述的目的而使用(不論該資料是否為該等目的而持有)；及(b)第3保障資料原則的條文就該等使用而適用便相當可能會損害該款所提述的任何事宜， 該資料獲豁免而不
+  - 英文原文：57.Security, etc. in respect of Hong Kong(1)Personal data held by or on behalf of the Government for the purposes of safeguarding security, defence or international relations in respect of Hong Kong is exempt from the pr
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 57 條；Cap. 486 s.57（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s58-numeric_token_divergence** — Cap. 486 第 58 條 · `numeric_token_divergence` · only_zh={'3': 1} only_en={}
+  - 中文原文：58.罪行等(1)為 ——(a)罪行的防止或偵測；(b)犯罪者的拘捕、檢控或拘留；(c)任何稅項的評定或收取；(d)任何人所作的不合法或嚴重不當的行為、或不誠實的行為或舞弊行為的防止、排除或糾正(包括懲處)；(e)防止或排除因 ——(i)任何人輕率的業務經營手法或活動；或(ii)任何人所作的不合法或嚴重不當的行為、或不誠實的行為或舞弊行為， 而引致的重大經濟損失；(f)確定有關的資料當事人的品格或活動是否相當可能對以下事情有重大不利影響
+  - 英文原文：58.Crime, etc.(1)Personal data held for the purposes of—(a)the prevention or detection of crime;(b)the apprehension, prosecution or detention of offenders;(c)the assessment or collection of any tax or duty;(d)the prevent
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 58 條；Cap. 486 s.58（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s66-numeric_token_divergence** — Cap. 486 第 66 條 · `numeric_token_divergence` · only_zh={} only_en={'3': 1, '1': 1}
+  - 中文原文：66.補償(1)除第(4)款另有規定外，任何個人如因符合以下說明的違反事項而蒙受損害，則該名個人有權就該損害向有關的資料使用者申索補償 ——(a)遭違反的是本條例下的規定；(b)違反規定者是資料使用者；及(c)該違反規定事項全部或部分關乎個人資料而該名個人是資料當事人。(2)為免生疑問，現聲明︰第(1)款所提述的損害可以是或可包括對感情的傷害。(3)在憑藉本條針對任何人提出的法律程序中，如證明以下事項，即為免責辯護 ——(a)該人已採取
+  - 英文原文：66.Compensation(1)Subject to subsection (4), an individual who suffers damage by reason of a contravention—(a)of a requirement under this Ordinance;(b)by a data user; and(c)which relates, whether in whole or in part, to 
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 66 條；Cap. 486 s.66（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s66B-numeric_token_divergence** — Cap. 486 第 66B 條 · `numeric_token_divergence` · only_zh={'1': 1} only_en={'5': 1}
+  - 中文原文：66B.專員可就法律程序給予協助(1)根據第66條可提起法律程序以尋求補償的人可向專員提出申請，要求就該程序給予協助。(2)專員可考慮第(1)款所指的申請，如專員認為合適，可批准申請，在以下情況下，專員尤其可批准申請 ——(a)有關個案帶出一個原則性問題；或(b)在顧及有關個案的複雜性、申請人相對於答辯人或受牽涉的另一人的位置或任何其他事宜下，期望申請人在沒有協助下處理有關個案，是不合理的。(3)專員根據本條給予的協助可包括 ——(a)
+  - 英文原文：66B.Commissioner may grant assistance in respect of proceedings(1)A person who may institute proceedings to seek compensation under section 66 may make an application to the Commissioner for assistance in respect of thos
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 66B 條；Cap. 486 s.66B（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s66L-numeric_token_divergence** — Cap. 486 第 66L 條 · `numeric_token_divergence` · only_zh={'1': 1} only_en={'3': 1}
+  - 中文原文：66L.停止披露行動的涵義(1)就本分部而言，停止披露行動就標的訊息而言，指停止或限制藉該訊息而作出的標的披露的任何行動，包括移除該訊息。(2)就第(1)款而言，停止披露行動就屬電子訊息的標的訊息而言，包括作出以下作為的行動 ——(a)從該訊息發布所在的電子平台(相關平台)上，將該訊息移除；(b)停止或限制任何人 ——(i)透過相關平台，接達該訊息；(ii)接達相關平台上該訊息發布所在的部分；或(iii)接達整個相關平台；或(c)終止 
+  - 英文原文：66L.Meaning of cessation action(1)For the purposes of this Division, a cessation action, in relation to a subject message, is any action to cease or restrict the subject disclosure made by means of the message, including
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 66L 條；Cap. 486 s.66L（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s66O-numeric_token_divergence** — Cap. 486 第 66O 條 · `numeric_token_divergence` · only_zh={'1': 1} only_en={'3': 1}
+  - 中文原文：66O.關於停止披露通知的罪行(1)獲送達停止披露通知的人違反該通知，即屬犯罪 ——(a)首次定罪——可處第5級罰款及監禁2年；如屬持續罪行，則可就該罪行持續期間的每一日，另處罰款$1,000；及(b)其後每次定罪——可處第6級罰款及監禁2年；如屬持續罪行，則可就該罪行持續期間的每一日，另處罰款$2,000。(2)就某停止披露通知而被控犯第(1)款所訂罪行的人，如確立 ——(a)該人對違反該停止披露通知有合理辯解；或(b)(在不局限(a
+  - 英文原文：66O.Offence relating to cessation notice(1)If a person on whom a cessation notice is served contravenes the notice, the person commits an offence and is liable—(a)on a first conviction—to a fine at level 5 and to impriso
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 66O 條；Cap. 486 s.66O（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s67-numeric_token_divergence** — Cap. 486 第 67 條 · `numeric_token_divergence` · only_zh={'1': 2, '2': 1} only_en={}
+  - 中文原文：67.專員指明格式的權力(1)在符合第(2)款的規定下，專員可就本條例規定須符合指明格式的任何文件，及就為本條例的施行而須有的其他文件，訂明他認為合適的格式。(2)第(1)款賦予專員的權力，須受本條例下任何指明格式或其他格式的內容須予遵從的任何明文規定所規限，但專員如認為他就有關格式行使該權力並不違反該明文規定，則該規定不得限制他就有關格式行使該權力。(3)專員可行使第(1)款賦予他的權力，以 ——(a)在第(1)款所提述的任何文件的指
+  - 英文原文：67.Power of Commissioner to specify forms(1)Subject to subsection (2), the Commissioner may specify the form of any document required under this Ordinance to be in the specified form and the form of such other documents 
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 67 條；Cap. 486 s.67（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
+- **HK-D4-486-s74-numeric_token_divergence** — Cap. 486 第 74 條 · `numeric_token_divergence` · only_zh={} only_en={'5': 1}
+  - 中文原文：74.使用附表6所列格式須符合附表6所列的格式的手令，可採用作出有關情況所需的變通或更改並具有相類效果的格式。
+  - 英文原文：74.Use of forms in Schedule 6A warrant required to be in a form set out in Schedule 6 may be in a form to the like effect with such modifications or variations as the circumstances may require.
+  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 74 條；Cap. 486 s.74（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
 
 ## 四、自動剔除記錄（triage log，附原因）
 
@@ -201,12 +306,12 @@
 
 | 原因 | 數量 |
 |---|---|
-| 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） | 199 |
-| XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 | 67 |
+| 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） | 230 |
+| XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 | 83 |
 | 官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 | 11 |
 | 保留條文／廢除條文語境中的歷史引用 | 2 |
 
-### 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格）（199）
+### 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格）（230）
 
 - HK-D4 Cap. 279 第 10 條 — {"only_zh": {"1": 2}, "only_en": {}}
 - HK-D4 Cap. 279 第 101 條 — {"only_zh": {"1": 2}, "only_en": {}}
@@ -407,8 +512,39 @@
 - HK-D4 Cap. 221 第 9O 條 — {"only_zh": {"1": 1}, "only_en": {}}
 - HK-D4 Cap. 221 第 9P 條 — {"only_zh": {"1": 3}, "only_en": {}}
 - HK-D4 Cap. 221 第 9Q 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 12 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 18 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 486 第 28 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 35 條 — {"only_zh": {}, "only_en": {"1": 4}}
+- HK-D4 Cap. 486 第 35C 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 486 第 35F 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 486 第 35I 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 35J 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 486 第 35K 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 35M 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 36 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 38 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 39 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 486 第 45 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 46 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 486 第 47 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 486 第 48 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 5 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 50 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 54 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 63B 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 486 第 63C 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 64 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 65 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 486 第 66A 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 486 第 66D 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 66P 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 66Q 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 486 第 66R 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 486 第 68 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 486 第 7 條 — {"only_zh": {"1": 1}, "only_en": {}}
 
-### XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹（67）
+### XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹（83）
 
 - HK-D5 Cap. 279 第 100 條 — {"only_zh": [], "only_en": ["s23", "s26"]}
 - HK-D5 Cap. 279 第 22 條 — {"only_zh": [], "only_en": ["s14"]}
@@ -469,7 +605,6 @@
 - HK-D5 Cap. 221 第 109G 條 — {"only_zh": [], "only_en": ["s109C"]}
 - HK-D5 Cap. 221 第 16 條 — {"only_zh": [], "only_en": ["s14"]}
 - HK-D5 Cap. 221 第 65H 條 — {"only_zh": [], "only_en": ["s10A", "s14"]}
-- HK-D5 Cap. 221 第 67F 條 — {"only_zh": [], "only_en": ["s12", "s15"]}
 - HK-D5 Cap. 221 第 67G 條 — {"only_zh": [], "only_en": ["s67B"]}
 - HK-D5 Cap. 221 第 79F 條 — {"only_zh": [], "only_en": ["s24A"]}
 - HK-D5 Cap. 221 第 81AAI 條 — {"only_zh": [], "only_en": ["s81AAD"]}
@@ -477,6 +612,23 @@
 - HK-D5 Cap. 221 第 83 條 — {"only_zh": ["s82"], "only_en": []}
 - HK-D5 Cap. 221 第 83O 條 — {"only_zh": [], "only_en": ["s83", "s83K"]}
 - HK-D5 Cap. 221 第 83W 條 — {"only_zh": [], "only_en": ["s83A", "s83B"]}
+- HK-D5 Cap. 486 第 11A 條 — {"only_zh": ["s5"], "only_en": []}
+- HK-D5 Cap. 486 第 28 條 — {"only_zh": [], "only_en": ["s19"]}
+- HK-D5 Cap. 486 第 35H 條 — {"only_zh": [], "only_en": ["s35C", "s35E"]}
+- HK-D5 Cap. 486 第 35M 條 — {"only_zh": [], "only_en": ["s35J", "s35K"]}
+- HK-D5 Cap. 486 第 38 條 — {"only_zh": ["s39"], "only_en": []}
+- HK-D5 Cap. 486 第 39 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 52 條 — {"only_zh": [], "only_en": ["s36", "s38"]}
+- HK-D5 Cap. 486 第 60A 條 — {"only_zh": ["s18"], "only_en": []}
+- HK-D5 Cap. 486 第 64A 條 — {"only_zh": [], "only_en": ["s14", "s14A"]}
+- HK-D5 Cap. 486 第 64C 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 66C 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 66G 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 66H 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 66J 條 — {"only_zh": [], "only_en": ["s66M"]}
+- HK-D5 Cap. 486 第 66Q 條 — {"only_zh": [], "only_en": ["s64"]}
+- HK-D5 Cap. 486 第 66R 條 — {"only_zh": [], "only_en": ["s46"]}
+- HK-D5 Cap. 486 第 70 條 — {"only_zh": [], "only_en": ["s27"]}
 
 ### 官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤（11）
 
@@ -567,6 +719,8 @@ deterministic hand review sample of 12 after normaliser v1.1; small n, indicativ
 | 法例清單（英文） | https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json | 2026-12-14T21:18:15 |
 | XML ZIP `hkel_c_leg_cap_1_cap_300_en.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip | 2026-12-14T21:00:04 |
 | XML ZIP `hkel_c_leg_cap_1_cap_300_zh-Hant.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip | 2026-12-14T21:00:04 |
+| XML ZIP `hkel_c_leg_cap_301_cap_600_en.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip | 2026-12-14T21:00:04 |
+| XML ZIP `hkel_c_leg_cap_301_cap_600_zh-Hant.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hant.zip | 2026-12-14T21:00:04 |
 
 - 資料集：data.gov.hk「Hong Kong e-Legislation — Hong Kong Legislation (Current Version)」（律政司）。
 - 下載政策：只連 `resource.data.one.gov.hk` 及 `elegislation.gov.hk` / `www.elegislation.gov.hk`。
@@ -585,6 +739,7 @@ deterministic hand review sample of 12 after normaliser v1.1; small n, indicativ
 | 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279F!en) |
 | 1 | 《釋義及通則條例》 | 2026-07-31 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap1!en) |
 | 221 | 《刑事訴訟程序條例》 | 2026-05-14 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap221!en) |
+| 486 | 《個人資料(私隱)條例》 | 2022-10-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap486!en) |
 
 ### 6.3 XML provenance（SHA-256）
 
@@ -608,6 +763,8 @@ deterministic hand review sample of 12 after normaliser v1.1; small n, indicativ
 | 1 | en | `corpus/raw/xml/en/cap_1_20260731000000_en_c.xml` | 281572 | `86616e6ddf268c716fb5a26467a5cb1cb35821a6fb1f3b14b7ede31dd4c589da` |
 | 221 | zh-Hant | `corpus/raw/xml/zh-Hant/cap_221_20260514000000_zh-Hant_c.xml` | 601840 | `72cb6fc4f15c0994afd44772a9e4133e8033642448242a3b13fc00769ec99c4a` |
 | 221 | en | `corpus/raw/xml/en/cap_221_20260514000000_en_c.xml` | 671884 | `34570367b37df2da1cab8ee3ed88e5cdf76a12bca40aa97eabdebada958e04b4` |
+| 486 | zh-Hant | `corpus/raw/xml/zh-Hant/cap_486_20221001000000_zh-Hant_c.xml` | 455455 | `42aaccf483c282fd23c8b91081cff763ad1e9936d4c402a4d7a12235efa5f68d` |
+| 486 | en | `corpus/raw/xml/en/cap_486_20221001000000_en_c.xml` | 504212 | `57189e97b8cbcc32855d9b524a5bf825c670858c9017da281cd84648fd86825f` |
 
 ### 6.4 引用格式
 

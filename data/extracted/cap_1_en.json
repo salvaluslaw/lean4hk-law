@@ -9,7 +9,7 @@
  "xml_file": "corpus/raw/xml/en/cap_1_20260731000000_en_c.xml",
  "xml_sha256": "86616e6ddf268c716fb5a26467a5cb1cb35821a6fb1f3b14b7ede31dd4c589da",
  "xml_bytes": 281572,
- "extracted_at": "2026-12-16T16:03:55+08:00",
+ "extracted_at": "2026-12-20T20:37:53+08:00",
  "extractor": "lean4HKLaw/0.1 extract_sections.py",
  "parts": [
   {

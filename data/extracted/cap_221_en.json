@@ -9,7 +9,7 @@
  "xml_file": "corpus/raw/xml/en/cap_221_20260514000000_en_c.xml",
  "xml_sha256": "34570367b37df2da1cab8ee3ed88e5cdf76a12bca40aa97eabdebada958e04b4",
  "xml_bytes": 671884,
- "extracted_at": "2026-12-16T16:03:55+08:00",
+ "extracted_at": "2026-12-20T20:37:53+08:00",
  "extractor": "lean4HKLaw/0.1 extract_sections.py",
  "parts": [
   {
@@ -10806,9 +10806,9 @@
      "block_kind": "content"
     },
     {
-     "text": "sections 12(2) and 15(3)",
+     "text": "sections 12(2) and",
      "href": null,
-     "kind": "internal",
+     "kind": "internal_cross_context",
      "target_cap": null,
      "target_section": "s12",
      "target_subref": "(2)",
@@ -10816,21 +10816,27 @@
       {
        "section": "s12",
        "subref": "(2)"
-      },
-      {
-       "section": "s15",
-       "subref": "(3)"
       }
      ],
      "target_schedule": null,
-     "cross_context": false,
+     "cross_context": true,
      "block_text": "sections 12(2) and 15(3) of that Ordinance are, for all purposes, not to be regarded as having application to and in relation to the order or the order as renewed from time to time under section 15(4) of that Ordinance.",
      "in_source_note": false,
-     "block_kind": "content",
-     "merged_fragments": [
-      "sections 12(2) and",
-      "15(3) of that Ordinance are, for all purposes, not to be regarded as having application to and in relation to the order or the order as renewed from time to time under"
-     ]
+     "block_kind": "content"
+    },
+    {
+     "text": "15(3) of that Ordinance are, for all purposes, not to be regarded as having application to and in relation to the order or the order as renewed from time to time under",
+     "href": null,
+     "kind": "internal_other",
+     "target_cap": null,
+     "target_section": null,
+     "target_subref": null,
+     "targets": [],
+     "target_schedule": null,
+     "cross_context": true,
+     "block_text": "sections 12(2) and 15(3) of that Ordinance are, for all purposes, not to be regarded as having application to and in relation to the order or the order as renewed from time to time under section 15(4) of that Ordinance.",
+     "in_source_note": false,
+     "block_kind": "content"
     },
     {
      "text": "section 15(4) of that Ordinance.",

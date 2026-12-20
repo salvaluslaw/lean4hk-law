@@ -12,10 +12,10 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 
 | | |
 |---|---|
-| 範圍 Scope | 9 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221 |
-| Lean | 4.36.0，零外部依賴；80 條 theorem；`lake build` 及 zero-trust audit 通過 |
+| 範圍 Scope | 10 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221、486 |
+| Lean | 4.36.0，零外部依賴；83 條 theorem；`lake build` 及 zero-trust audit 通過 |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 38 條中英文本差異候選；另 279 條經自動分類剔除 |
+| 覆核候選 | 64 條中英文本差異候選（Cap. 486 佔 26 條）；另 326 條經自動分類剔除 |
 | 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查只涵蓋 **Cap. 279、279A**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
@@ -36,6 +36,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 / Education (Exemption) (Private Schools Offering Non-Formal Curriculum) Order | 2026-08-01 | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279F!en) |
 | 1 | 《釋義及通則條例》 / Interpretation and General Clauses Ordinance | 2026-07-31 | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap1!en) |
 | 221 | 《刑事訴訟程序條例》 / Criminal Procedure Ordinance | 2026-05-14 | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap221!en) |
+| 486 | 《個人資料(私隱)條例》 / Personal Data (Privacy) Ordinance | 2022-10-01 | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap486!en) |
 
 官方資料集（data.gov.hk，律政司 DOJ）：[法例清單（繁中）](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_zh-Hant.json) · [法例清單（英）](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json) · [XML ZIP（英）](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip) · [XML ZIP（繁中）](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip)
 

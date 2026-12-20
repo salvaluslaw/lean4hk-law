@@ -12,11 +12,11 @@ Extracts Hong Kong education legislation from the official Hong Kong e-Legislati
 
 | Item | Value |
 |---|---|
-| Scope | 9 Caps: 279, 279A, 279B, 279C, 279D, 279E, 279F, 1, 221 |
+| Scope | 10 Caps: 279, 279A, 279B, 279C, 279D, 279E, 279F, 1, 221, 486 |
 | Corpus | Official ZIPs (English and Traditional Chinese), verified against the official `sha256` and `fileSize` |
-| Lean | 4.36.0, zero external dependencies; 80 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
+| Lean | 4.36.0, zero external dependencies; 83 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
 | Provision check | All L3 numeric rules checked against the official Chinese and English XML; values match (see [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)) |
-| Review candidates | 38 Chinese–English textual-difference candidates; 279 more auto-classified and dismissed |
+| Review candidates | 64 Chinese–English textual-difference candidates (Cap. 486 accounts for 26); 326 more auto-classified and dismissed |
 | Coverage | Full Lean section detail, citation graph and kernel checks cover **Cap. 279 and 279A** only; other Caps have section-count/status checks only |
 | Reports | Bilingual pages, each with a 法源 · Sources section |
 
@@ -27,7 +27,8 @@ Extracts Hong Kong education legislation from the official Hong Kong e-Legislati
 - **279A s.101**: an official Chinese XML attribute error; the extractor was fixed and the candidate no longer reproduces.
 - **279 s.14 / 221 s.9B**: paragraph element counts differ; XML markup difference only — wording and numbering match.
 - **279A s.88(c)**: "except schools with an incorporated management committee" is a distinct case (separate from "no cap" and "not modelled"); needs legal review.
-- The other 36 numeric candidates are mostly translation style (e.g. Chinese digit `1` vs English articles) and generally of low legal significance.
+- **Cap. 486 (newly added; corpus and L1/L2 checks only)**: 124 sections (1 repealed), 6 schedules; 26 numeric candidates and 48 auto-dismissed; English cross-context detection for "of that Ordinance" fixed (s.2 refers to the Mental Health Ordinance, Cap. 136).
+- Other numeric candidates are mostly translation style (e.g. Chinese digit `1` vs English articles) and generally of low legal significance.
 
 ## 2. 法源 · Sources
 
@@ -44,6 +45,7 @@ Under the Legislation Publication Ordinance (Cap. 614), s.5, the **Verified Copy
 | 279F | Education (Exemption) (Private Schools Offering Non-Formal Curriculum) Order | 2026-08-01 | https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap279F!en |
 | 1 | Interpretation and General Clauses Ordinance | 2026-07-31 | https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap1!en |
 | 221 | Criminal Procedure Ordinance | 2026-05-14 | https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap221!en |
+| 486 | Personal Data (Privacy) Ordinance | 2022-10-01 | https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap486!en |
 
 **Official dataset** (data.gov.hk, Department of Justice): [list (zh-Hant)](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_zh-Hant.json) · [list (en)](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json) · [XML ZIP (en)](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip) · [XML ZIP (zh-Hant)](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip)
 

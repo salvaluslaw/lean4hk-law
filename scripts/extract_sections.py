@@ -137,6 +137,8 @@ def cross_context(block: str, ref_text: str, lang: str, is_subsidiary: bool = Fa
     if not ref_text:
         return False
     if lang == "en":
+        if re.search(r"\bof\s+that\s+(?:Ordinance|Regulations|Rules|Order)\b", ref_text, re.I):
+            return True
         if re.search(r"\bof\s+(?:this|the\s+present)\s+(?:Ordinance|Regulations|Rules|Order)", ref_text, re.I):
             return False
         if re.search(r"\bof\s+Cap\.?\s*\d", ref_text, re.I):
@@ -162,6 +164,10 @@ def cross_context(block: str, ref_text: str, lang: str, is_subsidiary: bool = Fa
     if lang == "en":
         if re.match(r"\s*of\s+(?:this|the\s+present)\s+(?:Ordinance|Regulations|Rules|Order)", suffix, re.I):
             return False
+        if re.match(r"\s*of\s+that\s+(?:Ordinance|Regulations|Rules|Order)\b", suffix, re.I):
+            return True
+        if re.search(r"\bof\s+that\s+(?:Ordinance|Regulations|Rules|Order)\b", suffix[:200], re.I):
+            return True
         if re.match(r"\s*(?:of|under|in|pursuant to)\s+(?:the\s+)?(?:[A-Z][A-Za-z'(),\-]+\s+){0,10}(?:Ordinance|Regulations|Rules|Order)\b", suffix):
             return True
         if re.search(r"\bof\s+the\s+Ordinance\b", suffix[:80]):

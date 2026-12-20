@@ -35,10 +35,10 @@ python -m unittest discover -s tests -v
 
 - `scripts/verify_corpus.py`：`CORPUS VERIFIED: 18 XML files match data/sources.json (sha256 + size)`。
 - `lake build`：`Build completed successfully`（14 jobs；`Checks.lean` 嘅 kernel decide 佔大部分）。
-- `scripts/audit.py`：`AUDIT PASSED`（80 theorems，exact audit set + axiom audit + corpus parity）。
-- `scripts/citation_audit.py`（snapshot 2026-12-16）：`findings: 38 … HK-D4 38`，另有 279 條自動 triage 剔除（附原因）。
+- `scripts/audit.py`：`AUDIT PASSED`（83 theorems，exact audit set + axiom audit + corpus parity）。
+- `scripts/citation_audit.py`（snapshot 2026-12-20，加入 Cap. 486）：`findings: 64`（全部 HK-D4：numeric 62、paragraph 2；Cap. 486 佔 26），另有 326 條自動 triage 剔除（附原因）。
 - `scripts/report.py`：`report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（語言索引）及 `data/reports/summary.json`；兩頁均含「法源 · Sources」。
-- `tests`：31 tests OK。
+- `tests`：32 tests OK。
 
 ## 版本與 hash
 

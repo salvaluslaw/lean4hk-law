@@ -12,11 +12,11 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 
 | 項目 | 內容 |
 |---|---|
-| 範圍 | 9 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221 |
+| 範圍 | 10 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221、486 |
 | 語料 | 官方 ZIP（英文及繁體中文），已核對官方 `sha256` 及 `fileSize` |
-| Lean | 4.36.0，零外部依賴；80 條 theorem；`lake build` 及 zero-trust audit 通過（無 `sorry`、`native_decide` 或自訂 axiom） |
+| Lean | 4.36.0，零外部依賴；83 條 theorem；`lake build` 及 zero-trust audit 通過（無 `sorry`、`native_decide` 或自訂 axiom） |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 38 條中英文本差異候選；另 279 條經自動分類剔除 |
+| 覆核候選 | 64 條中英文本差異候選（Cap. 486 佔 26 條）；另 326 條經自動分類剔除 |
 | 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查只涵蓋 **Cap. 279、279A**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
@@ -27,7 +27,8 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 - **279A s.101**：原中英差異候選查明為官方中文 XML 屬性誤標，抽取器已修正，候選不再出現。
 - **279 s.14／221 s.9B**：paragraph 元素數目不同，純屬 XML 標記差異，內容及編號一致。
 - **279A s.88(c)**：「設有法團校董會學校除外」以獨立類別表示（與「沒有上限」及「未建模」分開），需法律覆核。
-- 其餘 36 條 numeric 候選多為翻譯風格差異（例如中文數字「1」對應英文冠詞），法律意義普遍偏低。
+- **Cap. 486（新增，只加入語料及 L1/L2 檢查）**：124 條（1 條已廢除）、6 個附表；26 條 numeric 候選、48 條自動剔除；英文「of that Ordinance」跨章引用判定已修正（s.2 指向第 136 章《精神健康條例》）。
+- 其餘 numeric 候選多為翻譯風格差異（例如中文數字「1」對應英文冠詞），法律意義普遍偏低。
 
 ## 二、法源 · Sources
 
@@ -44,6 +45,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap279F!en |
 | 1 | 《釋義及通則條例》 | 2026-07-31 | https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap1!en |
 | 221 | 《刑事訴訟程序條例》 | 2026-05-14 | https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap221!en |
+| 486 | 《個人資料(私隱)條例》 | 2022-10-01 | https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK | https://www.elegislation.gov.hk/hk/cap486!en |
 
 **官方資料集**（data.gov.hk，律政司 DOJ）：
 [法例清單（繁中）](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_zh-Hant.json) · [法例清單（英）](https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json) · [XML ZIP（英）](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip) · [XML ZIP（繁中）](https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip)

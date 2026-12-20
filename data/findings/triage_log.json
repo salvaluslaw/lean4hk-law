@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:21:33+08:00",
+ "generated_at": "2026-12-20T20:39:56+08:00",
  "items": [
   {
    "class": "HK-D2",
@@ -3044,20 +3044,6 @@
   {
    "class": "HK-D5",
    "cap": "221",
-   "section": "s67F",
-   "decision": "dismissed",
-   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
-   "detail": {
-    "only_zh": [],
-    "only_en": [
-     "s12",
-     "s15"
-    ]
-   }
-  },
-  {
-   "class": "HK-D5",
-   "cap": "221",
    "section": "s67G",
    "decision": "dismissed",
    "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -3667,6 +3653,634 @@
      "1": 1
     },
     "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s11A",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [
+     "s5"
+    ],
+    "only_en": []
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s12",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s18",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s28",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s28",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s19"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {},
+    "only_en": {
+     "1": 4
+    }
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35C",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 3
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35F",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {},
+    "only_en": {
+     "1": 2
+    }
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s35H",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s35C",
+     "s35E"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35I",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35J",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 5
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35K",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35M",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s35M",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s35J",
+     "s35K"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s36",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s38",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s38",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [
+     "s39"
+    ],
+    "only_en": []
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s39",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 5
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s39",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s45",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s46",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s47",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 6
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s48",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s5",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s50",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s52",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s36",
+     "s38"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s54",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s60A",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [
+     "s18"
+    ],
+    "only_en": []
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s63B",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 3
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s63C",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s64",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s64A",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s14",
+     "s14A"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s64C",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s65",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 3
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66A",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66C",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66D",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66G",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66H",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66J",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s66M"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66P",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66Q",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {},
+    "only_en": {
+     "1": 1
+    }
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66Q",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s64"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66R",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {},
+    "only_en": {
+     "1": 1
+    }
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s66R",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s46"
+    ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s68",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s7",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "486",
+   "section": "s70",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s27"
+    ]
    }
   }
  ]

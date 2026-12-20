@@ -9,7 +9,7 @@
  "xml_file": "corpus/raw/xml/en/cap_279C_20250501000000_en_c.xml",
  "xml_sha256": "ad741146b3aa7d64eae6ca8122eaba0144278f02f2b31c89b3276f4bdbbd74ab",
  "xml_bytes": 107225,
- "extracted_at": "2026-12-16T16:03:55+08:00",
+ "extracted_at": "2026-12-20T20:37:54+08:00",
  "extractor": "lean4HKLaw/0.1 extract_sections.py",
  "parts": [],
  "sections": [
