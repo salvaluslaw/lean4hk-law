@@ -1,10 +1,10 @@
-# Lean4HK_Law — 香港教學法律 Lean 4 形式化（繁體中文）
+# Lean4HK_Law — 香港法例 Lean 4 形式化：教學與私隱（繁體中文）
 
 [English](README.en.md) · [雙語總覽](README.md) · [詳細報告：繁體中文](report/FINDINGS.zh-Hant.md) / [English](report/FINDINGS.en.md)
 
 https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 
-由官方 Hong Kong e-Legislation（HKeL）open data XML 抽取香港教學法律條文及引用圖，以 Lean 4 kernel 驗證已固定版本的文本及編碼規則，並以機械式檢查報告中英文本差異的覆核候選。
+由官方 Hong Kong e-Legislation（HKeL）open data XML 抽取香港教學及私隱相關法例條文及引用圖，以 Lean 4 kernel 驗證已固定版本的文本及編碼規則，並以機械式檢查報告中英文本差異的覆核候選。
 
 **本專案不提供法律意見，亦非官方文本；候選並非裁決。法律準確版本以 e-Legislation 的 Verified Copy PDF 為準（《法例發布條例》Cap. 614 s.5）。**
 

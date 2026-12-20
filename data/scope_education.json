@@ -1,6 +1,7 @@
 {
-  "_comment": "Phase-1 scope of Lean4HK_Law: Hong Kong teaching law. Cap numbers refer to the Hong Kong e-Legislation (HKeL) corpus published by the Department of Justice open data portal. Edit this file to extend or narrow the scope, then re-run scripts/fetch_legislation.py and scripts/pipeline.py.",
-  "priority": "Hong Kong education / teaching law (香港教學法律)",
+  "_comment": "Phase-1 scope of Lean4HK_Law: Hong Kong education and privacy law. Cap numbers refer to the Hong Kong e-Legislation (HKeL) corpus published by the Department of Justice open data portal. Edit this file to extend or narrow the scope, then re-run scripts/fetch_legislation.py and scripts/pipeline.py.",
+  "priority": "Hong Kong education and privacy law (香港教學及私隱法例)",
+  "scope_note": "Phase 1 covers education legislation (Cap. 279, 279A-279F) with supporting statutes (Cap. 1, Cap. 221) and the Personal Data (Privacy) Ordinance (Cap. 486), added 2026-12-20.",
   "phase1": ["279", "279A", "279B", "279C", "279D", "279E", "279F", "1", "221", "486"],
   "phase1_roles": {
     "279": "Education Ordinance 《教育條例》 — core statute: school registration, managers, IMC, teachers, principals, appeals, compulsory attendance, penalties",

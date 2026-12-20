@@ -1,10 +1,10 @@
-# Lean4HK_Law — Hong Kong Education Law in Lean 4 (English)
+# Lean4HK_Law — Hong Kong Legislation in Lean 4: Education and Privacy
 
 [繁體中文](README.zh-Hant.md) · [Bilingual overview](README.md) · [Detailed report: English](report/FINDINGS.en.md) / [繁體中文](report/FINDINGS.zh-Hant.md)
 
 https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 
-Extracts Hong Kong education legislation from the official Hong Kong e-Legislation (HKeL) open data XML, builds the section and citation graphs, verifies the pinned text and encoded rules in the Lean 4 kernel, and reports review candidates for Chinese–English textual differences.
+Extracts Hong Kong education and privacy-related legislation from the official Hong Kong e-Legislation (HKeL) open data XML, builds the section and citation graphs, verifies the pinned text and encoded rules in the Lean 4 kernel, and reports review candidates for Chinese–English textual differences.
 
 **This project does not provide legal advice and is not an official text; candidates are not verdicts. The Verified Copy PDF on e-Legislation is authoritative (Legislation Publication Ordinance, Cap. 614, s.5).**
 

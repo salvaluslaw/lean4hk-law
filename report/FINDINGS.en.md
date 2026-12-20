@@ -9,7 +9,7 @@ Generated: 2026-12-20T20:51:26+08:00 · detector v0.3.0
 > must be read in context by an agent against the official e-Legislation Verified Copy, and reviewed by a human
 > lawyer before publication. Candidate counts are detector output — they are not a count of legal defects.
 
-## 1. Scope (phase 1: Hong Kong education law)
+## 1. Scope (phase 1: Hong Kong education and privacy legislation)
 
 > **Coverage.** Full Lean section detail, the internal reference graph and kernel reference checks
 > cover **Cap. 279, 279A and 486**; the other phase-1 Caps have section-count/status checks only.

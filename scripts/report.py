@@ -195,7 +195,7 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
     L.append("")
 
     # 1. Scope
-    L.append("## 一、範圍（第一階段：香港教學法律）" if zh else "## 1. Scope (phase 1: Hong Kong education law)")
+    L.append("## 一、範圍（第一階段：香港教學及私隱法例）" if zh else "## 1. Scope (phase 1: Hong Kong education and privacy legislation)")
     L.append("")
     if zh:
         L.append("> **覆蓋範圍**：Lean 內完整 section detail、內部引用圖及 kernel 引用檢查涵蓋 **Cap. 279、279A 及 486**；")
