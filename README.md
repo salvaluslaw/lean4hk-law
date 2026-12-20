@@ -13,10 +13,10 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | | |
 |---|---|
 | 範圍 Scope | 10 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221、486 |
-| Lean | 4.36.0，零外部依賴；83 條 theorem；`lake build` 及 zero-trust audit 通過 |
+| Lean | 4.36.0，零外部依賴；88 條 theorem；`lake build` 及 zero-trust audit 通過 |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 64 條中英文本差異候選（Cap. 486 佔 26 條）；另 326 條經自動分類剔除 |
-| 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查只涵蓋 **Cap. 279、279A**；其餘 Cap 只有條文數量／狀態檢查 |
+| 覆核候選 | 43 條中英文本差異候選（Cap. 486 佔 6 條）；另 332 條經自動分類剔除 |
+| 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查涵蓋 **Cap. 279、279A、486**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
 ⚠️ 候選數字會隨官方 XML 更新而變。官方文本一變而經審核的期望值未更新，`lake build` 會失敗。

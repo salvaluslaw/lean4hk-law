@@ -40,7 +40,7 @@ from common import (  # noqa: E402
 )
 from normalize import numeric_tokens as _normalised_numeric_tokens  # noqa: E402
 
-DETECTOR_VERSION = "0.2.0"
+DETECTOR_VERSION = "0.3.0"
 NUM_RE = re.compile(r"\$[\d,]+|\d+(?:\.\d+)?")
 HISTORICAL_RE_ZH = re.compile(r"(?:廢除|撤銷|刪除)[^。；]{0,40}$")
 HISTORICAL_RE_EN = re.compile(r"repeal(?:ed|s|ing)?[^.;]{0,60}$", re.I)
@@ -220,7 +220,7 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
             else:
                 F.add("HK-D4", cap, name, "numeric_token_divergence",
                       {"only_zh": dict(nz - ne), "only_en": dict(ne - nz),
-                       "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label v1"},
+                       "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"},
                       quote_zh=z["text"][:240], quote_en=e["text"][:240])
         # Official XML metadata defect: @name/@value disagrees with displayed <num>.
         for mm in (z.get("subsection_attr_mismatches") or []):

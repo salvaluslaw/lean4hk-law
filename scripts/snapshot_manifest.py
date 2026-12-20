@@ -26,7 +26,7 @@ from common import (  # noqa: E402
 )
 
 MANIFEST = DATA / "snapshot_manifest.json"
-DETAIL_CAPS = ("279", "279A")
+DETAIL_CAPS = ("279", "279A", "486")
 
 
 def build_manifest() -> dict:

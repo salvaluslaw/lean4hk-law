@@ -14,10 +14,10 @@ Extracts Hong Kong education legislation from the official Hong Kong e-Legislati
 |---|---|
 | Scope | 10 Caps: 279, 279A, 279B, 279C, 279D, 279E, 279F, 1, 221, 486 |
 | Corpus | Official ZIPs (English and Traditional Chinese), verified against the official `sha256` and `fileSize` |
-| Lean | 4.36.0, zero external dependencies; 83 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
+| Lean | 4.36.0, zero external dependencies; 88 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
 | Provision check | All L3 numeric rules checked against the official Chinese and English XML; values match (see [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)) |
-| Review candidates | 64 Chinese–English textual-difference candidates (Cap. 486 accounts for 26); 326 more auto-classified and dismissed |
-| Coverage | Full Lean section detail, citation graph and kernel checks cover **Cap. 279 and 279A** only; other Caps have section-count/status checks only |
+| Review candidates | 43 Chinese–English textual-difference candidates (Cap. 486 accounts for 6); 332 more auto-classified and dismissed |
+| Coverage | Full Lean section detail, citation graph and kernel checks cover **Cap. 279, 279A and 486**; other Caps have section-count/status checks only |
 | Reports | Bilingual pages, each with a 法源 · Sources section |
 
 ⚠️ Candidate counts change when the official XML changes. If the official text changes without updating the reviewed expected values, `lake build` fails.
@@ -27,7 +27,7 @@ Extracts Hong Kong education legislation from the official Hong Kong e-Legislati
 - **279A s.101**: an official Chinese XML attribute error; the extractor was fixed and the candidate no longer reproduces.
 - **279 s.14 / 221 s.9B**: paragraph element counts differ; XML markup difference only — wording and numbering match.
 - **279A s.88(c)**: "except schools with an incorporated management committee" is a distinct case (separate from "no cap" and "not modelled"); needs legal review.
-- **Cap. 486 (newly added; corpus and L1/L2 checks only)**: 124 sections (1 repealed), 6 schedules; 26 numeric candidates and 48 auto-dismissed; English cross-context detection for "of that Ordinance" fixed (s.2 refers to the Mental Health Ordinance, Cap. 136).
+- **Cap. 486 (full detail added: per-section data, reference graph and kernel checks)**: 124 sections (1 repealed), 6 schedules; all 26 numeric candidates reviewed — translation/format differences only (normaliser v2 resolved 20; the remaining 6 dismissed); no reportable Chinese–English divergence.
 - Other numeric candidates are mostly translation style (e.g. Chinese digit `1` vs English articles) and generally of low legal significance.
 
 ## 2. 法源 · Sources

@@ -94,14 +94,19 @@ def normalize_dates(text: str) -> str:
 EN_DAY_MONTH_RE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(" + _MONTH_ALT + r")\b", re.I)
 EN_MONTH_DAY_RE = re.compile(r"\b(" + _MONTH_ALT + r")\s+(\d{1,2})(?:st|nd|rd|th)?\b", re.I)
 
-def normalize_month_words(text: str) -> str:
-    """Replace month names next to a day number (zh writes 8月15日).
+# Capitalised month names only, for the day/month-word pass, so that a number
+# followed by the modal verb "may" (e.g. "Schedule 6 may be") is not turned
+# into a date. Legal English capitalises month names ("15 August", "6 May").
+_MONTH_CAP_ALT = "|".join(sorted([m.capitalize() for m in MONTHS], key=len, reverse=True))
+EN_DAY_MONTH_CAP_RE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(" + _MONTH_CAP_ALT + r")\b")
+EN_MONTH_DAY_CAP_RE = re.compile(r"\b(" + _MONTH_CAP_ALT + r")\s+(\d{1,2})(?:st|nd|rd|th)?\b")
 
-    Only applied next to digits so ordinary words like "may" are untouched.
-    """
-    text = EN_DAY_MONTH_RE.sub(
+
+def normalize_month_words(text: str) -> str:
+    """Replace capitalised month names next to a day number (zh writes 8月15日)."""
+    text = EN_DAY_MONTH_CAP_RE.sub(
         lambda m: f"{m.group(1)} {MONTHS[m.group(2).lower()]}", text)
-    text = EN_MONTH_DAY_RE.sub(
+    text = EN_MONTH_DAY_CAP_RE.sub(
         lambda m: f"{MONTHS[m.group(1).lower()]} {m.group(2)}", text)
     return text
 
@@ -133,14 +138,26 @@ EN_ORD_RE = re.compile(r"\b(" + _ORD_ALT + r")\b", re.I)
 
 def normalize_en_ordinals(text: str) -> str:
     """first -> 1, twenty-first -> 21 (zh writes 第1, 第21)."""
+    text = text or ""
+    # Phrases where an English ordinal is not a number: keep them free of digits
+    # and use the same token in both languages (zh 第三者 / 前者 / 首次定罪 / 原訟法庭).
+    text = re.sub(r"\bCourt\s+of\s+First\s+Instance\b", "CourtCOFI", text, flags=re.I)
+    text = re.sub(r"\bthird[\s-]+part(?:y|ies)\b", "thirdparty", text, flags=re.I)
+    text = re.sub(r"\bthird[\s-]+persons?\b", "thirdparty", text, flags=re.I)
+    text = re.sub(r"\bfirst[\s-]+mentioned\b", "former", text, flags=re.I)
+    text = re.sub(r"\bsecond[\s-]+mentioned\b", "latter", text, flags=re.I)
+    text = re.sub(r"\bfirst\s+conviction\b", "initial conviction", text, flags=re.I)
+    text = re.sub(r"\bsecond\s+or\s+subsequent\s+conviction\b", "later conviction", text, flags=re.I)
+
     def tens_ord(m: re.Match) -> str:
         tens = EN_TENS.get(m.group(1).lower(), 0)
         tail = m.group(2).lower()
         if tail in EN_ORDINALS:
             return str(tens + EN_ORDINALS[tail])
         return str(tens)  # e.g. "twenty-first" handled below
-    text = EN_TENS_ORD_RE.sub(lambda m: str(EN_TENS.get(m.group(1).lower(), 0) + EN_SMALL.get(m.group(2).lower(), EN_ORDINALS.get(m.group(2).lower(), 0))), text or "")
-    return EN_ORD_RE.sub(lambda m: str(EN_ORDINALS[m.group(1).lower()]), text)
+    text = EN_TENS_ORD_RE.sub(lambda m: str(EN_TENS.get(m.group(1).lower(), 0) + EN_SMALL.get(m.group(2).lower(), EN_ORDINALS.get(m.group(2).lower(), 0))), text)
+    text = EN_ORD_RE.sub(lambda m: str(EN_ORDINALS[m.group(1).lower()]), text)
+    return text.replace("CourtCOFI", "Court of First Instance")
 
 def normalize_en_number_words(text: str) -> str:
     """Convert spelled-out English numbers (one, twenty-one, five hundred) to digits."""
@@ -209,6 +226,8 @@ def strip_enumeration_labels(text: str) -> str:
 # ---------------------------------------------------------------- tokenizer
 TOKEN_RE = re.compile(r"DATE:\d{4}-\d{2}(?:-\d{2})?|INSTR:\d{4}/\d+|\d+(?:\.\d+)?")
 
+ZH_OR_MORE_UP_RE = re.compile(r"(?<!\d)(\d+)([人日年月間名個所校次份條款項成]?)\s*或\s*\1\2\s*以上")
+
 def normalize_zh_rewrites(text: str) -> str:
     def pct(m: re.Match) -> str:
         v = zh_numeral_to_int(m.group(1))
@@ -217,6 +236,12 @@ def normalize_zh_rewrites(text: str) -> str:
     # "100分率" / "100分之" without a following numeral mean "percentage".
     text = re.sub(r"(?:100|百)\s*分(?:率|之(?!\s*[零〇一二兩三四五六七八九十百千]))", "PERCENT", text)
     text = ZH_OR_MORE_RE.sub(lambda m: f"多於{m.group(1)}{m.group(2)}", text)
+    # zh "10個或10個以上" corresponds to en "10 or more": keep one number token.
+    text = ZH_OR_MORE_UP_RE.sub(lambda m: f"多於{m.group(1)}{m.group(2)}", text)
+    # "third party / third person" is written 第三者 / 第三方; use a digit-free token
+    # on both sides so it is not counted as the number 3.
+    text = text.replace("第三者", "thirdparty").replace("第三方", "thirdparty")
+    text = text.replace("第三人", "thirdparty")
     return text
 
 EN_UNIT_EXP_RE = re.compile(r"\b([cmk]?m)2\b")

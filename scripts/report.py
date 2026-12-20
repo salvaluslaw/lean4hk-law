@@ -19,7 +19,7 @@ from common import FINDINGS, REPORT_DIR, REPORTS, ROOT, now_iso, read_json, writ
 
 LANGS = ("zh-Hant", "en")
 TARGET_FILE = {"zh-Hant": "FINDINGS.zh-Hant.md", "en": "FINDINGS.en.md"}
-DETAIL_CAPS = {"279", "279A"}
+DETAIL_CAPS = {"279", "279A", "486"}
 
 CLASS_TITLES = {
     "zh-Hant": {
@@ -198,11 +198,11 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
     L.append("## 一、範圍（第一階段：香港教學法律）" if zh else "## 1. Scope (phase 1: Hong Kong education law)")
     L.append("")
     if zh:
-        L.append("> **覆蓋範圍**：Lean 內完整 section detail、內部引用圖及 kernel 引用檢查只涵蓋 **Cap. 279 及 279A**；")
+        L.append("> **覆蓋範圍**：Lean 內完整 section detail、內部引用圖及 kernel 引用檢查涵蓋 **Cap. 279、279A 及 486**；")
         L.append("> 其餘第一階段 Cap 只有條文數量／狀態檢查。")
     else:
         L.append("> **Coverage.** Full Lean section detail, the internal reference graph and kernel reference checks")
-        L.append("> cover **Cap. 279 and 279A only**; the other phase-1 Caps have section-count/status checks only.")
+        L.append("> cover **Cap. 279, 279A and 486**; the other phase-1 Caps have section-count/status checks only.")
     L.append("")
     if zh:
         L.append("| Cap | 法例名稱 | 版本日期 | 條文數（中／英） | 候選數 | Lean 覆蓋 |")
@@ -505,7 +505,7 @@ def main() -> None:
                    "agent_triage_items": len(at_items)},
         "auto_triage_reasons": dict(by_reason),
         "agent_triage_precision_sample": agent_triage.get("summary", {}).get("precision_sample"),
-        "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279 and 279A only; other phase-1 Caps have section-count checks only",
+        "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279, 279A and 486; other phase-1 Caps have section-count checks only",
         "snapshot_manifest": "data/snapshot_manifest.json",
         "reports": {"zh-Hant": "report/" + TARGET_FILE["zh-Hant"],
                     "en": "report/" + TARGET_FILE["en"],

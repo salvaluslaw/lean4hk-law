@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:39:56+08:00",
+ "generated_at": "2026-12-20T20:51:26+08:00",
  "items": [
   {
    "class": "HK-D2",
@@ -193,19 +193,6 @@
      "1": 2
     },
     "only_en": {}
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "279",
-   "section": "s40AG",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 2
-    }
    }
   },
   {
@@ -420,19 +407,6 @@
   {
    "class": "HK-D4",
    "cap": "279",
-   "section": "s40BQ",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "279",
    "section": "s40BX",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
@@ -610,6 +584,19 @@
    "detail": {
     "only_zh": {
      "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "279",
+   "section": "s63",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
     },
     "only_en": {}
    }
@@ -2268,7 +2255,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 9
+     "1": 10
     },
     "only_en": {}
    }
@@ -2289,19 +2276,6 @@
   {
    "class": "HK-D4",
    "cap": "1",
-   "section": "s80A",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "1",
    "section": "s82",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
@@ -2315,25 +2289,12 @@
   {
    "class": "HK-D4",
    "cap": "1",
-   "section": "s84",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "1",
    "section": "s85",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 1
+     "1": 2
     },
     "only_en": {}
    }
@@ -2471,27 +2432,14 @@
   {
    "class": "HK-D4",
    "cap": "221",
-   "section": "s109C",
+   "section": "s109D",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
-    "only_zh": {},
-    "only_en": {
+    "only_zh": {
      "1": 1
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
-   "section": "s109E",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 2
-    }
+    },
+    "only_en": {}
    }
   },
   {
@@ -2632,7 +2580,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 1
+     "1": 2
     },
     "only_en": {}
    }
@@ -2723,7 +2671,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 1
+     "1": 2
     },
     "only_en": {}
    }
@@ -2791,19 +2739,6 @@
      "1": 1
     },
     "only_en": {}
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
-   "section": "s34",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
    }
   },
   {
@@ -3083,19 +3018,6 @@
   {
    "class": "HK-D4",
    "cap": "221",
-   "section": "s75",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
    "section": "s76",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
@@ -3153,7 +3075,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 2
+     "1": 6
     },
     "only_en": {}
    }
@@ -3169,6 +3091,19 @@
     "only_en": [
      "s24A"
     ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "221",
+   "section": "s79G",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
    }
   },
   {
@@ -3292,25 +3227,12 @@
   {
    "class": "HK-D4",
    "cap": "221",
-   "section": "s83E",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 2
-    }
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
    "section": "s83F",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 1
+     "1": 2
     },
     "only_en": {}
    }
@@ -3442,7 +3364,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 4
+     "1": 5
     },
     "only_en": {}
    }
@@ -3471,19 +3393,6 @@
      "1": 3
     },
     "only_en": {}
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
-   "section": "s84B",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 1
-    }
    }
   },
   {
@@ -3533,7 +3442,7 @@
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
     "only_zh": {
-     "1": 6
+     "1": 7
     },
     "only_en": {}
    }
@@ -3562,19 +3471,6 @@
      "1": 2
     },
     "only_en": {}
-   }
-  },
-  {
-   "class": "HK-D4",
-   "cap": "221",
-   "section": "s9C",
-   "decision": "dismissed",
-   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
-   "detail": {
-    "only_zh": {},
-    "only_en": {
-     "1": 2
-    }
    }
   },
   {
@@ -3656,6 +3552,19 @@
    }
   },
   {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s11",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
    "class": "HK-D5",
    "cap": "486",
    "section": "s11A",
@@ -3684,7 +3593,98 @@
   {
    "class": "HK-D4",
    "cap": "486",
+   "section": "s14",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s15",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
    "section": "s18",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 4
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s2",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 10
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s20",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 7
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s22",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s23",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 3
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s25",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
@@ -3723,6 +3723,19 @@
   {
    "class": "HK-D4",
    "cap": "486",
+   "section": "s31",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
    "section": "s35",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
@@ -3742,6 +3755,19 @@
    "detail": {
     "only_zh": {
      "1": 3
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s35D",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
     },
     "only_en": {}
    }
@@ -3848,6 +3874,19 @@
    "detail": {
     "only_zh": {
      "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s37",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
     },
     "only_en": {}
    }
@@ -4115,6 +4154,19 @@
    }
   },
   {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66B",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 1
+    },
+    "only_en": {}
+   }
+  },
+  {
    "class": "HK-D5",
    "cap": "486",
    "section": "s66C",
@@ -4182,7 +4234,7 @@
   {
    "class": "HK-D4",
    "cap": "486",
-   "section": "s66P",
+   "section": "s66L",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
@@ -4195,14 +4247,27 @@
   {
    "class": "HK-D4",
    "cap": "486",
-   "section": "s66Q",
+   "section": "s66O",
    "decision": "dismissed",
    "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
    "detail": {
-    "only_zh": {},
-    "only_en": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s66P",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
      "1": 1
-    }
+    },
+    "only_en": {}
    }
   },
   {
@@ -4242,6 +4307,19 @@
     "only_en": [
      "s46"
     ]
+   }
+  },
+  {
+   "class": "HK-D4",
+   "cap": "486",
+   "section": "s67",
+   "decision": "dismissed",
+   "reason": "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+   "detail": {
+    "only_zh": {
+     "1": 2
+    },
+    "only_en": {}
    }
   },
   {

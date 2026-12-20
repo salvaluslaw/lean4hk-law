@@ -68,5 +68,11 @@ theorem cap221_section_count_en : Lean4HKLaw.Generated.cap221SectionsEn.length =
 
 theorem cap486_section_count_zh : Lean4HKLaw.Generated.cap486SectionsZh.length = 124 := by decide
 theorem cap486_section_count_en : Lean4HKLaw.Generated.cap486SectionsEn.length = 124 := by decide
+theorem cap486_zh_en_section_parity : Lean4HKLaw.Generated.cap486SectionsZh = Lean4HKLaw.Generated.cap486SectionsEn := by decide
+/-- Repealed sections of Cap 486 accepted in the snapshot manifest. -/
+theorem cap486_repealed_sections : (Lean4HKLaw.Generated.cap486SectionsDetail.filter Section.isRepealed).map Section.num = ["34"] := by decide
+theorem cap486_internal_ref_count : Lean4HKLaw.Generated.cap486InternalRefs.length = 112 := by decide
+theorem cap486_no_dangling_internal_refs : danglingTargets (Lean4HKLaw.Generated.cap486SectionsDetail.map Section.num) Lean4HKLaw.Generated.cap486InternalRefs = [] := by decide
+theorem cap486_no_repealed_internal_targets : repealedTargets Lean4HKLaw.Generated.cap486SectionsDetail Lean4HKLaw.Generated.cap486InternalRefs = [] := by decide
 
 end Lean4HKLaw.Generated.Checks

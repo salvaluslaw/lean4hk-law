@@ -57,6 +57,11 @@ no `sorry`, `admit`, `native_decide`, custom `axiom`, `@[extern`, `implemented_b
 #print axioms Lean4HKLaw.Generated.Checks.cap221_section_count_en
 #print axioms Lean4HKLaw.Generated.Checks.cap486_section_count_zh
 #print axioms Lean4HKLaw.Generated.Checks.cap486_section_count_en
+#print axioms Lean4HKLaw.Generated.Checks.cap486_zh_en_section_parity
+#print axioms Lean4HKLaw.Generated.Checks.cap486_repealed_sections
+#print axioms Lean4HKLaw.Generated.Checks.cap486_internal_ref_count
+#print axioms Lean4HKLaw.Generated.Checks.cap486_no_dangling_internal_refs
+#print axioms Lean4HKLaw.Generated.Checks.cap486_no_repealed_internal_targets
 -- Lean4HKLaw/Ladder.lean
 #print axioms Lean4HKLaw.kernel_boundary_L5
 #print axioms Lean4HKLaw.kernel_boundary_L0

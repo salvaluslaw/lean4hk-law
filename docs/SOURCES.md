@@ -38,7 +38,7 @@ ZIP 層記錄官方 `sha256_official`、`sha256_actual`、`bytes`、`fileDate`�
   **279F** Education (Exemption) (Private Schools Offering Non-Formal Curriculum) Order
 - **1** Interpretation and General Clauses Ordinance 《釋義及通則條例》
 - **221** Criminal Procedure Ordinance 《刑事訴訟程序條例》（Schedule 8 罰款級數）
-- **486** Personal Data (Privacy) Ordinance 《個人資料(私隱)條例》（2026-12-20 加入，支援法例，選項 A：只做條文數量／狀態檢查）
+- **486** Personal Data (Privacy) Ordinance 《個人資料(私隱)條例》（2026-12-20 加入，支援法例；完整 section detail＋引用圖＋kernel 檢查）
 
 Next phase（見 scope JSON）：320、444、480、487、493、527、592、602、608、213、650、
 1117、1130 及各大學條例。

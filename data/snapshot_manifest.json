@@ -2,7 +2,8 @@
  "manifest_version": 1,
  "detail_caps": [
   "279",
-  "279A"
+  "279A",
+  "486"
  ],
  "caps": {
   "279": {
@@ -361,7 +362,7 @@
    }
   },
   "486": {
-   "detail": false,
+   "detail": true,
    "zh-Hant": {
     "sections": 124,
     "doc_date": "2022-10-01",
@@ -384,5 +385,5 @@
  },
  "accepted_at": "2026-12-20",
  "accepted_by": "lean4hk-law (agent review via snapshot_manifest.py --accept)",
- "note": "add Cap 486 (option A) + refine English 'of that Ordinance' cross-context detection (486 s2; 221 en internal_refs 134->133)"
+ "note": "Option B: add Cap 486 to DETAIL_CAPS (full section detail + internal reference graph; 124 sections zh/en, 1 repealed)"
 }
