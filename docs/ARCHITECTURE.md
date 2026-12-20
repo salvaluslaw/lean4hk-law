@@ -18,7 +18,7 @@ scripts/citation_audit.py         ← 確定性 detectors（HK-D1…D7）→ 覆
    ├──▶ scripts/gen_lean.py       ← JSON → Lean4HKLaw/Generated/{Data,Checks}.lean
    │                                  （kernel `decide` 定理：census、repealed、dangling、parity）
    ├──▶ lake build + scripts/audit.py  ← zero-trust 詞法掃描 + #print axioms
-   └──▶ scripts/report.py         ← report/FINDINGS.md
+   └──▶ scripts/report.py         ← report/FINDINGS.zh-Hant.md, FINDINGS.en.md, FINDINGS.md（索引）
 ```
 
 ## 為何咁分層

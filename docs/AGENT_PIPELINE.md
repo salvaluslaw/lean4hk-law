@@ -39,7 +39,7 @@ Lean4HK Law 照呢個模式：
    - 常數定理只係 regression guard，唔係法律正確性證明；要用 `RuleAnchor` 對照官方原文。
    - `set_option maxRecDepth` 已喺 Generated/Checks.lean 設定；新 large-list 定理要自己加。
 5. **必跑驗收**：`lake build` → `python scripts/audit.py` → `python -m unittest discover -s tests -v`。
-6. **更新** `report/FINDINGS.md`（自動生成）、README 數據表（如變）、`bot\lean4hk-law\README.md` 交接狀態。
+6. **更新** `report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（索引，全部自動生成，兩頁均含「法源 · Sources」）、README 數據表（如變）、`bot\lean4hk-law\README.md` 交接狀態。
 7. **同步 Drive**（見 bot README 鐵律）：本機做完 → `cp -r` 上 `G:\My Drive\hermes project\lean4HK_Law\` → `cmp` 驗證。
 
 ## 平行參考（lawlean 嘅 prompt 分工，HK 版）

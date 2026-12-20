@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:36:45+08:00",
+ "generated_at": "2026-12-20T20:10:06+08:00",
  "detector_version": "0.2.0",
  "snapshot": {
   "279": {
@@ -83,5 +83,10 @@
   "note": "deterministic hand review sample of 12 after normaliser v1.1; small n, indicative only. Reviewed items: 2 became resolved by the L.N. normaliser fix, 6 are translation/numeral style, 4 are genuine text differences (cross-reference counts / repeated numbers), all low legal significance."
  },
  "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279 and 279A only; other phase-1 Caps have section-count checks only",
- "snapshot_manifest": "data/snapshot_manifest.json"
+ "snapshot_manifest": "data/snapshot_manifest.json",
+ "reports": {
+  "zh-Hant": "report/FINDINGS.zh-Hant.md",
+  "en": "report/FINDINGS.en.md",
+  "index": "report/FINDINGS.md"
+ }
 }

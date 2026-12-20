@@ -217,5 +217,26 @@ class TestTriageArtifacts(unittest.TestCase):
             self.assertTrue(t["reason"])
 
 
+class TestBilingualReport(unittest.TestCase):
+    def test_report_generates_zh_hant_and_en_pages_with_sources(self):
+        import report as report_mod
+        report_mod.main()
+        zh = (report_mod.REPORT_DIR / "FINDINGS.zh-Hant.md").read_text(encoding="utf-8")
+        en = (report_mod.REPORT_DIR / "FINDINGS.en.md").read_text(encoding="utf-8")
+        idx = (report_mod.REPORT_DIR / "FINDINGS.md").read_text(encoding="utf-8")
+        for text in (zh, en):
+            self.assertIn("法源 · Sources", text)
+            self.assertIn("https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK", text)
+            self.assertIn("https://www.elegislation.gov.hk/hk/cap279!en", text)
+            self.assertIn("XML provenance", text)
+            self.assertIn("SHA-256", text)
+        self.assertIn("覆核候選報告（繁體中文）", zh)
+        self.assertIn("Findings Report (English)", en)
+        self.assertNotIn("# Lean4HK_Law — Findings (English)", zh)
+        self.assertIn("FINDINGS.zh-Hant.md", idx)
+        self.assertIn("FINDINGS.en.md", idx)
+        self.assertIn("法源 · Sources", idx)
+
+
 if __name__ == "__main__":
     unittest.main()

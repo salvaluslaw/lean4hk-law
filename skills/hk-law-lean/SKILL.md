@@ -95,7 +95,10 @@ python scripts/pipeline.py
    `decision` 用：`confirmed_candidate` / `dismissed` / `escalate_lawyer` / `outside_scope`。
    `dismissed` 一定要寫 reason（例：`date_format_difference`、`xml_markup_difference`、`translation_style`）。
    每條 reviewed item 要有 reviewer、reviewed_at、官方 evidence URL（Verified Copy 為準）。
-4. 重跑 `python scripts/report.py`（會合併 agent_triage 入 `report/FINDINGS.md` 同 `data/reports/summary.json`）。
+4. 重跑 `python scripts/report.py`：同時生成 `report/FINDINGS.zh-Hant.md`（繁體中文）、
+   `report/FINDINGS.en.md`（English）及 `report/FINDINGS.md`（語言索引）；兩頁均合併 agent_triage、
+   逐條附「法源 · Sources」連結，並有完整「法源 · Sources」一節（官方資料集端點、每 Cap 版本與 e-Legislation
+   連結、18 個 XML 的 SHA-256、引用格式、L5 限制），同時更新 `data/reports/summary.json`。
 
 ### D. 新增 Cap 到範圍
 1. 編輯 `data/scope_education.json`（`phase1` 加 Cap；`phase1_roles` 加描述；`next_phase` 移除）。

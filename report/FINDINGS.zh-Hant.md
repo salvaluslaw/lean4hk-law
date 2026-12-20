@@ -1,0 +1,631 @@
+# Lean4HK_Law — 覆核候選報告（繁體中文）
+
+[English version](FINDINGS.en.md) · [語言索引](FINDINGS.md)
+
+生成時間：2026-12-20T20:10:01+08:00 · 偵測器 v0.2.0
+
+> **認識論地位**：本報告全部條目均為 **覆核候選（review candidates），並非裁決，亦非法律意見**。
+> 偵測器只從 pinned 官方文本（HKeL open data XML）機械式抽取差異；每條候選必須先由代理閱讀上下文、
+> 對照官方 e-Legislation Verified Copy，公開前更須經人手律師覆核。候選數字係偵測器輸出，
+> 不代表「已發現多少條法例問題」。
+
+## 一、範圍（第一階段：香港教學法律）
+
+> **覆蓋範圍**：Lean 內完整 section detail、內部引用圖及 kernel 引用檢查只涵蓋 **Cap. 279 及 279A**；
+> 其餘第一階段 Cap 只有條文數量／狀態檢查。
+
+| Cap | 法例名稱 | 版本日期 | 條文數（中／英） | 候選數 | Lean 覆蓋 |
+|---|---|---|---|---|---|
+| 279 | 《教育條例》 | 2026-08-01 | 165 / 165 | 11 | 完整 section detail ＋引用圖＋kernel 檢查 |
+| 279A | 《教育規例》 | 2026-08-01 | 115 / 115 | 0 | 完整 section detail ＋引用圖＋kernel 檢查 |
+| 279B | 《敎育(豁免)令》 | 2018-04-26 | 2 / 2 | 0 | 僅條文數量＋狀態 |
+| 279C | 《補助學校公積金規則》 | 2025-05-01 | 23 / 23 | 3 | 僅條文數量＋狀態 |
+| 279D | 《津貼學校公積金規則》 | 2025-05-01 | 22 / 22 | 4 | 僅條文數量＋狀態 |
+| 279E | 《敎育(海外大專院校)(豁免)令》 (已廢除) | 1997-12-01 | 3 / 3 | 0 | 僅條文數量＋狀態 |
+| 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | 7 / 7 | 0 | 僅條文數量＋狀態 |
+| 1 | 《釋義及通則條例》 | 2026-07-31 | 121 / 121 | 4 | 僅條文數量＋狀態 |
+| 221 | 《刑事訴訟程序條例》 | 2026-05-14 | 266 / 266 | 16 | 僅條文數量＋狀態 |
+
+## 二、候選統計
+
+| 類別 | 數量 |
+|---|---|
+| HK-D4 中英文本差異 — 結構／數字（bilingual structural / numeric divergence） | 38 |
+| 已自動剔除（triage log，附原因） | 279 |
+
+自動剔除原因分類：數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） × 199；XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 × 67；官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 × 11；保留條文／廢除條文語境中的歷史引用 × 2
+
+> 每個候選的 `id` 為穩定 slug（class-cap-section-subtype），重跑 pipeline 不會重新編號。
+> `data/findings/agent_triage.json` 記錄人手抽樣覆核（覆核者、理由、官方 evidence URL、決定）。
+
+## 三、候選明細
+
+### HK-D4 中英文本差異 — 結構／數字（bilingual structural / numeric divergence）
+
+- **HK-D4-279-s14-paragraph_count_divergence** — Cap. 279 第 14 條 · `paragraph_count_divergence` · {"zh_paragraph_count": 14, "en_paragraph_count": 15}
+  - 中文原文：14.拒絕為學校註冊的理由(1)如常任秘書長覺得有以下情況，可拒絕為有關學校註冊 —— (a)(b)建議的校舍由於任何理由不適合或相當可能不適合作學校用途；(c)就該學校而言，有人正在違反或將違反本條例任何條文；(d)在考慮維持及用以營辦該學校的成本及將提供的教育水平後，所建議的費用總額過高；(e)-(f) (g)該學校會使用的器材將不容許該學校在授教的學科中提供令人滿意的講授； (h)(i)建議的校董會或法團校董會(視何者屬適當而定)
+  - 英文原文：14.Grounds for refusal to register school(1)The Permanent Secretary may refuse to register a school if it appears to him— (a)(b)that the proposed school premises are or are likely to be for any reason unsuitable for use 
+  - **法源 · Sources**：《教育條例》（第 279 章）第 14 條；Cap. 279 s.14（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s3-numeric_token_divergence** — Cap. 279 第 3 條 · `numeric_token_divergence` · only_zh={'2': 6} only_en={}
+  - 中文原文：3.釋義(1)在本條例中，除文意另有所指外 —— 上訴委員會 (Appeal Board)指根據第62(1)(aa)條委任的上訴委員會； 上訴委員團 (Appeal Boards Panel)指根據第59(1)(a)條委任的上訴委員團； 小學 (primary school)指提供小學教育的學校； 小學教育 (primary education)指通常於兒童年滿6歲時開始的6年制教育課程； 小學資助則例 (code of aid for
+  - 英文原文：3.Interpretation(1)In this Ordinance, unless the context otherwise requires— aided school (資助學校) means any school that receives subsidies from the Government in accordance with the code of aid for primary schools, the co
+  - **法源 · Sources**：《教育條例》（第 279 章）第 3 條；Cap. 279 s.3（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s40BT-numeric_token_divergence** — Cap. 279 第 40BT 條 · `numeric_token_divergence` · only_zh={} only_en={'5': 1}
+  - 中文原文：40BT.就籌辦中的直資學校設立法團校董會如任何直資學校的預計開課日期是在2005年1月1日當日或之後，其辦學團體可將它就該校設立法團校董會的意向，以書面通知常任秘書長。
+  - 英文原文：40BT.Establishment of incorporated management committee in respect of planned DSS schoolThe sponsoring body of a DSS school the scheduled opening date of which falls on or after 1 January 2005 may notify the Permanent Se
+  - **法源 · Sources**：《教育條例》（第 279 章）第 40BT 條；Cap. 279 s.40BT（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s57A-numeric_token_divergence** — Cap. 279 第 57A 條 · `numeric_token_divergence` · only_zh={'1': 2, '4': 1} only_en={}
+  - 中文原文：57A.設有法團校董會學校校長的遴選(1)本條適用於設有法團校董會學校。(2)在根據第57條推薦任何人之前，法團校董會須委出一個校長遴選委員會。(3)校長遴選委員會須 ——(a)向法團校董會負責；及(b)由以下人士組成 ——(i)有關學校的辦學團體的代表；(ii)作為法團校董會的代表的該校校董；及(iii)(如適用的話)法團校董會的章程所規定的其他人。(4)校長遴選委員會須從獲該校的辦學團體、法團校董會或該兩者(視法團校董會的章程的規定
+  - 英文原文：57A.Selection of principal of IMC school(1)This section applies to an IMC school.(2)Before recommending any person under section 57, the incorporated management committee shall appoint a principal selection committee.(3)
+  - **法源 · Sources**：《教育條例》（第 279 章）第 57A 條；Cap. 279 s.57A（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s58C-numeric_token_divergence** — Cap. 279 第 58C 條 · `numeric_token_divergence` · only_zh={'9': 1, '8': 1, '31': 1} only_en={}
+  - 中文原文：58C.學年的涵義就第58A及58B條而言，學年 (school year)指每段自本條生效一周年後的每年9月1日起至下一年8月31日止的期間。
+  - 英文原文：58C.Meaning of school yearFor the purposes of sections 58A and 58B, school year (學年) means any period after the first anniversary of the commencement of this section that begins on the first day of September in a year an
+  - **法源 · Sources**：《教育條例》（第 279 章）第 58C 條；Cap. 279 s.58C（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s61-numeric_token_divergence** — Cap. 279 第 61 條 · `numeric_token_divergence` · only_zh={'2': 1} only_en={}
+  - 中文原文：61.向上訴委員會提出上訴的權利(1)任何人獲根據第60(1)條送達的通知書，可於該通知書送達後21天內，按照第(2)款將一式兩份的上訴通知書遞交上訴委員團秘書，向上訴委員會提出上訴，反對常任秘書長在該通知書中所提述的決定。 (2)每份上訴通知書須以書面提交，並須指明 ——(a)該上訴所反對的由常任秘書長作出的決定；及(b)提出上訴的理由。
+  - 英文原文：61.Right of appeal to Appeal Board(1)A person on whom a notice is served under section 60(1) may, within 21 days after the service of the notice, appeal to an Appeal Board against the decision of the Permanent Secretary 
+  - **法源 · Sources**：《教育條例》（第 279 章）第 61 條；Cap. 279 s.61（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s74-numeric_token_divergence** — Cap. 279 第 74 條 · `numeric_token_divergence` · only_zh={'1': 2, '3': 1} only_en={}
+  - 中文原文：74.常任秘書長命令於小學或中學就學的權力(1)如常任秘書長覺得有任何兒童不在小學或中學就學而無合理辯解，可在進行他認為需要的探究後，採用指明格式向該名兒童的一名家長發出入學令，規定其安排該兒童定時就學於該命令所指名的小學或中學。 (2)常任秘書長可於任何時間向入學令所關乎的兒童的家長送達書面通知而 —— (a)更改該項命令，以另一間小學或中學取代入學令內所指名的學校； (b)在其他方面更改或撤回該項命令，而入學令的任何更改在書面通知送
+  - 英文原文：74.Power of Permanent Secretary to order attendance at primary school or secondary school(1)Where it appears to the Permanent Secretary that a child is not attending primary school or secondary school without any reasona
+  - **法源 · Sources**：《教育條例》（第 279 章）第 74 條；Cap. 279 s.74（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s87-numeric_token_divergence** — Cap. 279 第 87 條 · `numeric_token_divergence` · only_zh={'1': 2, '2': 1} only_en={}
+  - 中文原文：87.罪行及刑罰(1A)在不損害對任何其他人提出檢控的原則下，法團校董會無須對本條例所訂的罪行負上法律責任。 (1)任何人如 ——(a)屬非註冊學校或非臨時註冊學校的擁有人或教員； (aa)管理或參與管理一間未經註冊或臨時註冊的學校； (b)屬違反第19(1)條而營辦的不設法團校董會學校的擁有人或校董； (c)違反第27條； (d)妨礙 ——(i)常任秘書長或督學視察或企圖視察學校； (ii)根據第41(1)條委任的校董執行其作為校董的
+  - 英文原文：87.Offences and penalties(1A)Without prejudice to the prosecution of any other person, an incorporated management committee is not to be held liable for any offence under this Ordinance. (1)Any person who—(a)is an owner 
+  - **法源 · Sources**：《教育條例》（第 279 章）第 87 條；Cap. 279 s.87（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s88-numeric_token_divergence** — Cap. 279 第 88 條 · `numeric_token_divergence` · only_zh={'21': 1} only_en={'1': 1}
+  - 中文原文：88.證據在檢控違反本條例的罪行中 ——(a)如證明在任何地方發現屬教育性質或適合學校用途的任何設備、物料或文件，則須推定該地方曾作營辦學校之用，直至相反證明成立；(b)如證明任何人曾作出與組織或用以營辦學校有關的任何作為，則須推定該人曾參與該學校的管理，直至相反證明成立；及(c)如證明任何人曾在任何校舍內主管任何21歲以下的人，或發出指示給任何21歲以下的人，則須推定該名首述的人曾在該學校教學，直至相反證明成立。
+  - 英文原文：88.EvidenceIn any prosecution for an offence against this Ordinance—(a)if it is proved that any equipment, materials or documents of an educational nature or suitable for the purposes of a school were found at any place,
+  - **法源 · Sources**：《教育條例》（第 279 章）第 88 條；Cap. 279 s.88（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s9-numeric_token_divergence** — Cap. 279 第 9 條 · `numeric_token_divergence` · only_zh={'2': 1} only_en={}
+  - 中文原文：9.豁免學校受本條例管限(1A) 在本條中，利害關係人 (interested persons)就學校而言指 —— (a)該校的擁有人；(b)該校的校董；(c)該校的教員；(d)並非該校的擁有人、校董或教員但管理或參與管理該校的人；或(e)該校的學生。 (1)以下學校及其利害關係人均豁免受本條例管限 —— (a)完全由政府營辦及管制的學校；(aa)純粹提供《非本地高等及專業教育(規管)條例》(第493章)所指的受規管課程的學校； (b)
+  - 英文原文：9.Exemption of schools from Ordinance(1A)In this section, interested persons (利害關係人) means, in relation to a school— (a)the owners of the school;(b)the managers of the school;(c)the teachers of the school;(d)persons who 
+  - **法源 · Sources**：《教育條例》（第 279 章）第 9 條；Cap. 279 s.9（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279-s99-numeric_token_divergence** — Cap. 279 第 99 條 · `numeric_token_divergence` · only_zh={'2': 1} only_en={}
+  - 中文原文：99.保留條文即使《1952年教育條例》(Education Ordinance 1952)(第279章，1964年版)已廢除，但根據兩條已廢除條例之一作出的委任而又在緊接本部生效日期前生效者，須繼續有效，猶如該項委任在作出之日，是根據本條例作出一樣。
+  - 英文原文：99.SavingNotwithstanding the repeal of the Education Ordinance 1952 (Cap. 279, 1964 Ed.), any appointment which has been made under either of the repealed Ordinances and which was in effect immediately prior to the comme
+  - **法源 · Sources**：《教育條例》（第 279 章）第 99 條；Cap. 279 s.99（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
+- **HK-D4-279C-s13A-numeric_token_divergence** — Cap. 279C 第 13A 條 · `numeric_token_divergence` · only_zh={'3': 1, '2': 2} only_en={}
+  - 中文原文：13A.繼續保留已去世供款人的帳目(1)即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死亡者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。 (2)第(1)款所適用的帳目 ——(a)在供款人的第三個忌辰的日期終結；或(b)在關乎死者的遺囑認證書或遺產管理書的日期終結，兩個日期中以較早者
+  - 英文原文：13A.Account of deceased contributor kept open(1)Notwithstanding the provisions of rule 13, the account of a deceased contributor shall be kept open and the amount of any dividends, declared in accordance with the provisi
+  - **法源 · Sources**：《補助學校公積金規則》（第 279C 章）第 13A 條；Cap. 279C s.13A（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279C!en) · XML SHA-256 `43c22441eee8`（中）／`ad741146b3aa`（英）
+- **HK-D4-279C-s14-numeric_token_divergence** — Cap. 279C 第 14 條 · `numeric_token_divergence` · only_zh={'9': 2, '2': 3} only_en={}
+  - 中文原文：14.付款和按比例計算股息(1)按照本規則須付給供款人的付款，須由秘書及司庫核證，而就此筆付款以及就由基金中墊付的任何其他款項而發出的支票，須由委員會主席與司庫簽署，如主席不在香港或因任何其他理由而不能簽署，則由副主席與司庫簽署支票。 (2)任何供款人的帳目如根據第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。 (2A)在計算第(2)款所指的3年期間時
+  - 英文原文：14.Payments out and pro rata of dividends(1)Payments due to contributors under these rules shall be certified by the secretary and treasurer, and cheques in respect thereof and in respect of all disbursements by the fund
+  - **法源 · Sources**：《補助學校公積金規則》（第 279C 章）第 14 條；Cap. 279C s.14（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279C!en) · XML SHA-256 `43c22441eee8`（中）／`ad741146b3aa`（英）
+- **HK-D4-279C-s9-numeric_token_divergence** — Cap. 279C 第 9 條 · `numeric_token_divergence` · only_zh={'1982': 1} only_en={'1': 1}
+  - 中文原文：9.政府贈款(1)政府須就每名受僱於補助學校的供款人的每筆供款，相應將一筆在本規則內稱為政府贈款的款項付入基金。 (2)政府贈款須於每月在受僱於補助學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 —— (a)如其供款無間年資少於10年，為百分之五；(b)如其供款無間年資足10年但未足15年，則
+  - 英文原文：9.Government donation(1)For each contribution by a contributor employed in a grant school, Government shall pay to the fund a sum referred to in these rules as a Government donation. (2)A Government donation shall be pai
+  - **法源 · Sources**：《補助學校公積金規則》（第 279C 章）第 9 條；Cap. 279C s.9（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279C!en) · XML SHA-256 `43c22441eee8`（中）／`ad741146b3aa`（英）
+- **HK-D4-279D-s13A-numeric_token_divergence** — Cap. 279D 第 13A 條 · `numeric_token_divergence` · only_zh={'3': 1, '2': 2} only_en={}
+  - 中文原文：13A.繼續保留已去世供款人的帳目(1)即使第13條的條文已有規定，已去世的供款人的帳目須予繼續保留，而按照第12條宣布的任何款額的股息須記入死者帳目的貸方，為期最長3年，至供款人的第三個忌辰止，或由供款人死亡之日起至遺囑認證書或遺產管理書(視屬何情況而定)的日期止，兩個日期中以較早者為準。 (2)第(1)款所適用的帳目 ——(a)在供款人的第三個忌辰的日期終結；或(b)在關乎死者的遺囑認證書或遺產管理書的日期終結，兩個日期中以較早者為
+  - 英文原文：13A.Account of deceased contributor kept open(1)Notwithstanding the provisions of rule 13, the account of a deceased contributor shall be kept open and the amount of any dividends, declared in accordance with the provisi
+  - **法源 · Sources**：《津貼學校公積金規則》（第 279D 章）第 13A 條；Cap. 279D s.13A（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279D!en) · XML SHA-256 `d39318dfbaf7`（中）／`8fe08c4b6eac`（英）
+- **HK-D4-279D-s14-numeric_token_divergence** — Cap. 279D 第 14 條 · `numeric_token_divergence` · only_zh={'9': 2, '2': 3} only_en={}
+  - 中文原文：14.付款和按比例計算股息(1)按照本規則須付給供款人的付款，須由秘書及司庫核證，而就此筆付款以及就由基金中墊付的任何其他款項而發出的支票，須由委員會主席與司庫簽署，如主席不在香港或因任何其他理由而不能簽署，則由副主席與司庫簽署支票。 (2)任何供款人的帳目如按照第13或13A條終結，而在憲報刊登公告後，從帳目終結日期起計3年內並無合法申索提出，則該帳目貸方餘額的款項須轉撥入儲備金的貸方帳目內。 (2A)在計算第(2)款所指的3年期間時
+  - 英文原文：14.Payments out and pro rata of dividends(1)Payments due to contributors in accordance with these rules shall be certified by the secretary and by the treasurer; and cheques drawn in respect thereof, and in respect of an
+  - **法源 · Sources**：《津貼學校公積金規則》（第 279D 章）第 14 條；Cap. 279D s.14（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279D!en) · XML SHA-256 `d39318dfbaf7`（中）／`8fe08c4b6eac`（英）
+- **HK-D4-279D-s5-numeric_token_divergence** — Cap. 279D 第 5 條 · `numeric_token_divergence` · only_zh={} only_en={'1': 1, '9': 1}
+  - 中文原文：5.基金的管理(1)除本規則條文另有規定外，基金須由管理委員會管理，委員會則由以下各成員組成 —— (a) 主席一名，由(e)段所提述的18名成員互選出任： 但如主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則副主席一職須由根據(e)(iv)至(vi)段選出的成員獲選出任； (b) 副主席一名，由(e)段所提述的18名成員互選出任： 但如副主席一職由根據(e)(i)至(iii)段委任的9名成員獲選出任，則主席一職須由根
+  - 英文原文：5.Control of the Fund(1)The Fund shall be controlled, subject to the provisions of these rules, by a board of control consisting of the following members— (a) a Chairman, who shall be elected from among the 18 members re
+  - **法源 · Sources**：《津貼學校公積金規則》（第 279D 章）第 5 條；Cap. 279D s.5（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279D!en) · XML SHA-256 `d39318dfbaf7`（中）／`8fe08c4b6eac`（英）
+- **HK-D4-279D-s9-numeric_token_divergence** — Cap. 279D 第 9 條 · `numeric_token_divergence` · only_zh={'1982': 1, 'INSTR:1982/240': 1} only_en={'1': 1}
+  - 中文原文：9.政府贈款(1)政府須就每名受僱於津貼學校的供款人的每筆供款，相應將一筆在本規則內稱為政府贈款的款項付入基金。 (2)政府贈款須於每月在受僱於津貼學校的供款人到期供款時付入基金，如屬根據第8(2A)條須繳付的供款，則在從供款人薪金中扣除供款時付入基金，政府贈款的款額須相等於供款人底薪(包括經常任秘書長批准作為底薪的任何津貼)的下述百分率 —— (a)如其供款無間年資少於10年，為百分之五；(b)如其供款無間年資足10年但未足15年，則
+  - 英文原文：9.Government donation(1)For each contribution by a contributor employed in a subsidized school, Government shall pay to the Fund a sum referred to in these rules as a Government donation. (2)A Government donation shall b
+  - **法源 · Sources**：《津貼學校公積金規則》（第 279D 章）第 9 條；Cap. 279D s.9（版本 2025-05-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279D!en) · XML SHA-256 `d39318dfbaf7`（中）／`8fe08c4b6eac`（英）
+- **HK-D4-1-s3-numeric_token_divergence** — Cap. 1 第 3 條 · `numeric_token_divergence` · only_zh={'2': 2} only_en={'1': 6}
+  - 中文原文：3.詞語和詞句的釋義九龍(Kowloon)指附表4指明的範圍；人、人士、個人、人物、人選(person)包括法團或並非法團組織的任何公共機構和團體，即使這些詞語出現於訂出罪行或與罪行有關的條文內，或出現於追收罰款或追收補償的條文內，本定義亦適用； 上訴法庭(Court of Appeal)指高等法院上訴法庭； 土地審裁處(Lands Tribunal)指根據《土地審裁處條例》(第17章)第3條設立的土地審裁處； 大律師(counsel)
+  - 英文原文：3.Interpretation of words and expressionsact (作為), when used with reference to an offence or civil wrong, includes a series of acts, an illegal omission and a series of illegal omissions;Administrative Appeals Board (行政上
+  - **法源 · Sources**：《釋義及通則條例》（第 1 章）第 3 條；Cap. 1 s.3（版本 2026-07-31）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en) · XML SHA-256 `ae411d7571f9`（中）／`86616e6ddf26`（英）
+- **HK-D4-1-s3AA-numeric_token_divergence** — Cap. 1 第 3AA 條 · `numeric_token_divergence` · only_zh={} only_en={'2': 1}
+  - 中文原文：3AA.對擁護《基本法》、效忠特區的提述(1)就施行條例而言，任何人如 ——(a)擁護《中華人民共和國憲法》及《基本法》確立的香港特別行政區的憲制秩序；(b)擁護中華人民共和國國家主權、統一、領土完整和國家安全；(c)擁護 ——(i)香港特別行政區是中華人民共和國不可分離的部分；(ii)中華人民共和國對香港特別行政區行使主權；及(iii)中央根據《基本法》對香港特別行政區行使管治權力；(d)擁護“一國兩制”原則的落實，維護香港特別行政區
+  - 英文原文：3AA.References to upholding Basic Law and bearing allegiance to HKSAR(1)For the purposes of an Ordinance, a person upholds the Basic Law and bears allegiance to the Hong Kong Special Administrative Region of the People’s
+  - **法源 · Sources**：《釋義及通則條例》（第 1 章）第 3AA 條；Cap. 1 s.3AA（版本 2026-07-31）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en) · XML SHA-256 `ae411d7571f9`（中）／`86616e6ddf26`（英）
+- **HK-D4-1-s52-numeric_token_divergence** — Cap. 1 第 52 條 · `numeric_token_divergence` · only_zh={'3': 1} only_en={}
+  - 中文原文：52.多數的權力及權力的行使(1)凡條例向不少於3人組成的團體，或不少於3人的一組人授予權力或委以職責，該權力或職責可由該團體或該組人中的多數成員，以該團體或該組人的名義行使或執行。(2)每當該團體或該組人集會時，對所有以表決方式決定的事項，不論以何種名目進行表決，該集會的主席或主持集會的成員除有權投普通票外，並有權投決定票。(3)賦給該團體或該組人的權力，可由行使或授予權限行使該權力的會議或議事會的主席或主持人明示行使，亦可由該團體或
+  - 英文原文：52.Power of majority and exercise of powers(1)Where any Ordinance confers a power or imposes a duty upon a body or number of persons consisting of or being not less than 3, such power may be exercised or duty performed i
+  - **法源 · Sources**：《釋義及通則條例》（第 1 章）第 52 條；Cap. 1 s.52（版本 2026-07-31）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en) · XML SHA-256 `ae411d7571f9`（中）／`86616e6ddf26`（英）
+- **HK-D4-1-s86-numeric_token_divergence** — Cap. 1 第 86 條 · `numeric_token_divergence` · only_zh={'85': 1, '1': 1} only_en={}
+  - 中文原文：86.為第85條所訂手令而訂定的進一步條文(1)除第85(7)條適用的手令外，根據第85條發出的手令須 ——(a)指明申請人的姓名及發出手令的法院；(b)載有一項陳述，列明 ——(i)憑藉該條第(6)款而適用的手令條款；(ii)根據第87條而賦予於指明期間內申請立即交還根據手令檢取的新聞材料的權利，以及該條所規定沒有如此申請的後果。(2)執行或尋求執行該手令的人須遵從下述規定 ——(a)如所進入的處所的佔用人在場，則將該手令的副本交給該
+  - 英文原文：86.Further provision for warrants under section 85(1)A warrant issued under section 85, other than a warrant to which subsection (7) of that section applies, shall—(a)specify the name of the applicant and the court issui
+  - **法源 · Sources**：《釋義及通則條例》（第 1 章）第 86 條；Cap. 1 s.86（版本 2026-07-31）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en) · XML SHA-256 `ae411d7571f9`（中）／`86616e6ddf26`（英）
+- **HK-D4-221-s101D-numeric_token_divergence** — Cap. 221 第 101D 條 · `numeric_token_divergence` · only_zh={'2': 1, '1': 1} only_en={}
+  - 中文原文：101D.構成兩項或多項罪行的作為凡構成兩項或多項罪行的作為，不論是否屬同一條例內的罪項，罪犯可因其中涉及的任何或全部罪行而被檢控及受懲罰，但不得因同一罪行而受兩次懲罰。
+  - 英文原文：101D.Acts constituting 2 or more offencesWhere any act constitutes 2 or more offences, whether under the same Ordinance or otherwise, the offender shall be liable to be prosecuted and punished for any or all such offence
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 101D 條；Cap. 221 s.101D（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s109A-numeric_token_divergence** — Cap. 221 第 109A 條 · `numeric_token_divergence` · only_zh={'16': 1} only_en={}
+  - 中文原文：109A.對監禁年齡在16至21歲之間的人的限制(1)對任何年屆16歲或超過16歲而未屆21歲的人，法庭除非認為沒有其他適當的方法可處置該人，否則不得判處監禁；就決定任何其他處置該人的方法是否適當而言，法庭須取得和考慮有關情況的資料，並須顧及在法庭席前的任何關於該人的品格與其健康及精神狀況的資料。(1A)本條不適用於就附表3宣布為例外罪行的罪行而被定罪的人。 (2)在本條中，法庭 (court)包括區域法院及裁判官。 [比照 1948 
+  - 英文原文：109A.Restriction on imprisonment of persons between 16 and 21 years of age(1)No court shall sentence a person of or over 16 and under 21 years of age to imprisonment unless the court is of opinion that no other method of
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 109A 條；Cap. 221 s.109A（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s109AA-numeric_token_divergence** — Cap. 221 第 109AA 條 · `numeric_token_divergence` · only_zh={'1': 2, '3': 2} only_en={}
+  - 中文原文：109AA.監管令(1)任何人如在年屆25歲前獲釋出獄，或如此獲釋後服滿一段根據《囚犯(監管下釋放)條例》(第325章)第7(2)條命令作出的監管期，則除本條第(1A)和(2)款的條文另有規定外，如該人已服滿的或根據該條例第7(2)條作出的命令所關乎的監禁刑罰的刑期是 ——(a)3個月或多於3個月；(b)非因欠繳某筆款項而判處；並且(c)於以下時間由該人開始服刑 ——(i)該人年屆21歲之前；及(ii)在1980年5月1日之後， 則懲教
+  - 英文原文：109AA.Supervision orders(1)In the case of a person who, before attaining the age of 25 years, is released from imprisonment or completes after such release a period of supervision ordered under section 7(2) of the Prison
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 109AA 條；Cap. 221 s.109AA（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s10B-numeric_token_divergence** — Cap. 221 第 10B 條 · `numeric_token_divergence` · only_zh={'10': 1} only_en={}
+  - 中文原文：10B.被控人的釋放(1)凡律政司司長沒有在第10A(1)條指明的期間內遵從該條的規定，或(凡已根據第10A(2)條獲批給延展)沒有在獲批給的延展期間內遵從第10A(1)條的規定 —— (a)則法庭須在所指定的展開審訊日期(或如該日期已押後，則在該較後的日期)主動指示；或(b)如在所指定的展開審訊之日前(或如該日期已押後，則在該較後的日期前)，被控人以該等規定不獲遵從為理由向法官申請釋放，則法官須指示， 就移交的法律程序所關乎的控罪而言
+  - 英文原文：10B.Discharge of the accused(1)Where the Secretary for Justice fails to comply with the requirements of section 10A(1) within the period specified in that section or where an extension has been granted under section 10A(
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 10B 條；Cap. 221 s.10B（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s45-numeric_token_divergence** — Cap. 221 第 45 條 · `numeric_token_divergence` · only_zh={'3': 1} only_en={}
+  - 中文原文：45.被控人不出現時的法律程序(1)凡就執達主任作出的回報所見，公訴書的文本及審訊通知已妥為送達，而在所指定審訊當天，被控人在經過三次傳召後仍沒有出現，如被控人已獲准保釋，則可代表控方動議就被控人的擔保人(如有的話)所作擔保而傳召被控人的擔保人，如後者不出現，則該擔保可予以沒收。 (2)在有任何該等申請提出時，法庭須作出其認為公正的命令。
+  - 英文原文：45.Proceedings on non-appearance of accused person(1)Where it appears by the return made by the bailiff that the copy of the indictment and notice of trial has been duly served, and the accused person, on being thrice ca
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 45 條；Cap. 221 s.45（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s58-numeric_token_divergence** — Cap. 221 第 58 條 · `numeric_token_divergence` · only_zh={'54': 1, '57': 1} only_en={}
+  - 中文原文：58.適用範圍儘管在制定第54至57A條時有任何其他有效的條文，第54至57A條仍適用於所有刑事法律程序，而在第54至57A條中，法庭 (court)包括區域法院及裁判官。[比照 1898 c. 36 s. 6 U.K.]
+  - 英文原文：58.ApplicationSections 54 to 57A shall apply to all criminal proceedings, notwithstanding any other provision in force at the time of their enactment, and in sections 54 to 57A, court (法庭) includes the District Court and
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 58 條；Cap. 221 s.58（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s65H-numeric_token_divergence** — Cap. 221 第 65H 條 · `numeric_token_divergence` · only_zh={'65': 1} only_en={}
+  - 中文原文：65H.在多名被告人或多項控罪的情況下可提出申請(1)要求根據第65F(4)條作出命令的申請，可在任何法律程序中就一名或多於一名被控人提出，或就公訴書內一項或多於一項的罪名提出。(2)在第10A、14(1)(aa)、16(1)、24A(1)、65F(第65F條的第(9)款除外)及65G條中對法律程序的任何提述，須解釋為對就第(1)款所提述命令所關乎的被控人而進行的法律程序的提述，或(在適當情況下)對就第(1)款所提述命令所關乎的罪名而進
+  - 英文原文：65H.Application may be made in a multi-defendant or multi-count situation(1)An application for an order under section 65F(4) may be made in relation to one or more accused persons in any proceedings or one or more counts
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 65H 條；Cap. 221 s.65H（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s67F-numeric_token_divergence** — Cap. 221 第 67F 條 · `numeric_token_divergence` · only_zh={'67': 1, '15': 1} only_en={}
+  - 中文原文：67F.第67C條的裁定對根據《長期監禁刑罰覆核條例》第15(1)(b)條作出的原先命令的影響(1)凡在根據第67C(3)條(不論是否亦因第67C(4)(a)條的適用而根據第67C(3)條)就某訂明囚犯作出任何裁定之前，已根據《長期監禁刑罰覆核條例》(第524章)第15(1)(b)條就該囚犯作出任何命令(不論該命令是否已根據該條例第15(4)條續期) ——(a)該裁定不影響該命令或不時根據該條例第15(4)條續期的該命令的有效性或效力；
+  - 英文原文：67F.Effect of section 67C determinations on previous orders under section 15(1)(b) of Long-term Prison Sentences Review Ordinance(1)Where, before any determination is made under section 67C(3) (whether or not also by app
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 67F 條；Cap. 221 s.67F（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s76A-numeric_token_divergence** — Cap. 221 第 76A 條 · `numeric_token_divergence` · only_zh={'2': 1, '1': 1} only_en={}
+  - 中文原文：76A.控方提出精神錯亂或減責神志失常的證據凡在謀殺的審訊中，被控人辯稱 ——(a)在犯指稱的罪行時，他是精神錯亂以至按照法律他無須為自己的行為負責；或(b)在犯上述罪行時，他正是如《殺人罪行條例》(第339章)第3(1)條所指明般神志失常(減責神志失常)，則法庭須容許控方援引或引出傾向於證明該兩項辯稱中的另一項辯稱的證據，並可就控方在法律程序中可援引該證據的階段作出指示。[比照1964 c. 84 s. 6 U.K.]
+  - 英文原文：76A.Evidence by prosecution of insanity or diminished responsibilityWhere on a trial for murder the accused person contends—(a)that at the time of the alleged offence he was insane so as not to be responsible according t
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 76A 條；Cap. 221 s.76A（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s79A-numeric_token_divergence** — Cap. 221 第 79A 條 · `numeric_token_divergence` · only_zh={'17': 1, '14': 1} only_en={}
+  - 中文原文：79A.釋義在本部中，除文意另有所指外 ——兒童 (child)指以下的人 ——(a)在性虐待罪行的個案中 ——(i)指不足17歲的人；或(ii)就第79C條而言，則指不足18歲的人(如接受第79C條適用的錄影紀錄的人當其時不足17歲)；或(b)在本部適用的罪行的個案中(性虐待罪行除外) ——(i)指不足14歲的人；或(ii)就第79C條而言，則指不足15歲的人(如接受第79C條適用的錄影紀錄的人當其時不足14歲)；性虐待罪行 (off
+  - 英文原文：79A.InterpretationIn this Part, unless the context otherwise requires— child (兒童) means a person who— (a)in the case of an offence of sexual abuse—(i)is under 17 years of age; or(ii)for the purposes of section 79C, if th
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 79A 條；Cap. 221 s.79A（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s81A-numeric_token_divergence** — Cap. 221 第 81A 條 · `numeric_token_divergence` · only_zh={'21': 1, '1': 2, '7': 1} only_en={}
+  - 中文原文：81A.由律政司司長申請覆核刑罰(1)律政司司長經上訴法庭許可，可就上訴法庭以外任何法庭所判處的刑罰(法律所固定的刑罰除外)，基於該刑罰並非經法律認可、原則上錯誤、或明顯過重或明顯不足的理由，向上訴法庭申請覆核。 (2)根據第(1)款提出的申請 ——(a)須以書面提出並由律政司司長簽署； (b)須附有第(2A)款所指明的文件或文件的副本；(c)須於判處刑罰之日後21天內或上訴法庭所容許的更長時間內，或根據《裁判官條例》(第227章)第1
+  - 英文原文：81A.Application by Secretary for Justice for review of sentence(1)The Secretary for Justice may, with the leave of the Court of Appeal, apply to the Court of Appeal for the review of any sentence (other than a sentence w
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 81A 條；Cap. 221 s.81A（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s83H-numeric_token_divergence** — Cap. 221 第 83H 條 · `numeric_token_divergence` · only_zh={'6': 1} only_en={'1': 3}
+  - 中文原文：83H.針對在原訟法庭處理的其他案件中判處的刑罰而提出的上訴(1)如任何人就他並非循公訴程序被定罪的罪行而由原訟法庭處置(來自裁判官的上訴除外)，則本條就提供針對刑罰而提出上訴的權利方面具有效力。 (2)根據本條有權針對刑罰而提出的上訴所來自的法律程序為 ——(a)罪犯經裁判官根據《裁判官條例》(第227章)第81B(3)條交付審判的法律程序；或(b)罪犯是感化令或有條件釋放令的標的或已被判緩刑，並就其罪行出現或被帶到法庭席前作進一步處
+  - 英文原文：83H.Appeal against sentence in other cases dealt with at the Court of First Instance(1)This section has effect for providing rights of appeal against sentence when a person is dealt with by the Court of First Instance (o
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 83H 條；Cap. 221 s.83H（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s83I-numeric_token_divergence** — Cap. 221 第 83I 條 · `numeric_token_divergence` · only_zh={'2': 1} only_en={}
+  - 中文原文：83I.關於針對刑罰的上訴的補充條文(1)針對刑罰的上訴，不論是根據第83G或83H條提出，均須經上訴法庭許可始有權提出。 (2)凡法庭在處置循公訴程序被定罪的罪犯時或在第83H(2)條適用的法律程序中，於同一法律程序中(該詞在本款中具有的涵義與為施行第83H條而具有者相同)對該罪犯判處2項或多於2項的刑罰，而該等刑罰根據第83G或83H條是可被針對而提出上訴的，則針對任何一項該等刑罰而提出的上訴或上訴許可申請，須視作針對該2項刑罰或所
+  - 英文原文：83I.Supplementary provisions as to appeal against sentence(1)An appeal against sentence, whether under section 83G or 83H, lies only with the leave of the Court of Appeal.(2)Where the court, in dealing with an offender o
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 83I 條；Cap. 221 s.83I（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s83Q-numeric_token_divergence** — Cap. 221 第 83Q 條 · `numeric_token_divergence` · only_zh={'28': 2} only_en={}
+  - 中文原文：83Q.提出上訴的程序(1)擬根據本部向上訴法庭提出上訴或向上訴法庭取得上訴許可的人，須以根據第9條訂立的規則及作出的命令所規定的方式，發出上訴通知或申請上訴許可的通知(視屬何情況而定)。 (2) 上訴通知或申請上訴許可的通知，須自上訴所針對的定罪、裁決或裁斷之日起計28天內提出，或如屬針對刑罰而提出的上訴，則自判處刑罰之日起計28天內提出，或如屬定罪時作出或視為定罪時作出的命令，則自該命令作出之日起計28天內提出： 但如刑罰是在定罪、
+  - 英文原文：83Q.Initiating procedure(1)A person who wishes to appeal under this Part to the Court of Appeal, or to obtain the leave of that Court to appeal, shall give notice of appeal or, as the case may be, notice of application f
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 83Q 條；Cap. 221 s.83Q（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s83T-numeric_token_divergence** — Cap. 221 第 83T 條 · `numeric_token_divergence` · only_zh={'83': 1} only_en={'5': 1}
+  - 中文原文：83T.案件聆訊的準備(1)司法常務官須 ——(a)採取所有必需步驟為任何已向他發出通知的上訴或申請取得聆訊(如該上訴並非根據第83S條轉交和並未根據第83S條循簡易程序遭駁回)；及(b)取得看來是對該上訴或申請作正確裁定所需的文件、證物及其他物件，並以妥當方式提交上訴法庭。(2)根據第9條訂立的規則及作出的命令，可使上訴人能向司法常務官取得其上訴所需的任何文件或物件，包括文件文本或複製本。[比照1968 c. 19 s. 21 U.K
+  - 英文原文：83T.Preparation of case for hearing(1)The Registrar shall—(a)take all necessary steps for obtaining a hearing of any appeal or application of which notice is given to him and which is not referred and dismissed summarily
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 83T 條；Cap. 221 s.83T（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+- **HK-D4-221-s9B-paragraph_count_divergence** — Cap. 221 第 9B 條 · `paragraph_count_divergence` · {"zh_paragraph_count": 8, "en_paragraph_count": 5}
+  - 中文原文：9B.向證人支付津貼的規則(1)規則委員會經立法會批准，可訂立規則規定向在任何法庭席前進行的刑事法律程序中的證人支付津貼，該等規則特別可規定 —— (a)證人的分類；(b)向不同類別的證人支付不同款額的津貼；及(c)可支付予某一類別證人的津貼款額。(2)根據上述規則支付的津貼所需開支，由立法會的撥款支付。(3)在本條中 ——(a)法庭 (court)包括區域法院及裁判官； (b) 證人 (witness)指任何正式出庭以提供證據的人，不
+  - 英文原文：9B.Rules for payment of allowance to witnesses(1)The Rules Committee may, with the approval of the Legislative Council, make rules providing for the payment of an allowance to witnesses in criminal proceedings before any
+  - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 9B 條；Cap. 221 s.9B（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
+
+## 四、自動剔除記錄（triage log，附原因）
+
+以下條目由確定性規則自動剔除，全文保留於 `data/findings/triage_log.json`。
+
+| 原因 | 數量 |
+|---|---|
+| 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格） | 199 |
+| XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 | 67 |
+| 官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 | 11 |
+| 保留條文／廢除條文語境中的歷史引用 | 2 |
+
+### 數字差異僅限「1」（中文數字「一」對應英文冠詞或同義表述；翻譯風格）（199）
+
+- HK-D4 Cap. 279 第 10 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 101 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 15 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279 第 18 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 20A 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279 第 22 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 31 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 34 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279 第 40AB 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AG 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279 第 40AJ 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AL 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AM 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AR 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279 第 40AS 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AY 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40AZ 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BB 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BD 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BF 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BH 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BK 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BN 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279 第 40BQ 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279 第 40BX 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279 第 40CB 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 45 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 50 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 53 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279 第 58B 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279 第 59 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279 第 60 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 62 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 279 第 66 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 72A 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 8 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 279 第 81 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 81A 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279 第 82 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 86A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279 第 89 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279A 第 15 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279A 第 2 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 279A 第 22A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 28 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 29 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279A 第 32 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 38 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279A 第 46A 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279A 第 54 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 55 條 — {"only_zh": {}, "only_en": {"1": 5}}
+- HK-D4 Cap. 279A 第 56 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 57 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 62 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279A 第 75 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 88 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 279A 第 89A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279A 第 99A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279C 第 11 條 — {"only_zh": {"1": 7}, "only_en": {}}
+- HK-D4 Cap. 279C 第 12 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 279C 第 15 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279C 第 16 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279C 第 18 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279C 第 2 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279C 第 4 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 279C 第 5 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279C 第 7 條 — {"only_zh": {}, "only_en": {"1": 5}}
+- HK-D4 Cap. 279C 第 7A 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 279C 第 7B 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279C 第 8 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279D 第 11 條 — {"only_zh": {"1": 8}, "only_en": {}}
+- HK-D4 Cap. 279D 第 12 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 279D 第 15 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279D 第 16 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 279D 第 17 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279D 第 2 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 279D 第 3 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 279D 第 7 條 — {"only_zh": {}, "only_en": {"1": 4}}
+- HK-D4 Cap. 1 第 10E 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 11 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 15 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 1 第 16 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 1 第 17 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 1 第 2 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 1 第 20 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 1 第 23 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 24 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 25 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 28 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 1 第 29A 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 31 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 1 第 37 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 42 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 1 第 43 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 44 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 46 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 50 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 1 第 56 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 57 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 59 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 67 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 1 第 69 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 1 第 71 條 — {"only_zh": {"1": 9}, "only_en": {}}
+- HK-D4 Cap. 1 第 72 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 1 第 80A 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 82 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 1 第 84 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 1 第 85 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 101 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 101E 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 101G 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 101I 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 101J 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 106A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 108 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 109AB 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 109AC 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 109B 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 109C 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 109E 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 221 第 10A 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 221 第 11 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 110 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 111 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 112 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 113 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 113A 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 113B 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 113C 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 114 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 116 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 12 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 14 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 14B 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 16 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 2 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 22 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 23 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 221 第 24A 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 28 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 32 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 34 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 35 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 37 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 38 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 41 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 46 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 49 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 5 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 51 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 53 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 54 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 63 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 221 第 64 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 65C 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 65DA 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 65F 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 65G 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 67C 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 68 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 73 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 75 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 76 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 79 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 79B 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 221 第 79C 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 221 第 79F 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 81AAC 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 81AAD 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 81AAI 條 — {"only_zh": {"1": 5}, "only_en": {}}
+- HK-D4 Cap. 221 第 81D 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 82 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83D 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 221 第 83E 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 221 第 83F 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83J 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83K 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83M 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83N 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 221 第 83S 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83V 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 221 第 83W 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 83Y 條 — {"only_zh": {"1": 4}, "only_en": {}}
+- HK-D4 Cap. 221 第 84 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 84A 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 84B 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 85 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 86 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 89 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 9 條 — {"only_zh": {"1": 6}, "only_en": {}}
+- HK-D4 Cap. 221 第 91 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 95 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 9C 條 — {"only_zh": {}, "only_en": {"1": 2}}
+- HK-D4 Cap. 221 第 9G 條 — {"only_zh": {}, "only_en": {"1": 1}}
+- HK-D4 Cap. 221 第 9K 條 — {"only_zh": {"1": 2}, "only_en": {}}
+- HK-D4 Cap. 221 第 9N 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 9O 條 — {"only_zh": {"1": 1}, "only_en": {}}
+- HK-D4 Cap. 221 第 9P 條 — {"only_zh": {"1": 3}, "only_en": {}}
+- HK-D4 Cap. 221 第 9Q 條 — {"only_zh": {"1": 1}, "only_en": {}}
+
+### XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹（67）
+
+- HK-D5 Cap. 279 第 100 條 — {"only_zh": [], "only_en": ["s23", "s26"]}
+- HK-D5 Cap. 279 第 22 條 — {"only_zh": [], "only_en": ["s14"]}
+- HK-D5 Cap. 279 第 31 條 — {"only_zh": [], "only_en": ["s30"]}
+- HK-D5 Cap. 279 第 40 條 — {"only_zh": ["s38"], "only_en": []}
+- HK-D5 Cap. 279 第 40AR 條 — {"only_zh": [], "only_en": ["s22", "s31"]}
+- HK-D5 Cap. 279 第 40AV 條 — {"only_zh": [], "only_en": ["s40AQ"]}
+- HK-D5 Cap. 279 第 40BO 條 — {"only_zh": ["s40BN"], "only_en": []}
+- HK-D5 Cap. 279 第 40BY 條 — {"only_zh": ["s40BX"], "only_en": []}
+- HK-D5 Cap. 279 第 51 條 — {"only_zh": [], "only_en": ["s46"]}
+- HK-D5 Cap. 279 第 52 條 — {"only_zh": [], "only_en": ["s47", "s51"]}
+- HK-D5 Cap. 279 第 58AA 條 — {"only_zh": [], "only_en": ["s40AL", "s55"]}
+- HK-D5 Cap. 279 第 60 條 — {"only_zh": [], "only_en": ["s9"]}
+- HK-D5 Cap. 279 第 72A 條 — {"only_zh": [], "only_en": ["s30", "s31"]}
+- HK-D5 Cap. 279 第 81B 條 — {"only_zh": [], "only_en": ["s81", "s81A"]}
+- HK-D5 Cap. 279 第 87 條 — {"only_zh": [], "only_en": ["s18", "s72"]}
+- HK-D5 Cap. 279A 第 101 條 — {"only_zh": ["s61", "s92"], "only_en": []}
+- HK-D5 Cap. 279A 第 102 條 — {"only_zh": ["s87"], "only_en": []}
+- HK-D5 Cap. 279A 第 22B 條 — {"only_zh": ["s21", "s22A"], "only_en": []}
+- HK-D5 Cap. 279A 第 32 條 — {"only_zh": ["s31"], "only_en": []}
+- HK-D5 Cap. 279A 第 33 條 — {"only_zh": ["s32"], "only_en": []}
+- HK-D5 Cap. 279A 第 60A 條 — {"only_zh": ["s65"], "only_en": []}
+- HK-D5 Cap. 279A 第 61 條 — {"only_zh": ["s60A", "s67", "s99A"], "only_en": []}
+- HK-D5 Cap. 279A 第 67 條 — {"only_zh": ["s60A"], "only_en": []}
+- HK-D5 Cap. 279A 第 80 條 — {"only_zh": ["s79"], "only_en": []}
+- HK-D5 Cap. 279A 第 83 條 — {"only_zh": ["s79", "s81"], "only_en": []}
+- HK-D5 Cap. 279A 第 97 條 — {"only_zh": ["s96"], "only_en": []}
+- HK-D5 Cap. 279C 第 11 條 — {"only_zh": ["s12", "s13"], "only_en": []}
+- HK-D5 Cap. 279C 第 12 條 — {"only_zh": ["s11"], "only_en": []}
+- HK-D5 Cap. 279C 第 13 條 — {"only_zh": ["s14", "s18", "s7B", "s8"], "only_en": []}
+- HK-D5 Cap. 279C 第 13A 條 — {"only_zh": ["s12", "s13"], "only_en": []}
+- HK-D5 Cap. 279C 第 13B 條 — {"only_zh": ["s14", "s7"], "only_en": []}
+- HK-D5 Cap. 279C 第 14 條 — {"only_zh": ["s12", "s13", "s13A"], "only_en": []}
+- HK-D5 Cap. 279C 第 16 條 — {"only_zh": ["s15"], "only_en": []}
+- HK-D5 Cap. 279C 第 18 條 — {"only_zh": ["s13", "s14"], "only_en": []}
+- HK-D5 Cap. 279C 第 2 條 — {"only_zh": ["s5", "s6", "s8"], "only_en": []}
+- HK-D5 Cap. 279C 第 6 條 — {"only_zh": ["s4"], "only_en": []}
+- HK-D5 Cap. 279C 第 7 條 — {"only_zh": ["s7A", "s8"], "only_en": []}
+- HK-D5 Cap. 279C 第 7A 條 — {"only_zh": ["s13", "s14"], "only_en": []}
+- HK-D5 Cap. 279C 第 7B 條 — {"only_zh": ["s13", "s14", "s7A"], "only_en": []}
+- HK-D5 Cap. 279C 第 8 條 — {"only_zh": ["s9", "s9A"], "only_en": []}
+- HK-D5 Cap. 279C 第 9 條 — {"only_zh": ["s13", "s14", "s8"], "only_en": []}
+- HK-D5 Cap. 279D 第 11 條 — {"only_zh": ["s12", "s13"], "only_en": []}
+- HK-D5 Cap. 279D 第 12 條 — {"only_zh": ["s11"], "only_en": []}
+- HK-D5 Cap. 279D 第 13 條 — {"only_zh": ["s14", "s15", "s8"], "only_en": []}
+- HK-D5 Cap. 279D 第 13A 條 — {"only_zh": ["s12", "s13"], "only_en": []}
+- HK-D5 Cap. 279D 第 13B 條 — {"only_zh": ["s14", "s7"], "only_en": []}
+- HK-D5 Cap. 279D 第 14 條 — {"only_zh": ["s12", "s13", "s13A"], "only_en": []}
+- HK-D5 Cap. 279D 第 15 條 — {"only_zh": ["s13", "s14"], "only_en": []}
+- HK-D5 Cap. 279D 第 17 條 — {"only_zh": ["s16"], "only_en": []}
+- HK-D5 Cap. 279D 第 2 條 — {"only_zh": ["s3", "s5", "s8", "s9"], "only_en": []}
+- HK-D5 Cap. 279D 第 3 條 — {"only_zh": ["s8", "s9", "s9A"], "only_en": []}
+- HK-D5 Cap. 279D 第 7 條 — {"only_zh": ["s7A", "s8"], "only_en": []}
+- HK-D5 Cap. 279D 第 7A 條 — {"only_zh": ["s13", "s14"], "only_en": []}
+- HK-D5 Cap. 279D 第 8 條 — {"only_zh": ["s9", "s9A"], "only_en": []}
+- HK-D5 Cap. 279D 第 9 條 — {"only_zh": ["s13", "s14", "s8"], "only_en": []}
+- HK-D5 Cap. 1 第 66 條 — {"only_zh": [], "only_en": ["s2A", "s66"]}
+- HK-D5 Cap. 221 第 109G 條 — {"only_zh": [], "only_en": ["s109C"]}
+- HK-D5 Cap. 221 第 16 條 — {"only_zh": [], "only_en": ["s14"]}
+- HK-D5 Cap. 221 第 65H 條 — {"only_zh": [], "only_en": ["s10A", "s14"]}
+- HK-D5 Cap. 221 第 67F 條 — {"only_zh": [], "only_en": ["s12", "s15"]}
+- HK-D5 Cap. 221 第 67G 條 — {"only_zh": [], "only_en": ["s67B"]}
+- HK-D5 Cap. 221 第 79F 條 — {"only_zh": [], "only_en": ["s24A"]}
+- HK-D5 Cap. 221 第 81AAI 條 — {"only_zh": [], "only_en": ["s81AAD"]}
+- HK-D5 Cap. 221 第 81E 條 — {"only_zh": ["s16", "s79G"], "only_en": []}
+- HK-D5 Cap. 221 第 83 條 — {"only_zh": ["s82"], "only_en": []}
+- HK-D5 Cap. 221 第 83O 條 — {"only_zh": [], "only_en": ["s83", "s83K"]}
+- HK-D5 Cap. 221 第 83W 條 — {"only_zh": [], "only_en": ["s83A", "s83B"]}
+
+### 官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤（11）
+
+- HK-D4 Cap. 279A 第 101 條 — {"lang": "zh-Hant", "attr_name": "5B", "display_label": "5A"}
+- HK-D4 Cap. 279C 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "8"}
+- HK-D4 Cap. 279C 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "9"}
+- HK-D4 Cap. 279C 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "10"}
+- HK-D4 Cap. 279C 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "11"}
+- HK-D4 Cap. 279C 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "12"}
+- HK-D4 Cap. 279D 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "8"}
+- HK-D4 Cap. 279D 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "9"}
+- HK-D4 Cap. 279D 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "10"}
+- HK-D4 Cap. 279D 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "11"}
+- HK-D4 Cap. 279D 第 13 條 — {"lang": "zh-Hant", "attr_name": "1", "display_label": "12"}
+
+### 保留條文／廢除條文語境中的歷史引用（2）
+
+- HK-D2 Cap. 279 第 100 條 — {"target": "23", "lang": "en", "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("}
+- HK-D2 Cap. 279 第 100 條 — {"target": "26", "lang": "en", "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("}
+
+## 五、抽樣覆核記錄（agent_triage.json）
+
+精確度抽樣：偵測器 HK-D4 numeric_token_divergence（母體 36 條）抽樣 12 條；確認候選 4、剔除 8（其中 2 條經 normaliser 修正後已消失） — 估計精確度約 0.33（樣本小，僅供參考）。
+
+deterministic hand review sample of 12 after normaliser v1.1; small n, indicative only. Reviewed items: 2 became resolved by the L.N. normaliser fix, 6 are translation/numeral style, 4 are genuine text differences (cross-reference counts / repeated numbers), all low legal significance.
+
+覆核者：lean4hk-law (agent review; model deepseek-flash) — automated candidate triage, NOT legal advice; publishes need human lawyer review · 覆核日期：2026-12-16
+
+- **HK-D4-279A-s101-subsection_structure_divergence** → `剔除（dismissed）` — resolved by extractor fix: official XML attribute defect, not a bilingual text divergence: in the zh-Hant XML the subsection displayed as <num>(5A)</num> carries name="5B"/value="5B"; displayed text of both languages is symmetric (5A, 5B). Extractor now uses the displayed <num> label and records subsection_attr_mismatches; candidate no longer reproduces.
+  - 註：此項已不在現行候選清單（見上述原因）。
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279A!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279A!en)
+- **HK-D4-279-s14-paragraph_count_divergence** → `剔除（dismissed）` — XML markup difference only: en wraps the repealed range as a separate <paragraph name="e...f"> element (15 paragraph elements); zh leaves '(e)-(f)' as unlabelled inline text (14 paragraph elements). Lettered grounds (a)-(p) and content match in both languages.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en)
+- **HK-D4-221-s9B-paragraph_count_divergence** → `剔除（dismissed）` — XML markup difference only: zh wraps the (A)/(B)/(C) exclusions in <paragraph> elements (8 paragraph elements); en places the same (A)/(B)/(C) text inline inside paragraph (b) (5 paragraph elements). Wording and numbering match.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-1-s2A-numeric_token_divergence** → `剔除（dismissed）` — resolved by normaliser fix: en '(L.N. 386 of 1997)' is now canonicalised to INSTR:1997/386, matching zh 《1997年全國性法律公布(第2號)》; official texts align — format difference only.
+  - 註：此項已不在現行候選清單（見上述原因）。
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en)
+- **HK-D4-1-s3-numeric_token_divergence** → `確認候選（confirmed_candidate；仍需律師覆核）` — zh includes 1997年第379號 (L.N. 379) for the Promulgation of National Laws; en omits the L.N. number. Genuine numeric cross-reference difference; low legal significance.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en)
+- **HK-D4-1-s52-numeric_token_divergence** → `剔除（dismissed）` — zh repeats the number in '不少於3人組成的團體，或不少於3人的一組人' where en states 'not less than 3' once. Translation style (duplicated numeric phrase); dismissed.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap1!en)
+- **HK-D4-279-s61-numeric_token_divergence** → `剔除（dismissed）` — zh '一式2份的上訴通知書' has no numeric counterpart in en ('notice of appeal ... in the specified form'): translation style, no threshold difference.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en)
+- **HK-D4-221-s65H-numeric_token_divergence** → `確認候選（confirmed_candidate；仍需律師覆核）` — zh repeats the cross-reference 65F ('第65F條(第65F條的第...款除外)') where en says '65F (other than in subsection ...)' once, and zh uses digit-one twice extra. Genuine wording/reference-count difference; low significance.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-221-s80-numeric_token_divergence** → `剔除（dismissed）` — resolved by normaliser fix: the L.N. citation is canonicalised consistently in both languages after editorial-note stripping was narrowed; no substantive numeric difference remains.
+  - 註：此項已不在現行候選清單（見上述原因）。
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-221-s83Q-numeric_token_divergence** → `確認候選（confirmed_candidate；仍需律師覆核）` — zh states the 28-day period four times, en twice — genuine drafting/translation difference in repeated numeric wording.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-221-s83T-numeric_token_divergence** → `確認候選（confirmed_candidate；仍需律師覆核）` — zh repeats '根據第83S條' twice while en mentions section 83S once; en also has 'section 9(5)' where zh omits the (5). Genuine numeric/reference difference; low significance.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-279-s57A-numeric_token_divergence** → `剔除（dismissed）` — differences are zh digit-one ('1個校長遴選委員會', '1個適合的人' vs en 'a principal selection committee', 'a suitable person') and zh '該4款' vs en 'those subsections'. Translation style.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en)
+- **HK-D4-279-s87-numeric_token_divergence** → `剔除（dismissed）` — difference is zh digit-one ('1間未經註冊學校') and a duplicated 2 in zh penalty wording; en uses articles. Translation style.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en)
+- **HK-D4-221-s109AA-numeric_token_divergence** → `剔除（dismissed）` — zh digit-one for articles ('1段...監管期') plus zh repetition of '3個月或多於3個月' already collapsed by normaliser; remaining excess is numeral style, not a threshold change.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en)
+- **HK-D4-279C-s9-numeric_token_divergence** → `剔除（dismissed）` — zh repeats the year in the second mention of 《1982年補助學校公積金(修訂)規則》 while en uses 'the Amendment Rules 1982' once; translation style.
+  - 覆核日期: 2026-12-16
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279C!en)
+
+## 六、法源 · Sources
+
+**法律準確版本**：依《法例發布條例》（第 614 章）第 5 條，e-Legislation 上的 **Verified Copy PDF** 為準；
+本計劃使用的 HKeL open data XML 僅作資訊及機器比對用途。任何對外引用或 finding 必須同時附官方 e-Legislation 連結。
+
+### 6.1 官方資料集與下載端點
+
+| 用途 | URL | 更新時間 |
+|---|---|---|
+| 法例清單（繁體中文） | https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_zh-Hant.json | 2026-12-14T21:18:20 |
+| 法例清單（英文） | https://resource.data.one.gov.hk/doj/data/hkel_list_c_all_en.json | 2026-12-14T21:18:15 |
+| XML ZIP `hkel_c_leg_cap_1_cap_300_en.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip | 2026-12-14T21:00:04 |
+| XML ZIP `hkel_c_leg_cap_1_cap_300_zh-Hant.zip` | https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip | 2026-12-14T21:00:04 |
+
+- 資料集：data.gov.hk「Hong Kong e-Legislation — Hong Kong Legislation (Current Version)」（律政司）。
+- 下載政策：只連 `resource.data.one.gov.hk` 及 `elegislation.gov.hk` / `www.elegislation.gov.hk`。
+- ZIP 驗證：`data/sources.json` 的 `zips` 區記錄官方公佈與實際 `sha256`、位元組數、`verified` 旗標。
+
+### 6.2 本報告採用的法例版本與官方連結
+
+| Cap | 法例 / Ordinance | 版本日期 | 狀態 | 中文官方文本 | English official text |
+|---|---|---|---|---|---|
+| 279 | 《教育條例》 | 2026-08-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279!en) |
+| 279A | 《教育規例》 | 2026-08-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279A!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279A!en) |
+| 279B | 《敎育(豁免)令》 | 2018-04-26 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279B!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279B!en) |
+| 279C | 《補助學校公積金規則》 | 2025-05-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279C!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279C!en) |
+| 279D | 《津貼學校公積金規則》 | 2025-05-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279D!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279D!en) |
+| 279E | 《敎育(海外大專院校)(豁免)令》 (已廢除) | 1997-12-01 | NoLongerInEffect | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279E!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279E!en) |
+| 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap279F!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap279F!en) |
+| 1 | 《釋義及通則條例》 | 2026-07-31 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap1!en) |
+| 221 | 《刑事訴訟程序條例》 | 2026-05-14 | 生效中（InEffect） | [zh-Hant-HK](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) | [en](https://www.elegislation.gov.hk/hk/cap221!en) |
+
+### 6.3 XML provenance（SHA-256）
+
+| Cap | 語言 | 檔案 | 位元組 | SHA-256 |
+|---|---|---|---|---|
+| 279 | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279_20260801000000_zh-Hant_c.xml` | 423223 | `6a20a8defcf2d133fe09a0f3a95c5c90de6d60649c441f85ce13a052e3e73e4e` |
+| 279 | en | `corpus/raw/xml/en/cap_279_20260801000000_en_c.xml` | 496737 | `37ff4f3b6ec94e79d966fe14cfe9d7e382c83905405d8a4a5b351f68e71ec8bf` |
+| 279A | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279A_20260801000000_zh-Hant_c.xml` | 150082 | `02bd696709d5d899e3537bae60e5e39e7237768e7d8f290b07b42d7f69926d01` |
+| 279A | en | `corpus/raw/xml/en/cap_279A_20260801000000_en_c.xml` | 174012 | `9b922c304937c12daefeb3f62837ec123f8defcff1c9997ae9b97f0dd7a52928` |
+| 279B | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279B_20180426000000_zh-Hant_c.xml` | 6835 | `2fcf0b55dcb144556382684c6c61330755cb349055b706cfc315bbbda0eded10` |
+| 279B | en | `corpus/raw/xml/en/cap_279B_20180426000000_en_c.xml` | 6898 | `870bb8c2d0175635a2ddc68b94dd9be0267b3a9a21a6723a9b7fe2c6a8d325cf` |
+| 279C | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279C_20250501000000_zh-Hant_c.xml` | 88217 | `43c22441eee88548f0696c5b2403c0f9d0f0cafe1bbdb6415214e009da9ec9e4` |
+| 279C | en | `corpus/raw/xml/en/cap_279C_20250501000000_en_c.xml` | 107225 | `ad741146b3aa7d64eae6ca8122eaba0144278f02f2b31c89b3276f4bdbbd74ab` |
+| 279D | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279D_20250501000000_zh-Hant_c.xml` | 95178 | `d39318dfbaf7c9640c9a97c5eb045f9ef228048cbe911c778f81333bb9cd965c` |
+| 279D | en | `corpus/raw/xml/en/cap_279D_20250501000000_en_c.xml` | 119827 | `8fe08c4b6eacca51431c5b933e29e0e2550f31ceb3ec32b7331e49fc9062990a` |
+| 279E | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279E_19971201000000_zh-Hant_c.xml` | 2774 | `00ff47ff9f1d35474a5cc574df9c2fb2f895f07be3794000caca16df10c530e5` |
+| 279E | en | `corpus/raw/xml/en/cap_279E_19971201000000_en_c.xml` | 2469 | `70a8c4a32277b5c9d96f1509132d7a3c460ba334925a7ca812bb24d5c6f183d9` |
+| 279F | zh-Hant | `corpus/raw/xml/zh-Hant/cap_279F_20260801000000_zh-Hant_c.xml` | 39529 | `c58d6d8344a24a43b5230ec1591e3a0bd62e26f18467113e2c97b4f495ccde08` |
+| 279F | en | `corpus/raw/xml/en/cap_279F_20260801000000_en_c.xml` | 45457 | `27fa93a54e743dca5c35a24cbba5bef985a6369582c0636366f8d002c1595cc0` |
+| 1 | zh-Hant | `corpus/raw/xml/zh-Hant/cap_1_20260731000000_zh-Hant_c.xml` | 237312 | `ae411d7571f9f3865a1b6651d12d0a3e5e8b6491fdc89503d4ac6455ead74e2b` |
+| 1 | en | `corpus/raw/xml/en/cap_1_20260731000000_en_c.xml` | 281572 | `86616e6ddf268c716fb5a26467a5cb1cb35821a6fb1f3b14b7ede31dd4c589da` |
+| 221 | zh-Hant | `corpus/raw/xml/zh-Hant/cap_221_20260514000000_zh-Hant_c.xml` | 601840 | `72cb6fc4f15c0994afd44772a9e4133e8033642448242a3b13fc00769ec99c4a` |
+| 221 | en | `corpus/raw/xml/en/cap_221_20260514000000_en_c.xml` | 671884 | `34570367b37df2da1cab8ee3ed88e5cdf76a12bca40aa97eabdebada958e04b4` |
+
+### 6.4 引用格式
+
+- 法例：《教育條例》（第279章）第40AL(3)條；Cap. 279 s.40AL(3).
+- 附屬法例：《教育規例》（第279A章）第88(c)條；Cap. 279A s.88(c).
+- 每次引用附 `https://www.elegislation.gov.hk/hk/cap<CAP>!zh-Hant-HK`（英文版 `...!en`）。
+
+### 6.5 限制
+
+- 本報告不涵蓋：事實認定、裁量、判例、法律權威解釋、送達日及期間計算
+  （例如《釋義及通則條例》第 71 條）——此等事項屬 L5，明示留在 kernel 之外。
+- `version_date` 為文本生效日期，不一定等於某一事件適用的歷史版本；歷史適用問題須人手處理。
+- `data/snapshot_manifest.json` 為經審核的期望值真源；`report/FINDINGS.md` 為語言索引，
+  內容以本頁及 `report/FINDINGS.en.md` 為準。
+
+## 七、重現
+
+```bash
+python scripts/pipeline.py   # verify_corpus -> extract -> citation_audit -> gen_lean -> gen_audit -> lake build -> audit.py -> report
+```
+

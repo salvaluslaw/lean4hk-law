@@ -75,7 +75,7 @@ lean4HK_Law/
 │  ├─ gen_lean.py            # JSON + manifest → Lean Generated/{Data,Checks}.lean（缺 index/manifest 即 fail）
 │  ├─ gen_audit.py           # 枚舉 Lean theorem 宣告 → Audit.lean（#print axioms）
 │  ├─ audit.py               # zero-trust 詞法掃描 + exact audit set + axiom audit + 語料對齊
-│  ├─ report.py              # report/FINDINGS.md + data/reports/summary.json（合併 agent_triage）
+│  ├─ report.py              # report/FINDINGS.zh-Hant.md + FINDINGS.en.md + FINDINGS.md（索引）+ summary.json
 │  ├─ pipeline.py            # 一鍵：verify → extract → audit → gen → gen_audit → build → audit.py → report
 │  └─ mcp_server.py          # 只讀 stdio MCP server（5 個 tools）
 ├─ data/
@@ -88,7 +88,9 @@ lean4HK_Law/
 │  └─ reports/summary.json
 ├─ corpus/raw/xml/           # 已抽取官方 XML（en / zh-Hant，phase-1 scope）
 ├─ corpus/staging/           # fetch 候選 snapshot（未 commit；--accept-snapshot 才寫入 raw/xml）
-├─ report/FINDINGS.md        # 候選報告（生成）
+├─ report/FINDINGS.md        # 語言索引（生成；連去下列兩頁）
+├─ report/FINDINGS.zh-Hant.md # 繁體中文報告（含「法源 · Sources」）
+├─ report/FINDINGS.en.md     # English report (with 法源 · Sources)
 ├─ docs/                     # 架構／階梯／缺陷分類／來源／重現／agent pipeline
 ├─ skills/hk-law-lean/       # bot 專屬 skill（同步去 profile + bot\lean4hk-law\skills）
 ├─ tests/test_scripts.py     # 單元測試（含 tests/fixtures/triage_cases.json 標註 fixtures）

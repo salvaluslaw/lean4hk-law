@@ -45,7 +45,9 @@ Next phase（見 scope JSON）：320、444、480、486、487、493、527、592�
 ## 時間點（snapshot）
 
 - 官方 index 有 `UpdatedDateTime`、`pointOfTime`；每個 Cap 有 `version_date`。
-- `report/FINDINGS.md` 開頭會列 snapshot；`data/snapshot_manifest.json` 係經審核嘅期望值真源。
+- `report/FINDINGS.zh-Hant.md`（繁體中文）、`report/FINDINGS.en.md`（English）及 `report/FINDINGS.md`（語言索引）開頭會列 snapshot；
+  兩頁均附「法源 · Sources」一節（官方 e-Legislation 連結、HKeL 資料集端點、XML SHA-256、引用格式及 L5 限制）。
+  `data/snapshot_manifest.json` 係經審核嘅期望值真源。
 - 下載同接受係兩步：`fetch_legislation.py --scope` 只寫 `corpus/staging/` 同 `data/staging/sources_candidate.json`；
   `--accept-snapshot` 才寫入 `corpus/raw/xml/` 同 `data/sources.json`；之後要再 `snapshot_manifest.py --accept`。
 - ⚠️ MT5 時間戳嗰類陷阱唔適用於此；但 e-Legislation 的「version date」係生效日期，

@@ -9,7 +9,7 @@ Stages:
   4. gen_audit  enumerate theorems -> Audit.lean (#print axioms list)
   5. build      lake build (kernel checks)
   6. audit.py   zero-trust lexical scan + exact audit list + axiom audit + parity
-  7. report     report/FINDINGS.md + data/reports/summary.json
+  7. report     report/FINDINGS.zh-Hant.md + FINDINGS.en.md + FINDINGS.md（索引）+ summary.json
 
 Downloading an updated official snapshot is deliberately NOT part of the
 normal loop: `python scripts/fetch_legislation.py --scope` only stages a
