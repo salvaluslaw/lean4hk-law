@@ -38,7 +38,7 @@ python -m unittest discover -s tests -v
 - `scripts/audit.py`：`AUDIT PASSED`（80 theorems，exact audit set + axiom audit + corpus parity）。
 - `scripts/citation_audit.py`（snapshot 2026-12-16）：`findings: 38 … HK-D4 38`，另有 279 條自動 triage 剔除（附原因）。
 - `scripts/report.py`：`report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（語言索引）及 `data/reports/summary.json`；兩頁均含「法源 · Sources」。
-- `tests`：29 tests OK。
+- `tests`：30 tests OK。
 
 ## 版本與 hash
 

@@ -237,6 +237,18 @@ class TestBilingualReport(unittest.TestCase):
         self.assertIn("FINDINGS.en.md", idx)
         self.assertIn("法源 · Sources", idx)
 
+    def test_readmes_are_bilingual_and_include_sources(self):
+        root = ROOT
+        for name in ("README.md", "README.zh-Hant.md", "README.en.md"):
+            text = (root / name).read_text(encoding="utf-8")
+            self.assertIn("法源 · Sources", text, name)
+            self.assertIn("https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK", text, name)
+            self.assertIn("https://www.elegislation.gov.hk/hk/cap279!en", text, name)
+            self.assertIn("data/snapshot_manifest.json", text, name)
+        landing = (root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("README.zh-Hant.md", landing)
+        self.assertIn("README.en.md", landing)
+
 
 if __name__ == "__main__":
     unittest.main()
