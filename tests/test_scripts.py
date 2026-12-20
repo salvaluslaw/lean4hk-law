@@ -250,5 +250,23 @@ class TestBilingualReport(unittest.TestCase):
         self.assertIn("README.en.md", landing)
 
 
+class TestRuleAnchors(unittest.TestCase):
+    def test_all_rule_anchors_match_sources_versions(self):
+        import re
+        lean = (ROOT / "Lean4HKLaw" / "Rules" / "Education.lean").read_text(encoding="utf-8")
+        sources = read_json(ROOT / "data" / "sources.json")
+        anchors = re.findall(
+            r'\{\s*cap\s*:=\s*"([^"]+)",\s*provision\s*:=\s*"([^"]+)",\s*versionDate\s*:=\s*"([^"]+)"\s*\}',
+            lean,
+        )
+        self.assertGreaterEqual(len(anchors), 12)
+        for caps, provision, version in anchors:
+            self.assertTrue(provision)
+            for cap in [c.strip() for c in caps.split("/")]:
+                meta = (sources["caps"].get(cap) or {}).get("zh-Hant")
+                self.assertIsNotNone(meta, f"unknown cap {cap}")
+                self.assertEqual(version, meta["version_date"], f"{cap} {provision} version mismatch")
+
+
 if __name__ == "__main__":
     unittest.main()

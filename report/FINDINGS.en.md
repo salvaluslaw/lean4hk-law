@@ -2,7 +2,7 @@
 
 [繁體中文版](FINDINGS.zh-Hant.md) · [Language index](FINDINGS.md)
 
-Generated: 2026-12-20T20:10:01+08:00 · detector v0.2.0
+Generated: 2026-12-20T20:21:33+08:00 · detector v0.2.0
 
 > **Epistemic status.** Every item in this report is a **review candidate, not a verdict and not legal advice**.
 > The detector only extracts mechanical differences from pinned official text (HKeL open data XML); each candidate

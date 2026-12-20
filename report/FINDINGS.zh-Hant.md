@@ -2,11 +2,11 @@
 
 [English version](FINDINGS.en.md) · [語言索引](FINDINGS.md)
 
-生成時間：2026-12-20T20:10:01+08:00 · 偵測器 v0.2.0
+生成時間：2026-12-20T20:21:33+08:00 · 偵測器 v0.2.0
 
 > **認識論地位**：本報告全部條目均為 **覆核候選（review candidates），並非裁決，亦非法律意見**。
 > 偵測器只從 pinned 官方文本（HKeL open data XML）機械式抽取差異；每條候選必須先由代理閱讀上下文、
-> 對照官方 e-Legislation Verified Copy，公開前更須經人手律師覆核。候選數字係偵測器輸出，
+> 對照官方 e-Legislation Verified Copy，公開前更須經人手律師覆核。候選數字為偵測器輸出，
 > 不代表「已發現多少條法例問題」。
 
 ## 一、範圍（第一階段：香港教學法律）

@@ -152,7 +152,7 @@ def epistemic(data: dict, lang: str) -> list[str]:
         return [
             "> **認識論地位**：本報告全部條目均為 **覆核候選（review candidates），並非裁決，亦非法律意見**。",
             "> 偵測器只從 pinned 官方文本（HKeL open data XML）機械式抽取差異；每條候選必須先由代理閱讀上下文、",
-            "> 對照官方 e-Legislation Verified Copy，公開前更須經人手律師覆核。候選數字係偵測器輸出，",
+            "> 對照官方 e-Legislation Verified Copy，公開前更須經人手律師覆核。候選數字為偵測器輸出，",
             "> 不代表「已發現多少條法例問題」。",
         ]
     return [

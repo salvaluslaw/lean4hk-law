@@ -24,6 +24,10 @@ namespace Lean4HKLaw.Rules.Education
 -- Cap. 221 Schedule 8 — 罪行的罰款級數 (levels of fines)
 -- ============================================================
 
+/-- Provenance anchor: Cap. 221 Schedule 8 (verified against the official XML of 2026-05-14). -/
+def fineLevelAnchor : RuleAnchor :=
+  { cap := "221", provision := "Sch. 8", versionDate := "2026-05-14" }
+
 /-- Fine level → HKD amount, per Cap. 221 Schedule 8. -/
 def fineLevel : Nat → Option Nat
   | 1 => some 2000
@@ -46,6 +50,10 @@ theorem fineLevel_7_none : fineLevel 7 = none := by decide
 -- Cap. 279 s.61 — appeal to the Appeal Board within 21 days
 -- ============================================================
 
+/-- Provenance anchor: Cap. 279 s.61(1) (official XML of 2026-08-01). -/
+def appeal21Anchor : RuleAnchor :=
+  { cap := "279", provision := "s.61(1)", versionDate := "2026-08-01" }
+
 /-- `true` iff an appeal day falls on or after the s.60 notice day and no later
 than 21 days after it (encoded model: day numbers only, inclusive of both ends).
 
@@ -65,6 +73,10 @@ theorem appeal_day22_out_of_time : appealWithin21 100 122 = false := by decide
 -- Cap. 279 s.65 — further appeal to CE in Council within 14 days
 -- ============================================================
 
+/-- Provenance anchor: Cap. 279 s.65 (official XML of 2026-08-01). -/
+def furtherAppeal14Anchor : RuleAnchor :=
+  { cap := "279", provision := "s.65", versionDate := "2026-08-01" }
+
 /-- `true` iff an appeal day falls on or after the s.64 notice day and no later
 than 14 days after it (encoded model; day-of-service and Cap. 1 s.71 day
 counting are not modelled). -/
@@ -80,6 +92,10 @@ theorem further_appeal_day15_late : furtherAppealWithin14 100 115 = false := by 
 -- ============================================================
 -- Cap. 279 s.62(1A),(1B) — composition of an Appeal Board
 -- ============================================================
+
+/-- Provenance anchor: Cap. 279 s.62(1A)–(1C) (official XML of 2026-08-01). -/
+def appealBoardAnchor : RuleAnchor :=
+  { cap := "279", provision := "s.62(1A)-(1C)", versionDate := "2026-08-01" }
 
 /-- s.62(1A): 5 members — the chairman or a deputy chairman + 4 other members. -/
 def appealBoardSize : Nat := 5
@@ -102,6 +118,11 @@ theorem teacher_quorum_not_whole_board :
 -- Cap. 279 s.62(1)(c) — notice of hearing at least 14 days before
 -- ============================================================
 
+/-- Provenance anchor: Cap. 279 s.62(1)(c) (official XML of 2026-08-01). -/
+def hearingNoticeAnchor : RuleAnchor :=
+  { cap := "279", provision := "s.62(1)(c)", versionDate := "2026-08-01" }
+
+/-- s.62(1)(c): notice of the hearing must be given at least 14 days before it. -/
 def hearingNoticeDays : Nat := 14
 
 theorem hearing_notice_14 : hearingNoticeDays = 14 := by decide
@@ -110,7 +131,13 @@ theorem hearing_notice_14 : hearingNoticeDays = 14 := by decide
 -- Cap. 279 s.40AL(3),(4) — IMC sponsor-manager ceiling (60 % rule)
 -- ============================================================
 
-/-- Maximum number of sponsor managers = floor(60 % × max managers). -/
+/-- Provenance anchor: Cap. 279 s.40AL(3)–(4) (official XML of 2026-08-01). -/
+def sponsorCapAnchor : RuleAnchor :=
+  { cap := "279", provision := "s.40AL(3)-(4)", versionDate := "2026-08-01" }
+
+/-- Maximum number of sponsor managers = floor(60 % × max managers).
+`s.40AL(4)` exclusions (alternate managers and s.41 appointees) are not modelled;
+`maxManagers` is the maximum number of managers under the constitution. -/
 def sponsorCap (maxManagers : Nat) : Nat := (60 * maxManagers) / 100
 
 /-- The cap is exact: `sponsorCap n` satisfies the 60 % ceiling and
@@ -128,6 +155,14 @@ theorem sponsorCap_16 : sponsorCap 16 = 9 := by decide
 -- Cap. 279 s.58A — aided schools: no new employment at/after 60
 -- ============================================================
 
+/-- Provenance anchor: Cap. 279 s.58A(1) (official XML of 2026-08-01). -/
+def aidedTeacherAgeAnchor : RuleAnchor :=
+  { cap := "279", provision := "s.58A(1)", versionDate := "2026-08-01" }
+
+/-- s.58A(1): a person aged 60 or more may not commence or continue employment
+as a teacher/principal of an aided school. Not modelled: s.58A(2) exceptions
+(temporary replacement; posts outside the approved teaching staff establishment)
+and permission under s.58B(2)(a). -/
 def aidedTeacherAgeLimit : Nat := 60
 
 theorem s58A_age_limit : aidedTeacherAgeLimit = 60 := by decide
@@ -135,6 +170,10 @@ theorem s58A_age_limit : aidedTeacherAgeLimit = 60 := by decide
 -- ============================================================
 -- Cap. 279 s.30(1A) — manager registration filters
 -- ============================================================
+
+/-- Provenance anchor: Cap. 279 s.30(1A) (official XML of 2026-08-01). -/
+def managerRegistrationAnchor : RuleAnchor :=
+  { cap := "279", provision := "s.30(1A)", versionDate := "2026-08-01" }
 
 /-- s.30(1A)(b): an applicant under 18 may be refused. -/
 def managerMinimumAge : Nat := 18
@@ -183,7 +222,10 @@ inductive ClassSizeRule where
 def classSizeRuleAnchor : RuleAnchor :=
   { cap := "279A", provision := "s.88", versionDate := "2026-08-01" }
 
-/-- Cap. 279A s.88: statutory per-teacher maxima (unless special permission). -/
+/-- Cap. 279A s.88: statutory per-teacher maxima (unless special permission).
+The proviso in s.88 ("except in special cases with the permission of the
+Permanent Secretary" / 「除非在特別情況下並獲得常任秘書長准許」) is not modelled
+case-by-case; cases covered by that proviso would be `permissionDependent`. -/
 def classSizeCap : SchoolKind → ClassSizeRule
   | .earlyChildhood => .capped 20
   | .kindergarten => .capped 30
@@ -206,15 +248,31 @@ theorem classSize_notApplicable_distinct :
 -- Cap. 279A s.19 / s.28 / s.89A — other hard numeric rules
 -- ============================================================
 
+/-- Provenance anchor: Cap. 279A s.19(1) (official XML of 2026-08-01). -/
+def roofPlaygroundAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.19(1)", versionDate := "2026-08-01" }
+
 /-- s.19(1): roof playground — ≤ 60 students at one time under one teacher. -/
 def roofPlaygroundCap : Nat := 60
+
+/-- Provenance anchor: Cap. 279A s.28 (official XML of 2026-08-01). -/
+def workshopAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.28", versionDate := "2026-08-01" }
 
 /-- s.28: school workshop — ≤ 20 students at one time per teacher without approval. -/
 def workshopPerTeacherCap : Nat := 20
 
+/-- Provenance anchor: Cap. 279A s.79 (official XML of 2026-08-01). -/
+def holidayNoticeAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.79", versionDate := "2026-08-01" }
+
 /-- s.79: holiday notice to the Permanent Secretary before 15 August each year. -/
 def holidayNoticeMonth : Nat := 8
 def holidayNoticeDay : Nat := 15
+
+/-- Provenance anchor: Cap. 279A s.89A (official XML of 2026-08-01). -/
+def earlyChildhoodCutoffAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.89A", versionDate := "2026-08-01" }
 
 /-- s.89A: early-childhood classes start and end either both before 1 p.m. or both after. -/
 def earlyChildhoodCutoffHour : Nat := 13
@@ -234,6 +292,12 @@ inductive Offence where
   | cap279A_s102_1 -- level 5 + 1 year
   | cap279A_s102_2 -- $250,000 + 1 year
   deriving DecidableEq, Repr
+
+/-- Provenance anchors: Cap. 279 s.87 and Cap. 279A s.102. -/
+def offenceTier279Anchor : RuleAnchor :=
+  { cap := "279", provision := "s.87", versionDate := "2026-08-01" }
+def offenceTier279AAnchor : RuleAnchor :=
+  { cap := "279A", provision := "s.102", versionDate := "2026-08-01" }
 
 /-- Maximum fine (HKD) for each tier, expressed as a fine level or an explicit sum. -/
 def offenceMaxFine : Offence → Nat

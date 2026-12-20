@@ -1,6 +1,6 @@
 # Lean4HK_Law — Findings / 覆核候選報告
 
-Generated: 2026-12-20T20:10:01+08:00 · detector v0.2.0
+Generated: 2026-12-20T20:21:33+08:00 · detector v0.2.0
 
 | | 繁體中文 | English |
 |---|---|---|
