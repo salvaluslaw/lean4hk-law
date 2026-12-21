@@ -16,7 +16,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | 語料 | 官方 ZIP（英文及繁體中文），已核對官方 `sha256` 及 `fileSize` |
 | Lean | 4.36.0，零外部依賴；88 條 theorem；`lake build` 及 zero-trust audit 通過（無 `sorry`、`native_decide` 或自訂 axiom） |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 291 條（HK-D4 279、HK-D5 12；Cap. 486 佔 55 條）；另 100 條經自動分類剔除 |
+| 覆核候選 | 282 條（HK-D4 279、HK-D5 3；Cap. 486 佔 51 條，已逐條覆核，全部屬翻譯風格，沒有數值差異）；另 102 條經自動分類剔除 |
 | 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查涵蓋 **Cap. 279、279A、486**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
@@ -27,7 +27,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 - **279A s.101**：原中英差異候選查明為官方中文 XML 屬性誤標，抽取器已修正，候選不再出現。
 - **279 s.14／221 s.9B**：paragraph 元素數目不同，純屬 XML 標記差異，內容及編號一致。
 - **279A s.88(c)**：「設有法團校董會學校除外」以獨立類別表示（與「沒有上限」及「未建模」分開），需法律覆核。
-- **Cap. 486（完整 detail：逐條條文、引用圖及 kernel 檢查）**：124 條（1 條已廢除）、6 個附表；舊 26 條 numeric 候選的覆核記錄仍保留於報告。detector v0.4 的現行候選必須重新逐條覆核，不沿用舊結論。
+- **Cap. 486（完整 detail：逐條條文、引用圖及 kernel 檢查）**：124 條（1 條已廢除）、6 個附表；偵測器 v0.4 的 51 條現行候選已逐條覆核，全部屬翻譯風格（中文「一」對英文冠詞等），沒有數值差異；另 4 條引用集候選經抽取器修正後不再出現。舊 26 條覆核記錄只屬歷史，不沿用。
 - 其餘候選必須按報告逐條閱讀上下文；偵測器不自動判定法律意義。
 
 ## 二、法源 · Sources

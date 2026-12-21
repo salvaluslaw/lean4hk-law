@@ -69,6 +69,19 @@
   {
    "class": "HK-D5",
    "cap": "279",
+   "section": "s31",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s30(1)"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
    "section": "s40",
    "decision": "dismissed",
    "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -162,6 +175,20 @@
   {
    "class": "HK-D5",
    "cap": "279",
+   "section": "s58AA",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s40AL(2)(b)",
+     "s55"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
    "section": "s60",
    "decision": "dismissed",
    "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -197,6 +224,20 @@
     "only_en": [
      "s81(b)",
      "s81A(1)"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
+   "section": "s87",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s18(2)",
+     "s72(1)"
     ]
    }
   },
@@ -1138,20 +1179,6 @@
      "s5(3)"
     ],
     "only_en": []
-   }
-  },
-  {
-   "class": "HK-D5",
-   "cap": "486",
-   "section": "s22",
-   "decision": "dismissed",
-   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
-   "detail": {
-    "only_zh": [],
-    "only_en": [
-     "s23(1)(c)",
-     "s25(2)"
-    ]
    }
   },
   {

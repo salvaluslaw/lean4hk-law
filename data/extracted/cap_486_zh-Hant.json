@@ -3192,7 +3192,7 @@
       },
       {
        "section": "s28",
-       "subref": null
+       "subref": "(5)"
       }
      ],
      "target_schedule": null,
@@ -3988,15 +3988,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s23",
-     "target_subref": null,
+     "target_subref": "(1)(c)",
      "targets": [
       {
        "section": "s23",
-       "subref": null
+       "subref": "(1)(c)"
       },
       {
        "section": "s25",
-       "subref": null
+       "subref": "(2)"
       }
      ],
      "target_schedule": null,
@@ -5387,15 +5387,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s35C",
-     "target_subref": null,
+     "target_subref": "(2)(c)",
      "targets": [
       {
        "section": "s35C",
-       "subref": null
+       "subref": "(2)(c)"
       },
       {
        "section": "s35J",
-       "subref": null
+       "subref": "(2)(c)"
       }
      ],
      "target_schedule": null,
@@ -5414,15 +5414,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s35C",
-     "target_subref": null,
+     "target_subref": "(2)(b)(i)",
      "targets": [
       {
        "section": "s35C",
-       "subref": null
+       "subref": "(2)(b)(i)"
       },
       {
        "section": "s35J",
-       "subref": null
+       "subref": "(2)(b)(ii)"
       }
      ],
      "target_schedule": null,
@@ -5460,15 +5460,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s35C",
-     "target_subref": null,
+     "target_subref": "(2)(b)(ii)",
      "targets": [
       {
        "section": "s35C",
-       "subref": null
+       "subref": "(2)(b)(ii)"
       },
       {
        "section": "s35J",
-       "subref": null
+       "subref": "(2)(b)(iv)"
       }
      ],
      "target_schedule": null,
@@ -7997,7 +7997,7 @@
       },
       {
        "section": "s38",
-       "subref": null
+       "subref": "(b)"
       }
      ],
      "target_schedule": null,
@@ -9335,15 +9335,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s18",
-     "target_subref": null,
+     "target_subref": "(1)(b)",
      "targets": [
       {
        "section": "s18",
-       "subref": null
+       "subref": "(1)(b)"
       },
       {
        "section": "s38",
-       "subref": null
+       "subref": "(i)"
       }
      ],
      "target_schedule": null,
@@ -9370,7 +9370,7 @@
       },
       {
        "section": "s38",
-       "subref": null
+       "subref": "(b)"
       }
      ],
      "target_schedule": null,

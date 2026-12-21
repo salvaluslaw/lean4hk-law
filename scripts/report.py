@@ -311,55 +311,97 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
                 L.append(f"- {t.get('class')} Cap. {t.get('cap')} {section_label(t.get('section') or '', lang)} — {d}")
             L.append("")
 
-    # 5. Agent triage
-    if at_items:
-        L.append("## 五、歷史覆核記錄（agent_triage.json）" if zh else "## 5. Historical review records (agent_triage.json)")
+    # 5. Review records (current detector + historical)
+    cur = agent_triage.get("current_reviews") or {}
+    cur_items = cur.get("items") or []
+    if at_items or cur_items:
+        L.append("## 五、覆核記錄（agent_triage.json）" if zh else "## 5. Review records (agent_triage.json)")
         L.append("")
-        if zh:
-            L.append("> 本節保存舊版偵測器的覆核記錄，不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。")
-        else:
-            L.append("> This section preserves reviews from older detector versions; it does not show that current candidates have been reviewed, and old decisions do not apply to current candidates, even when the same ID remains present.")
-        L.append("")
-        ps = (agent_triage.get("summary") or {}).get("precision_sample") or {}
-        if ps:
+        if cur_items:
+            det = cur.get("detector_version") or "?"
             if zh:
-                L.append(
-                    f"歷史精確度抽樣：偵測器 {ps.get('detector')}（當時母體 {ps.get('population')} 條）抽樣 {ps.get('sampled')} 條；"
-                    f"確認候選 {ps.get('confirmed_candidate')}、剔除 {ps.get('dismissed')}"
-                    f"（其中 {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} 條經 normaliser 修正後已消失）"
-                    f" — 估計精確度約 {ps.get('precision_estimate')}（樣本小，僅供參考）。"
-                )
-            else:
-                L.append(
-                    f"Historical precision sample: detector {ps.get('detector')} (then-current population {ps.get('population')}) sampled {ps.get('sampled')}; "
-                    f"confirmed {ps.get('confirmed_candidate')}, dismissed {ps.get('dismissed')} "
-                    f"(of which {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} disappeared after the normaliser fix)"
-                    f" — estimated precision about {ps.get('precision_estimate')} (small n, indicative only)."
-                )
-            if ps.get("note"):
+                L.append(f"### 5.1 現行候選覆核記錄（detector v{det}；Cap. 486）")
                 L.append("")
-                L.append(ps["note"])
-            L.append("")
-        if zh:
-            L.append(f"覆核者：{agent_triage.get('reviewer')} · 覆核日期：{agent_triage.get('generated_at')}")
-        else:
-            L.append(f"Reviewer: {agent_triage.get('reviewer')} · Reviewed: {agent_triage.get('generated_at')}")
-        L.append("")
-        for it in at_items:
-            dec = DECISION_LABELS[lang].get(it.get("decision"), it.get("decision"))
-            L.append(f"- **{it['id']}** → `{dec}` — {it.get('reason')}")
-            if it["id"] not in active_ids:
-                L.append("  - " + ("註：此項已不在現行候選清單（見上述原因）。" if zh
-                                   else "Note: no longer present in the current candidate list (see reason above)."))
-            if it.get("reviewed_at"):
-                L.append(f"  - {'覆核日期' if zh else 'Reviewed'}: {it['reviewed_at']}")
-            zurl = it.get("evidence_url") or official_url(sources, it.get("cap", ""), "zh-Hant")
-            eurl = it.get("evidence_url_en") or official_url(sources, it.get("cap", ""), "en")
-            if zh:
-                L.append(f"  - 法源 · Sources：[中文官方文本]({zurl}) · [英文官方文本]({eurl})")
+                L.append("> 本小節為代理對現行偵測器輸出候選的逐條覆核記錄，只屬覆核記錄，並非裁決或法律意見；"
+                         "公開前仍須人手律師覆核。已不在現行候選清單的條目註明 resolved 原因。")
             else:
-                L.append(f"  - 法源 · Sources: [Chinese official text]({zurl}) · [English official text]({eurl})")
-        L.append("")
+                L.append(f"### 5.1 Current candidate reviews (detector v{det}; Cap. 486)")
+                L.append("")
+                L.append("> These are the agent's item-by-item review records for candidates produced by the current detector; "
+                         "they are review records only, not verdicts and not legal advice, and human lawyer review is still required. "
+                         "Items no longer present in the current candidate list carry a 'resolved' reason.")
+            L.append("")
+            if zh:
+                L.append(f"覆核者：{cur.get('reviewer') or agent_triage.get('reviewer')} · 覆核日期：{cur.get('reviewed_at') or '?'} · "
+                         f"偵測器 v{det} · 共 {len(cur_items)} 條")
+            else:
+                L.append(f"Reviewer: {cur.get('reviewer') or agent_triage.get('reviewer')} · Reviewed: {cur.get('reviewed_at') or '?'} · "
+                         f"detector v{det} · {len(cur_items)} items")
+            L.append("")
+            for it in cur_items:
+                dec = DECISION_LABELS[lang].get(it.get("decision"), it.get("decision"))
+                L.append(f"- **{it['id']}** → `{dec}` — {it.get('reason')}")
+                if it["id"] not in active_ids:
+                    L.append("  - " + ("註：此項已不在現行候選清單（見上述 resolved 原因）。" if zh
+                                       else "Note: no longer present in the current candidate list (see the resolved reason above)."))
+                if it.get("reviewed_at"):
+                    L.append(f"  - {'覆核日期' if zh else 'Reviewed'}: {it['reviewed_at']}")
+                zurl = it.get("evidence_url") or official_url(sources, it.get("cap", ""), "zh-Hant")
+                eurl = it.get("evidence_url_en") or official_url(sources, it.get("cap", ""), "en")
+                if zh:
+                    L.append(f"  - 法源 · Sources：[中文官方文本]({zurl}) · [英文官方文本]({eurl})")
+                else:
+                    L.append(f"  - 法源 · Sources: [Chinese official text]({zurl}) · [English official text]({eurl})")
+            L.append("")
+        if at_items:
+            L.append("### 5.2 歷史覆核記錄（舊版偵測器；不適用於現行候選）" if zh
+                     else "### 5.2 Historical review records (older detectors; do not apply to current candidates)")
+            L.append("")
+            if zh:
+                L.append("> 本小節保存舊版偵測器的覆核記錄，不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。")
+            else:
+                L.append("> This subsection preserves reviews from older detector versions; it does not show that current candidates have been reviewed, and old decisions do not apply to current candidates, even when the same ID remains present.")
+            L.append("")
+            ps = (agent_triage.get("summary") or {}).get("precision_sample") or {}
+            if ps:
+                if zh:
+                    L.append(
+                        f"歷史精確度抽樣：偵測器 {ps.get('detector')}（當時母體 {ps.get('population')} 條）抽樣 {ps.get('sampled')} 條；"
+                        f"確認候選 {ps.get('confirmed_candidate')}、剔除 {ps.get('dismissed')}"
+                        f"（其中 {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} 條經 normaliser 修正後已消失）"
+                        f" — 估計精確度約 {ps.get('precision_estimate')}（樣本小，僅供參考）。"
+                    )
+                else:
+                    L.append(
+                        f"Historical precision sample: detector {ps.get('detector')} (then-current population {ps.get('population')}) sampled {ps.get('sampled')}; "
+                        f"confirmed {ps.get('confirmed_candidate')}, dismissed {ps.get('dismissed')} "
+                        f"(of which {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} disappeared after the normaliser fix)"
+                        f" — estimated precision about {ps.get('precision_estimate')} (small n, indicative only)."
+                    )
+                if ps.get("note"):
+                    L.append("")
+                    L.append(ps["note"])
+                L.append("")
+            if zh:
+                L.append(f"覆核者：{agent_triage.get('reviewer')} · 覆核日期：{agent_triage.get('generated_at')}")
+            else:
+                L.append(f"Reviewer: {agent_triage.get('reviewer')} · Reviewed: {agent_triage.get('generated_at')}")
+            L.append("")
+            for it in at_items:
+                dec = DECISION_LABELS[lang].get(it.get("decision"), it.get("decision"))
+                L.append(f"- **{it['id']}** → `{dec}` — {it.get('reason')}")
+                if it["id"] not in active_ids:
+                    L.append("  - " + ("註：此項已不在現行候選清單（見上述原因）。" if zh
+                                       else "Note: no longer present in the current candidate list (see reason above)."))
+                if it.get("reviewed_at"):
+                    L.append(f"  - {'覆核日期' if zh else 'Reviewed'}: {it['reviewed_at']}")
+                zurl = it.get("evidence_url") or official_url(sources, it.get("cap", ""), "zh-Hant")
+                eurl = it.get("evidence_url_en") or official_url(sources, it.get("cap", ""), "en")
+                if zh:
+                    L.append(f"  - 法源 · Sources：[中文官方文本]({zurl}) · [英文官方文本]({eurl})")
+                else:
+                    L.append(f"  - 法源 · Sources: [Chinese official text]({zurl}) · [English official text]({eurl})")
+            L.append("")
 
     # 6. Sources section (法源 · Sources)
     if zh:
@@ -466,6 +508,9 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
 def render_index(data: dict, agent_triage: dict, counts: dict) -> str:
     at_items = agent_triage.get("items") or []
     dec = Counter(i.get("decision") for i in at_items)
+    cur = agent_triage.get("current_reviews") or {}
+    cur_items = cur.get("items") or []
+    cdec = Counter(i.get("decision") for i in cur_items)
     L: list[str] = []
     L.append("# Lean4HK_Law — Findings / 覆核候選報告")
     L.append("")
@@ -476,6 +521,10 @@ def render_index(data: dict, agent_triage: dict, counts: dict) -> str:
     L.append(f"| 報告頁 / Report page | [FINDINGS.zh-Hant.md]({TARGET_FILE['zh-Hant']}) | [FINDINGS.en.md]({TARGET_FILE['en']}) |")
     L.append(f"| 覆核候選 / Candidates | {counts['findings']} | {counts['findings']} |")
     L.append(f"| 自動剔除 / Auto-dismissed | {counts['triage_dismissed']} | {counts['triage_dismissed']} |")
+    if cur_items:
+        L.append(f"| 現行候選覆核（detector v{cur.get('detector_version')}；Cap. 486） / Current candidate reviews | {len(cur_items)}"
+                 f"（確認 {cdec.get('confirmed_candidate', 0)}／剔除 {cdec.get('dismissed', 0)}） | "
+                 f"{len(cur_items)} (confirmed {cdec.get('confirmed_candidate', 0)} / dismissed {cdec.get('dismissed', 0)}) |")
     L.append(f"| 歷史覆核記錄 / Historical review records | {len(at_items)}"
              f"（確認 {dec.get('confirmed_candidate', 0)}／剔除 {dec.get('dismissed', 0)}） | "
              f"{len(at_items)} (confirmed {dec.get('confirmed_candidate', 0)} / dismissed {dec.get('dismissed', 0)}) |")
@@ -483,6 +532,10 @@ def render_index(data: dict, agent_triage: dict, counts: dict) -> str:
     L.append("> 歷史覆核記錄不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。")
     L.append("> Historical review records do not show that current candidates have been reviewed; old decisions do not apply to current candidates, even when the same ID remains present.")
     L.append("")
+    if cur_items:
+        L.append("> 現行候選覆核記錄為代理對現行偵測器輸出候選的逐條覆核，只屬覆核記錄，並非裁決或法律意見；公開前仍須人手律師覆核。")
+        L.append("> Current candidate reviews are the agent's item-by-item review records for the current detector's candidates; they are not verdicts and not legal advice, and human lawyer review is still required.")
+        L.append("")
     L.append("> 兩頁均附 **「法源 · Sources」** 一節：官方 e-Legislation 連結、HKeL 資料集端點、XML SHA-256、引用格式及 L5 限制。")
     L.append("> Both language pages include a **法源 · Sources** section: official e-Legislation links, HKeL dataset")
     L.append("> endpoints, XML SHA-256 provenance, citation format and L5 limitations.")
@@ -508,6 +561,10 @@ def main() -> None:
     precision_sample = agent_triage.get("summary", {}).get("precision_sample")
     if precision_sample is not None:
         precision_sample = {**precision_sample, "historical": True, "applies_to_current_candidates": False}
+    cur_reviews = agent_triage.get("current_reviews") or {}
+    cur_items = cur_reviews.get("items") or []
+    cur_decisions = Counter(i.get("decision") for i in cur_items)
+    cur_ids = {i.get("id") for i in cur_items}
     summary = {
         "generated_at": data.get("generated_at") or "unknown",
         "detector_version": data.get("detector_version"),
@@ -516,8 +573,20 @@ def main() -> None:
         "epistemic_status": data.get("epistemic_status"),
         "counts": {"findings": len(items), "by_class": dict(sorted(by_class.items())),
                    "by_cap": dict(sorted(by_cap.items())), "triage_dismissed": len(triage),
+                   "current_triage_items": len(cur_items),
                    "historical_agent_triage_items": len(at_items)},
         "auto_triage_reasons": dict(by_reason),
+        "current_reviews": {
+            "detector_version": cur_reviews.get("detector_version"),
+            "reviewed_at": cur_reviews.get("reviewed_at"),
+            "items": len(cur_items),
+            "in_current_findings": sum(1 for f in items if f["id"] in cur_ids),
+            "by_decision": dict(sorted(cur_decisions.items())),
+            "scope_note": {
+                "zh-Hant": "代理對現行偵測器輸出候選的逐條覆核記錄；只屬覆核記錄，並非裁決或法律意見。",
+                "en": "Agent review records for candidates produced by the current detector; review records only, not verdicts and not legal advice.",
+            },
+        },
         "historical_agent_triage_precision_sample": precision_sample,
         "historical_agent_triage_scope": {
             "zh-Hant": "僅屬歷史覆核記錄；不表示現行候選已覆核，舊決定不適用於現行候選。",

@@ -16,7 +16,7 @@
 
 | Cap | 法例名稱 | 版本日期 | 條文數（中／英） | 候選數 | Lean 覆蓋 |
 |---|---|---|---|---|---|
-| 279 | 《教育條例》 | 2026-08-01 | 165 / 165 | 55 | 完整 section detail ＋引用圖＋kernel 檢查 |
+| 279 | 《教育條例》 | 2026-08-01 | 165 / 165 | 50 | 完整 section detail ＋引用圖＋kernel 檢查 |
 | 279A | 《教育規例》 | 2026-08-01 | 115 / 115 | 17 | 完整 section detail ＋引用圖＋kernel 檢查 |
 | 279B | 《敎育(豁免)令》 | 2018-04-26 | 2 / 2 | 0 | 僅條文數量＋狀態 |
 | 279C | 《補助學校公積金規則》 | 2025-05-01 | 23 / 23 | 15 | 僅條文數量＋狀態 |
@@ -25,17 +25,17 @@
 | 279F | 《教育(豁免)(提供非正規課程的私立學校)令》 | 2026-08-01 | 7 / 7 | 0 | 僅條文數量＋狀態 |
 | 1 | 《釋義及通則條例》 | 2026-07-31 | 121 / 121 | 33 | 僅條文數量＋狀態 |
 | 221 | 《刑事訴訟程序條例》 | 2026-05-14 | 266 / 266 | 104 | 僅條文數量＋狀態 |
-| 486 | 《個人資料(私隱)條例》 | 2022-10-01 | 124 / 124 | 55 | 完整 section detail ＋引用圖＋kernel 檢查 |
+| 486 | 《個人資料(私隱)條例》 | 2022-10-01 | 124 / 124 | 51 | 完整 section detail ＋引用圖＋kernel 檢查 |
 
 ## 二、候選統計
 
 | 類別 | 數量 |
 |---|---|
 | HK-D4 中英文本差異 — 結構／數字（bilingual structural / numeric divergence） | 279 |
-| HK-D5 中英文本引用集差異（bilingual reference-set divergence） | 12 |
-| 已自動剔除（triage log，附原因） | 100 |
+| HK-D5 中英文本引用集差異（bilingual reference-set divergence） | 3 |
+| 已自動剔除（triage log，附原因） | 102 |
 
-自動剔除原因分類：XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 × 87；官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 × 11；保留條文／廢除條文語境中的歷史引用 × 2
+自動剔除原因分類：XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 × 89；官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 × 11；保留條文／廢除條文語境中的歷史引用 × 2
 
 > 每個候選的 `id` 為穩定 slug（class-cap-section-subtype），重跑 pipeline 不會重新編號。
 > `data/findings/agent_triage.json` 保存歷史抽樣覆核記錄（覆核者、理由、官方 evidence URL、決定）；舊決定不適用於現行候選。
@@ -1163,26 +1163,6 @@
 
 ### HK-D5 中英文本引用集差異（bilingual reference-set divergence）
 
-- **HK-D5-279-s31-internal_ref_set_divergence** — Cap. 279 第 31 條 · `internal_ref_set_divergence` · {"only_zh": ["s39", "s40AK"], "only_en": ["s30(1)", "s39(2)(a)", "s40AK(1)(b)(i)"]}
-  - 中文原文：31.取消校董註冊的理由(1)常任秘書長可在以下情況取消任何學校校董的註冊 —— (a)如該人在任何社團或分支機構中屬《社團條例》(第151章)第2條所界定的幹事，而該社團或該分支機構的註冊或註冊豁免已根據該條例第5D條取消，或保安局局長已根據該條例第8條禁止該社團或該分支機構運作或繼續運作； (ab)如保安局局長已根據《維護國家安全條例》(2024年第6號)第60(1)或(2)條，就該條例第58條所界定的組織作出命令，而該人在緊接該項
-  - 英文原文：31.Grounds for cancellation of registration of manager(1)The Permanent Secretary may cancel the registration of a manager of a school— (a)if the person has been an office-bearer, as defined in section 2 of the Societies
-  - **法源 · Sources**：《教育條例》（第 279 章）第 31 條；Cap. 279 s.31（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
-- **HK-D5-279-s40AS-internal_ref_set_divergence** — Cap. 279 第 40AS 條 · `internal_ref_set_divergence` · {"only_zh": ["s56", "s57"], "only_en": ["s56(1)(d)", "s57(1)(d)"]}
-  - 中文原文：40AS.適用於替代校董的條文(1)除本條另有規定外，替代校董就各方面而言須被視為校董。(2)除非有以下情況出現，否則學校的替代辦學團體校董不得就任何須由法團校董會藉投票議決的事宜投票 ——(a)(如屬須在該會會議上議決的事宜)該校的任何辦學團體校董缺席該會議；(b)(如屬須以其他方式議決的事宜)該校的任何辦學團體校董因任何理由不能就該事宜投票。(3)除非有以下情況出現，否則學校的替代教員校董不得就任何須由法團校董會藉投票議決的事宜投票
-  - 英文原文：40AS.Provisions applicable to alternate managers(1)Subject to this section, an alternate manager shall for all purposes be regarded as a manager.(2)An alternate sponsoring body manager of a school shall not vote on any m
-  - **法源 · Sources**：《教育條例》（第 279 章）第 40AS 條；Cap. 279 s.40AS（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
-- **HK-D5-279-s40AT-internal_ref_set_divergence** — Cap. 279 第 40AT 條 · `internal_ref_set_divergence` · {"only_zh": ["s40BM", "s40BW"], "only_en": ["s40BM(1)(a)", "s40BW(1)(a)"]}
-  - 中文原文：40AT.註冊為校董的申請的批註如某人根據本部獲提名註冊為某學校的校董而他申請註冊為該校校董，其申請書須 ——(a)由提名他的團體或人批註；及(b)(如他名列第40BM(1)(a)或40BW(1)(a)條提述的建議的校董的名單)由有關辦學團體以常任秘書長指明的方式批註。
-  - 英文原文：40AT.Endorsement of application for registration as managerIf a person is nominated for registration as a manager of a school under this Part and he applies for such registration, his application shall be—(a)endorsed by
-  - **法源 · Sources**：《教育條例》（第 279 章）第 40AT 條；Cap. 279 s.40AT（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
-- **HK-D5-279-s58AA-internal_ref_set_divergence** — Cap. 279 第 58AA 條 · `internal_ref_set_divergence` · {"only_zh": ["s53", "s57"], "only_en": ["s40AL(2)(b)", "s53(1)", "s53(2)", "s55", "s57(1)", "s57(2)"]}
-  - 中文原文：58AA.獲推薦的人執行校長的職能(1)任何並非某學校校長但已根據第53(1)或57(1)條獲推薦為該校校長的教員，在他仍屬檢定教員或准用教員的期間，可在該推薦 ——(a)根據第53(2)或57(2)條(視屬何情況而定)獲得批准之前；或(b)根據第54條被拒絕之前，執行該校校長的職能。(2)任何根據第(1)款執行校長職能的教員，就本條例(第40AL(2)(b)、55及56條除外)而言須視為校長。
-  - 英文原文：58AA.Performance of functions of principal by candidate(1)A teacher who is not a principal of a school and who has been recommended under section 53(1) or 57(1) for approval to be the principal of the school may, as long
-  - **法源 · Sources**：《教育條例》（第 279 章）第 58AA 條；Cap. 279 s.58AA（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
-- **HK-D5-279-s87-internal_ref_set_divergence** — Cap. 279 第 87 條 · `internal_ref_set_divergence` · {"only_zh": ["s81A"], "only_en": ["s18(2)", "s72(1)", "s81A(1A)"]}
-  - 中文原文：87.罪行及刑罰(1A)在不損害對任何其他人提出檢控的原則下，法團校董會無須對本條例所訂的罪行負上法律責任。 (1)任何人如 ——(a)屬非註冊學校或非臨時註冊學校的擁有人或教員； (aa)管理或參與管理一間未經註冊或臨時註冊的學校； (b)屬違反第19(1)條而營辦的不設法團校董會學校的擁有人或校董； (c)違反第27條； (d)妨礙 ——(i)常任秘書長或督學視察或企圖視察學校； (ii)根據第41(1)條委任的校董執行其作為校董的
-  - 英文原文：87.Offences and penalties(1A)Without prejudice to the prosecution of any other person, an incorporated management committee is not to be held liable for any offence under this Ordinance. (1)Any person who—(a)is an owner
-  - **法源 · Sources**：《教育條例》（第 279 章）第 87 條；Cap. 279 s.87（版本 2026-08-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap279!en) · XML SHA-256 `6a20a8defcf2`（中）／`37ff4f3b6ec9`（英）
 - **HK-D5-1-s86-internal_ref_set_divergence** — Cap. 1 第 86 條 · `internal_ref_set_divergence` · {"only_zh": ["s85(7)"], "only_en": []}
   - 中文原文：86.為第85條所訂手令而訂定的進一步條文(1)除第85(7)條適用的手令外，根據第85條發出的手令須 ——(a)指明申請人的姓名及發出手令的法院；(b)載有一項陳述，列明 ——(i)憑藉該條第(6)款而適用的手令條款；(ii)根據第87條而賦予於指明期間內申請立即交還根據手令檢取的新聞材料的權利，以及該條所規定沒有如此申請的後果。(2)執行或尋求執行該手令的人須遵從下述規定 ——(a)如所進入的處所的佔用人在場，則將該手令的副本交給該
   - 英文原文：86.Further provision for warrants under section 85(1)A warrant issued under section 85, other than a warrant to which subsection (7) of that section applies, shall—(a)specify the name of the applicant and the court issui
@@ -1195,22 +1175,6 @@
   - 中文原文：83.判決根據第82條提出的上訴得直的理由(1)除本條例另有規定外，上訴法庭如認為有以下情況，須判決針對定罪的上訴得直 ——(a)在案件的所有情況下，定罪並不穩妥或並不令人滿意而應予作廢；或 (b)因曾就任何法律問題作出錯誤決定的理由，主審法庭的判決應予作廢；或(c)在審訊過程中有重大的不當之處，而在任何其他情況下，上訴法庭須駁回上訴：但如上訴法庭認為實際上並無司法不公，則即使上訴法庭認為就上訴中所提出的論點或會作出對上訴人有利的決定，
   - 英文原文：83.Grounds for allowing appeal under section 82(1)Except as provided by this Ordinance, the Court of Appeal shall allow an appeal against conviction if it thinks—(a)that the conviction should be set aside on the ground t
   - **法源 · Sources**：《刑事訴訟程序條例》（第 221 章）第 83 條；Cap. 221 s.83（版本 2026-05-14）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap221!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap221!en) · XML SHA-256 `72cb6fc4f15c`（中）／`34570367b37d`（英）
-- **HK-D5-486-s19-internal_ref_set_divergence** — Cap. 486 第 19 條 · `internal_ref_set_divergence` · {"only_zh": ["s28"], "only_en": ["s28(5)"]}
-  - 中文原文：19.依從查閱資料要求(1)在符合第(2)款及第20及28(5)條的規定下，資料使用者須在收到由某人提出的查閱資料要求後的40日內，以下列方式，依從該項要求 ——(a)如該資料使用者持有屬該項要求的標的之個人資料 ——(i)以書面告知提出要求者該資料使用者持有該資料；及(ii)提供一份該資料的複本；或(b)如該資料使用者並無持有屬該項要求的標的之個人資料，以書面告知提出要求者該資料使用者並無持有該資料。 (1A)儘管有第(1)(b)款的
-  - 英文原文：19.Compliance with data access request(1)Subject to subsection (2) and sections 20 and 28(5), a data user must comply with a data access request within 40 days after receiving the request by—(a)if the data user holds any
-  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 19 條；Cap. 486 s.19（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
-- **HK-D5-486-s35A-internal_ref_set_divergence** — Cap. 486 第 35A 條 · `internal_ref_set_divergence` · {"only_zh": ["s35C", "s35J"], "only_en": ["s35C(2)(b)(i)", "s35C(2)(b)(ii)", "s35C(2)(c)", "s35J(2)(b)(ii)", "s35J(2)(b)(iv)", "s35J(2)(c)"]}
-  - 中文原文：35A.第6A部的釋義(1)在本部中 ——同意 (consent)就在直接促銷中使用個人資料而言，或就提供個人資料以供在直接促銷中使用而言，包括表示不反對該項使用或提供；回應途徑 (response channel)指由資料使用者根據第35C(2)(c)或35J(2)(c)條向資料當事人提供的途徑； 直接促銷 (direct marketing)指透過直接促銷方法 —— (a)要約提供貨品、設施或服務，或為該等貨品、設施或服務可予提供而
-  - 英文原文：35A.Interpretation of Part 6A(1)In this Part—consent (同意), in relation to a use of personal data in direct marketing or a provision of personal data for use in direct marketing, includes an indication of no objection to
-  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 35A 條；Cap. 486 s.35A（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
-- **HK-D5-486-s51A-internal_ref_set_divergence** — Cap. 486 第 51A 條 · `internal_ref_set_divergence` · {"only_zh": ["s38"], "only_en": ["s38(b)"]}
-  - 中文原文：51A.執行司法職能(1)由法院、裁判官或司法人員在執行司法職能的過程中持有的個人資料，獲豁免而不受各保障資料原則、第4及5部及第36及38(b)條的條文所管限。(2)在本條中 ——司法人員 (judicial officer)具有《司法人員推薦委員會條例》(第92章)第2條給予該詞的涵義。
-  - 英文原文：51A.Performance of judicial functions(1)Personal data held by a court, a magistrate or a judicial officer in the course of performing judicial functions is exempt from the provisions of the data protection principles and
-  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 51A 條；Cap. 486 s.51A（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
-- **HK-D5-486-s61-internal_ref_set_divergence** — Cap. 486 第 61 條 · `internal_ref_set_divergence` · {"only_zh": ["s18", "s38"], "only_en": ["s18(1)(b)", "s38(b)", "s38(i)"]}
-  - 中文原文：61.新聞(1)由 ——(a)其業務或部分業務包含新聞活動的資料使用者持有；及(b)該使用者純粹為該活動(及任何直接有關的活動)的目的而持有， 的個人資料，獲豁免而 ——(i)不受第6保障資料原則及第18(1)(b)及38(i)條的條文所管限，除非及直至該資料已發表或播放(不論在何處或藉何方法)； (ii)不受第36及38(b)條的條文所管限。(2)在以下情況，個人資料獲豁免而不受第3保障資料原則的條文所管限 ——(a)該資料的使用包含
-  - 英文原文：61.News(1)Personal data held by a data user—(a)whose business, or part of whose business, consists of a news activity; and(b)solely for the purpose of that activity (or any directly related activity), is exempt from the
-  - **法源 · Sources**：《個人資料(私隱)條例》（第 486 章）第 61 條；Cap. 486 s.61（版本 2022-10-01）— [中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en) · XML SHA-256 `42aaccf483c2`（中）／`57189e97b8cb`（英）
 
 ## 四、自動剔除記錄（triage log，附原因）
 
@@ -1218,15 +1182,16 @@
 
 | 原因 | 數量 |
 |---|---|
-| XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 | 87 |
+| XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹 | 89 |
 | 官方 XML 的 subsection @name 屬性與顯示 <num> 標籤不符；抽取器採用顯示標籤 | 11 |
 | 保留條文／廢除條文語境中的歷史引用 | 2 |
 
-### XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹（87）
+### XML <ref> 標記不對稱：差異條號其實中英文本兩邊都有，只是其中一種語言用 <ref> 包裹（89）
 
 - HK-D5 Cap. 279 第 100 條 — {"only_zh": [], "only_en": ["s23", "s26"]}
 - HK-D5 Cap. 279 第 20 條 — {"only_zh": [], "only_en": ["s12(2)"]}
 - HK-D5 Cap. 279 第 22 條 — {"only_zh": [], "only_en": ["s14(1)(b)", "s21(2)"]}
+- HK-D5 Cap. 279 第 31 條 — {"only_zh": [], "only_en": ["s30(1)"]}
 - HK-D5 Cap. 279 第 40 條 — {"only_zh": ["s38(1)"], "only_en": []}
 - HK-D5 Cap. 279 第 40AR 條 — {"only_zh": [], "only_en": ["s22", "s31"]}
 - HK-D5 Cap. 279 第 40AV 條 — {"only_zh": [], "only_en": ["s40AQ(2)(a)"]}
@@ -1234,9 +1199,11 @@
 - HK-D5 Cap. 279 第 40BY 條 — {"only_zh": ["s40BX"], "only_en": []}
 - HK-D5 Cap. 279 第 51 條 — {"only_zh": [], "only_en": ["s46(a)"]}
 - HK-D5 Cap. 279 第 52 條 — {"only_zh": [], "only_en": ["s47(b)", "s51(1)(b)"]}
+- HK-D5 Cap. 279 第 58AA 條 — {"only_zh": [], "only_en": ["s40AL(2)(b)", "s55"]}
 - HK-D5 Cap. 279 第 60 條 — {"only_zh": [], "only_en": ["s9(3)"]}
 - HK-D5 Cap. 279 第 72A 條 — {"only_zh": [], "only_en": ["s30(2)", "s31(2A)"]}
 - HK-D5 Cap. 279 第 81B 條 — {"only_zh": [], "only_en": ["s81(b)", "s81A(1)"]}
+- HK-D5 Cap. 279 第 87 條 — {"only_zh": [], "only_en": ["s18(2)", "s72(1)"]}
 - HK-D5 Cap. 279A 第 101 條 — {"only_zh": ["s61", "s92(9)"], "only_en": []}
 - HK-D5 Cap. 279A 第 102 條 — {"only_zh": ["s87(2)"], "only_en": []}
 - HK-D5 Cap. 279A 第 22B 條 — {"only_zh": ["s21", "s22A"], "only_en": []}
@@ -1294,7 +1261,6 @@
 - HK-D5 Cap. 221 第 83W 條 — {"only_zh": [], "only_en": ["s83A", "s83B"]}
 - HK-D5 Cap. 221 第 9I 條 — {"only_zh": [], "only_en": ["s9H(2)"]}
 - HK-D5 Cap. 486 第 11A 條 — {"only_zh": ["s5(3)"], "only_en": []}
-- HK-D5 Cap. 486 第 22 條 — {"only_zh": [], "only_en": ["s23(1)(c)", "s25(2)"]}
 - HK-D5 Cap. 486 第 28 條 — {"only_zh": [], "only_en": ["s19(3)(c)(iv)"]}
 - HK-D5 Cap. 486 第 35H 條 — {"only_zh": [], "only_en": ["s35C", "s35E"]}
 - HK-D5 Cap. 486 第 35M 條 — {"only_zh": [], "only_en": ["s35J", "s35K"]}
@@ -1331,9 +1297,187 @@
 - HK-D2 Cap. 279 第 100 條 — {"target": "23", "lang": "en", "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("}
 - HK-D2 Cap. 279 第 100 條 — {"target": "26", "lang": "en", "ref_text": "sections 23 to 26 of this Ordinance by the Education (Amendment) Ordinance 1993 ("}
 
-## 五、歷史覆核記錄（agent_triage.json）
+## 五、覆核記錄（agent_triage.json）
 
-> 本節保存舊版偵測器的覆核記錄，不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。
+### 5.1 現行候選覆核記錄（detector v0.4.0；Cap. 486）
+
+> 本小節為代理對現行偵測器輸出候選的逐條覆核記錄，只屬覆核記錄，並非裁決或法律意見；公開前仍須人手律師覆核。已不在現行候選清單的條目註明 resolved 原因。
+
+覆核者：lean4hk-law (agent review; model deepseek-flash) — automated candidate triage, NOT legal advice; publishes need human lawyer review · 覆核日期：2026-12-21 · 偵測器 v0.4.0 · 共 55 條
+
+- **HK-D4-486-s2-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 一-classifier phrases 「就1項視察」「就1項投訴」「由1項投訴引發」「代表1名個人」「每1日」「1名個人」「1名在世的個人」「該系統1部分」「另1人」「如1個人」 render en indefinite articles or idioms ('an inspection', 'a complaint', 'on behalf of an individual', 'every day', 'an individual', 'a living individual', 'part of the system', 'another person', 'a person'). All cited statutory numbers (section 1, Schedule 1, Part 1, Cap. 571, 1 or more purposes) match.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s5-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「設立1名…職位」 corresponds to en 'the office of Privacy Commissioner' (no numeral); zh 「委任1人為專員」 corresponds to en 'appoint a person'; the 5-year term and 1 further period of 5 years agree.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s7-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「委任1人署理專員職位」 corresponds to en 'appoint a person to act as Commissioner'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s11-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「設立1個委員會」 corresponds to en 'established a committee' (indefinite article); both numeric memberships (not less than 1 / not more than 1) match.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s12-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「該等守則的1部分」 (twice) corresponds to en 'a part of such a code'; no numeric value differs.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s14-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「呈交1份申報表」「最少刊登1次公告」「本款的文本1份」「1項摘要」 correspond to en 'register', 'at least once', 'a copy', 'a statement'. The numeric items agree (3 months, not less than 1 Chinese and 1 English newspaper, first of those notices); zh 「1份或1份以上」/「1份或多於1份」 both render en 'not less than 1'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s15-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「維持1份…登記冊」「每1名」「本款的文本1份」「1項摘要」 correspond to en 'a register', 'each', 'a copy', 'a statement'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s18-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「代表1名個人」「提供1份該資料的複本」 (twice) 「單1項要求」 correspond to en 'on behalf of an individual', 'a copy of such data', 'a single request'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s20-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1名個人」 (repeated) renders en 'another individual'; zh 「多於1名」 matches en '1 or more relevant persons' and zh 「多於2項」 matches en '2 or more similar requests'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s22-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「接獲1項改正資料要求」 corresponds to en 'receipt of a data correction request'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s23-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「複本1份」 (twice) and 「附同1份…書面通知」 correspond to en 'a copy of the data as so corrected' and 'a notice in writing'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s24-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 (repeated) renders en 'another individual'; zh 「2項要求是由同1人提出的」 corresponds to en 'the requestor is the same person as the requestor in respect of the data access request'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s25-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1項意見表達」「作1項…附註」「附註的複本1份」「斷言1項」 correspond to en 'an expression of opinion', 'an annotation', 'a copy of the annotation', 'an assertion of'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s28-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1份複本」 (repeated) corresponds to en 'a further copy'; zh 「2種或多於2種形式中的1種」 matches en 'in one of 2 or more forms'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s31-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「各自提出1項核對程序要求」「1項核對程序要求可就多於2項的核對程序提出」 correspond to en 'each make a matching procedure request' and 'a matching procedure request may be made in relation to 2 or more matching procedures'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: en spells out 'first collection' (ordinal) where zh writes 「首度收集」 without a numeral; the two references to 'data protection principle 1' and the 12-month period match in both texts.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35C-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「每1項行動」「提供1個途徑」 correspond to en 'each of the actions specified' and 'a channel'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35D-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35F-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: en 'for the first time' renders zh 「首次」 without a numeral; both headings and subsections otherwise agree.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35I-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35J-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 (twice) and 「每1項行動」 (twice) correspond to en 'another person' and 'each of the actions specified'; the 「1個途徑」 (en 'a channel') and the $1,000,000 fine agree in both texts.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35K-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'; the $1,000,000 fine and 5 years' imprisonment match.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s35M-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s36-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1個類別的資料使用者」 (twice) corresponds to en 'a class of data users'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s37-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「各自作出1項投訴」 corresponds to en 'may each make a complaint'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s38-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「收到1項投訴」 corresponds to en 'receives a complaint'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s39-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1項在性質上大體與其相似的投訴」「引發1項調查」「拒絕進行1項由投訴引發的調查」「送達1份…書面通知」「在1項由投訴引發的調查完成之前」 correspond to en 'a complaint of a substantially similar nature', 'given rise to an investigation', 'to conduct an investigation', 'a notice in writing', 'before an investigation'. The 45-day period matches.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s44-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「該2人」 corresponds to en 'both'; zh 「要求1項指示…的命令」「撤銷1項…命令」「為1項調查的目的」 (repeated) 「在1項調查的進行過程中」 render en indefinite articles ('an order', 'an investigation').
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s45-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「為1項調查的目的」 corresponds to en 'in respect of an investigation'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s46-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「文本1份」 (twice) 「附同1項書面通知」「1項第8部所規定的豁免」 correspond to en 'a copy', 'a notice in writing', 'an exemption under Part 8'. The 28-day period matches.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s47-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「完成1項視察」「完成1項調查」「因應1項調查」「同1時間」「1項由投訴引發的調查」 correspond to en 'an inspection', 'an investigation', 'the same time'; zh 「其中1人提出」 corresponds to en 'or either'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s48-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「完成1項視察後」「完成1項調查後」 correspond to en 'has completed an inspection' and 'has completed an investigation'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s49-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh heading 「第47及48條不適用的情況」 repeats the section numbers (47 and 48 three times vs en 'sections 47 and 48' twice; en heading omits the numbers); zh 「1項調查」 corresponds to en 'an investigation'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s50-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「完成1項調查後」「加入1項…陳述」 correspond to en 'after completing an investigation' and 'include a statement'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s54-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「由1名個人提供」 corresponds to en 'provided by an individual'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s56-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh repeats 「第6保障資料原則及第18條」 twice where en states 'data protection principle 6 and section 18' once (same provision); zh 「1名個人」/「另1名個人」 correspond to en 'an individual'/'another individual'; en 'whichever first occurs' renders zh 「以先發生者為準」.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s57-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh repeats 「第3保障資料原則」 twice where en states 'data protection principle 3' once (same principle); zh 「1份…證明書」 corresponds to en 'a certificate'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s58-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh repeats 「第3保障資料原則」 twice where en states 'data protection principle 3' once (same principle); no other numeric difference.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s63B-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1項建議商業交易」 and 「為進行1項盡職審查」/「為1項…盡職審查」 correspond to en 'a proposed business transaction' and 'a due diligence exercise'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s63C-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1個危及生命的處境」 corresponds to en 'a life-threatening situation' without a numeral; 'data protection principle 1' matches.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s64-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'; the $1,000,000 fines and 5 years' imprisonment match.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s65-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 (repeated) corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66A-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「在1段合理期間內」「裁定1項詰問」 correspond to en 'within a reasonable period' and 'determine a question'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66B-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「1個原則性問題」「另1人」 correspond to en 'a point of principle' and 'another person'; en 'first charge' renders zh 「第一押記」 (no digit in zh).
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66D-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66L-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66O-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「每1日」 (twice) corresponds to en 'for every day'; the fine levels ($1,000 / $2,000) match.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66P-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「另1人」 corresponds to en 'another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s66R-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: en 'one mentioned in subsection (1)(a), (b) or (c)' renders zh 「屬第(1)(a)、(b)或(c)款所述者」 (no numeral in zh).
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s67-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「加入1項」「代專員行事的另1人」 correspond to en 'include a requirement' and 'another person on behalf of the Commissioner'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D4-486-s68-numeric_token_divergence** → `剔除（dismissed）` — translation/drafting style: zh 「代另1人接受所送達的文件」 corresponds to en 'accept service on behalf of another person'.
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D5-486-s19-internal_ref_set_divergence** → `剔除（dismissed）` — resolved by extractor fix: zh reference text 「第20 及 28(5)條」 carried section-level targets only (s28 without (5)) while en recorded s28(5); extract_sections.py now keeps subrefs for zh compound references. The zh text itself reads 28(5), so there was no bilingual text divergence.
+  - 註：此項已不在現行候選清單（見上述 resolved 原因）。
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D5-486-s35A-internal_ref_set_divergence** → `剔除（dismissed）` — resolved by extractor fix: zh compound references 「第35C(2)(c) 或 35J(2)(c)條」 etc. dropped their subrefs (section-level targets only) while en kept them; extract_sections.py now keeps subrefs for zh compound references. The zh and en texts both cite 35C(2)(c), 35J(2)(c), 35C(2)(b)(i), 35J(2)(b)(ii), 35C(2)(b)(ii), 35J(2)(b)(iv); no text divergence.
+  - 註：此項已不在現行候選清單（見上述 resolved 原因）。
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D5-486-s51A-internal_ref_set_divergence** → `剔除（dismissed）` — resolved by extractor fix: zh 「第36 及 38(b)條」 dropped the (b) subref on s38 while en recorded s38(b); extract_sections.py now keeps subrefs for zh compound references. The zh text itself reads 38(b); no text divergence.
+  - 註：此項已不在現行候選清單（見上述 resolved 原因）。
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+- **HK-D5-486-s61-internal_ref_set_divergence** → `剔除（dismissed）` — resolved by extractor fix: zh 「第18(1)(b) 及 38(i)條」 and 「第36 及 38(b)條」 dropped their subrefs while en kept them; extract_sections.py now keeps subrefs for zh compound references. The zh text itself reads 18(1)(b), 38(i) and 38(b); no text divergence.
+  - 註：此項已不在現行候選清單（見上述 resolved 原因）。
+  - 覆核日期: 2026-12-21
+  - 法源 · Sources：[中文官方文本](https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK) · [英文官方文本](https://www.elegislation.gov.hk/hk/cap486!en)
+
+### 5.2 歷史覆核記錄（舊版偵測器；不適用於現行候選）
+
+> 本小節保存舊版偵測器的覆核記錄，不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。
 
 歷史精確度抽樣：偵測器 HK-D4 numeric_token_divergence（當時母體 36 條）抽樣 12 條；確認候選 4、剔除 8（其中 2 條經 normaliser 修正後已消失） — 估計精確度約 0.33（樣本小，僅供參考）。
 

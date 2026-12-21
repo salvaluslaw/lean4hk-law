@@ -36,7 +36,10 @@ from common import (  # noqa: E402
 
 ZH_REF_RE = re.compile(r"第\s*([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)\s*條")
 ZH_BARE_RE = re.compile(r"^\s*第\s*([0-9]+[A-Z]*[a-z]?)\s*$")
-ZH_RANGE_RE = re.compile(r"第\s*([0-9]+[A-Z]*[a-z]?)\s*(?:\([^)]{1,8}\))*\s*(?:及|至|或|和)\s*第?\s*([0-9]+[A-Z]*[a-z]?)\s*(?:\([^)]{1,8}\))*\s*條")
+ZH_RANGE_RE = re.compile(
+    r"第\s*([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)\s*(?:及|至|或|和)\s*第?\s*"
+    r"([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)\s*條"
+)
 EN_REF_RE = re.compile(r"(?<![A-Za-z])(?:sections?|ss?\.?)\s*([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)", re.I)
 CAP_HREF_RE = re.compile(r"^/hk/cap([0-9A-Za-z]+)$")
 ORD_HREF_RE = re.compile(r"^/hk/((?:19|20)\d\d)/(\d+)$")
@@ -103,8 +106,8 @@ def parse_internal_targets(text: str, lang: str) -> list[tuple[str, str]]:
         return out
     mr = ZH_RANGE_RE.search(txt)
     if mr:
-        out.append((mr.group(1), ""))
-        out.append((mr.group(2), ""))
+        out.append((mr.group(1), mr.group(2) or ""))
+        out.append((mr.group(3), mr.group(4) or ""))
         return out
     m = ZH_REF_RE.search(txt)
     if m:

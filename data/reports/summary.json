@@ -57,27 +57,41 @@
  ],
  "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
  "counts": {
-  "findings": 291,
+  "findings": 282,
   "by_class": {
    "HK-D4": 279,
-   "HK-D5": 12
+   "HK-D5": 3
   },
   "by_cap": {
    "1": 33,
    "221": 104,
-   "279": 55,
+   "279": 50,
    "279A": 17,
    "279C": 15,
    "279D": 12,
-   "486": 55
+   "486": 51
   },
-  "triage_dismissed": 100,
+  "triage_dismissed": 102,
+  "current_triage_items": 55,
   "historical_agent_triage_items": 41
  },
  "auto_triage_reasons": {
   "historical reference in savings/repeal context": 2,
-  "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag": 87,
+  "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag": 89,
   "official XML subsection @name attribute disagrees with displayed <num> label; extractor uses displayed label": 11
+ },
+ "current_reviews": {
+  "detector_version": "0.4.0",
+  "reviewed_at": "2026-12-21",
+  "items": 55,
+  "in_current_findings": 51,
+  "by_decision": {
+   "dismissed": 55
+  },
+  "scope_note": {
+   "zh-Hant": "代理對現行偵測器輸出候選的逐條覆核記錄；只屬覆核記錄，並非裁決或法律意見。",
+   "en": "Agent review records for candidates produced by the current detector; review records only, not verdicts and not legal advice."
+  }
  },
  "historical_agent_triage_precision_sample": {
   "detector": "HK-D4 numeric_token_divergence",

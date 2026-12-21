@@ -35,15 +35,15 @@ python scripts/report.py
 python -m unittest discover -s tests -v
 ```
 
-## 預期輸出（2026-12-20 本機實跑）
+## 預期輸出（2026-12-21 本機實跑）
 
 - `scripts/verify_corpus.py`：`CORPUS VERIFIED: 20 XML files match data/sources.json (sha256 + size)`。
 - `scripts/snapshot_manifest.py`：`snapshot matches data/snapshot_manifest.json`；有未接受的 drift 時，pipeline 在產生 Lean／報告前停止。
 - `lake build`：`Build completed successfully`（14 jobs）。
 - `scripts/audit.py`：`AUDIT PASSED`（88 theorems，exact audit set + axiom audit + corpus parity）。
-- `scripts/citation_audit.py`（detector v0.4.0、normaliser v2）：291 條覆核候選（HK-D4 279、HK-D5 12；Cap. 486 佔 55），另有 100 條自動 triage 剔除。數字是 detector 輸出，不是法律錯誤或法律意見；收緊 token-one 自動剔除後，未能確認對應關係的差異會保留為候選。
-- `scripts/report.py`：`report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（語言索引）及 `data/reports/summary.json`；兩頁均含「法源 · Sources」。
-- `tests`：81 tests OK。
+- `scripts/citation_audit.py`（detector v0.4.0、normaliser v2）：282 條覆核候選（HK-D4 279、HK-D5 3；Cap. 486 佔 51），另有 102 條自動 triage 剔除。數字是 detector 輸出，不是法律錯誤或法律意見；收緊 token-one 自動剔除後，未能確認對應關係的差異會保留為候選。中文並列引用（如「第20及28(5)條」）現已保留款號子引用，中英引用集不對稱的假 HK-D5 候選不再出現。
+- `scripts/report.py`：`report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（語言索引）及 `data/reports/summary.json`；兩頁均含「法源 · Sources」。第五節分為 5.1 現行候選覆核記錄（detector v0.4.0；Cap. 486 55 條）及 5.2 歷史覆核記錄（舊版偵測器）。
+- `tests`：84 tests OK。
 
 ## 版本、雜湊與限制
 

@@ -51,6 +51,14 @@ class TestRefParsing(unittest.TestCase):
     def test_zh_suffix_letter(self):
         self.assertEqual(ex.parse_internal_targets("第5D條", "zh-Hant"), [("5D", "")])
 
+    def test_zh_list_preserves_subrefs(self):
+        self.assertEqual(ex.parse_internal_targets("第20 及 28(5)條", "zh-Hant"),
+                         [("20", ""), ("28", "(5)")])
+        self.assertEqual(ex.parse_internal_targets("第35C(2)(c) 或 35J(2)(c)條", "zh-Hant"),
+                         [("35C", "(2)(c)"), ("35J", "(2)(c)")])
+        self.assertEqual(ex.parse_internal_targets("第36 及 38(b)條", "zh-Hant"),
+                         [("36", ""), ("38", "(b)")])
+
     def test_en_single(self):
         self.assertEqual(ex.parse_internal_targets("section 62(1)(aa);", "en"), [("62", "(1)(aa)")])
 
@@ -652,6 +660,28 @@ class TestTriageArtifacts(unittest.TestCase):
             self.assertEqual(t["decision"], "dismissed")
             self.assertTrue(t["reason"])
 
+    def test_current_reviews_cover_every_cap486_candidate(self):
+        tri = read_json(FINDINGS / "agent_triage.json")
+        cur = tri.get("current_reviews") or {}
+        items = cur.get("items") or []
+        self.assertTrue(items)
+        fdata = read_json(FINDINGS / "findings.json")
+        fids = {f["id"] for f in fdata["findings"]}
+        rev_ids = {i["id"] for i in items}
+        self.assertEqual(len(rev_ids), len(items))
+        self.assertEqual({f["id"] for f in fdata["findings"] if f["cap"] == "486"}, rev_ids & fids)
+        self.assertEqual(cur.get("detector_version"), fdata.get("detector_version"))
+        allowed = {"confirmed_candidate", "dismissed", "escalate_lawyer", "outside_scope"}
+        for it in items:
+            for key in ("id", "class", "cap", "section", "decision", "reason", "reviewer",
+                        "reviewed_at", "evidence_url", "evidence_url_en"):
+                self.assertIn(key, it)
+            self.assertIn(it["decision"], allowed)
+            self.assertEqual(it.get("detector_version"), fdata.get("detector_version"))
+            self.assertTrue(it["evidence_url"].startswith("https://www.elegislation.gov.hk/hk/cap486"))
+            if it["id"] not in fids:
+                self.assertIn("resolved", it["reason"].lower())
+
 
 class TestDeterministicArtifacts(unittest.TestCase):
     def test_citation_output_ignores_wall_clock(self):
@@ -798,6 +828,28 @@ class TestBilingualReport(unittest.TestCase):
         self.assertIn("Historical review records", pages["FINDINGS.md"])
         self.assertIn("舊決定不適用於現行候選", pages["FINDINGS.zh-Hant.md"])
         self.assertIn("old decisions do not apply to current candidates", pages["FINDINGS.en.md"])
+
+    def test_report_renders_current_candidate_reviews(self):
+        import report as report_mod
+        summaries = {}
+        with tempfile.TemporaryDirectory() as td:
+            report_dir = Path(td)
+            with (
+                patch.object(report_mod, "REPORT_DIR", report_dir),
+                patch.object(report_mod, "write_json",
+                             side_effect=lambda path, obj: summaries.__setitem__(str(path), obj)),
+            ):
+                report_mod.main()
+            pages = {p.name: p.read_text(encoding="utf-8") for p in report_dir.iterdir()}
+        summary = next(iter(summaries.values()))
+        self.assertEqual(summary["current_reviews"]["detector_version"], "0.4.0")
+        self.assertEqual(summary["current_reviews"]["items"], 55)
+        self.assertEqual(summary["current_reviews"]["in_current_findings"], 51)
+        self.assertEqual(summary["current_reviews"]["by_decision"], {"dismissed": 55})
+        self.assertIn("現行候選覆核記錄", pages["FINDINGS.zh-Hant.md"])
+        self.assertIn("Current candidate reviews", pages["FINDINGS.en.md"])
+        self.assertIn("resolved by extractor fix", pages["FINDINGS.en.md"])
+        self.assertIn("resolved by extractor fix", pages["FINDINGS.zh-Hant.md"])
 
     def test_readmes_are_bilingual_and_include_sources(self):
         root = ROOT

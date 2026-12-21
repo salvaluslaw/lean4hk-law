@@ -57,12 +57,12 @@
  ],
  "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
  "counts": {
-  "findings": 291,
+  "findings": 282,
   "by_class": {
    "HK-D4": 279,
-   "HK-D5": 12
+   "HK-D5": 3
   },
-  "triage_dismissed": 100
+  "triage_dismissed": 102
  },
  "findings": [
   {
@@ -225,28 +225,6 @@
    }
   },
   {
-   "id": "HK-D5-279-s31-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "279",
-   "section": "s31",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "31.取消校董註冊的理由(1)常任秘書長可在以下情況取消任何學校校董的註冊 —— (a)如該人在任何社團或分支機構中屬《社團條例》(第151章)第2條所界定的幹事，而該社團或該分支機構的註冊或註冊豁免已根據該條例第5D條取消，或保安局局長已根據該條例第8條禁止該社團或該分支機構運作或繼續運作； (ab)如保安局局長已根據《維護國家安全條例》(2024年第6號)第60(1)或(2)條，就該條例第58條所界定的組織作出命令，而該人在緊接該項命令作出前，屬該組織的幹事(該條例第58",
-   "quote_en": "31.Grounds for cancellation of registration of manager(1)The Permanent Secretary may cancel the registration of a manager of a school— (a)if the person has been an office-bearer, as defined in section 2 of the Societies Ordinance (Cap. 151)",
-   "detail": {
-    "only_zh": [
-     "s39",
-     "s40AK"
-    ],
-    "only_en": [
-     "s30(1)",
-     "s39(2)(a)",
-     "s40AK(1)(b)(i)"
-    ]
-   }
-  },
-  {
    "id": "HK-D4-279-s34-numeric_token_divergence",
    "class": "HK-D4",
    "subtype": "numeric_token_divergence",
@@ -370,48 +348,6 @@
     },
     "only_en": {},
     "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"
-   }
-  },
-  {
-   "id": "HK-D5-279-s40AS-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "279",
-   "section": "s40AS",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "40AS.適用於替代校董的條文(1)除本條另有規定外，替代校董就各方面而言須被視為校董。(2)除非有以下情況出現，否則學校的替代辦學團體校董不得就任何須由法團校董會藉投票議決的事宜投票 ——(a)(如屬須在該會會議上議決的事宜)該校的任何辦學團體校董缺席該會議；(b)(如屬須以其他方式議決的事宜)該校的任何辦學團體校董因任何理由不能就該事宜投票。(3)除非有以下情況出現，否則學校的替代教員校董不得就任何須由法團校董會藉投票議決的事宜投票 ——(a)(如屬須在法團校董會會議上議",
-   "quote_en": "40AS.Provisions applicable to alternate managers(1)Subject to this section, an alternate manager shall for all purposes be regarded as a manager.(2)An alternate sponsoring body manager of a school shall not vote on any matter to be resolved",
-   "detail": {
-    "only_zh": [
-     "s56",
-     "s57"
-    ],
-    "only_en": [
-     "s56(1)(d)",
-     "s57(1)(d)"
-    ]
-   }
-  },
-  {
-   "id": "HK-D5-279-s40AT-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "279",
-   "section": "s40AT",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "40AT.註冊為校董的申請的批註如某人根據本部獲提名註冊為某學校的校董而他申請註冊為該校校董，其申請書須 ——(a)由提名他的團體或人批註；及(b)(如他名列第40BM(1)(a)或40BW(1)(a)條提述的建議的校董的名單)由有關辦學團體以常任秘書長指明的方式批註。",
-   "quote_en": "40AT.Endorsement of application for registration as managerIf a person is nominated for registration as a manager of a school under this Part and he applies for such registration, his application shall be—(a)endorsed by the body or person t",
-   "detail": {
-    "only_zh": [
-     "s40BM",
-     "s40BW"
-    ],
-    "only_en": [
-     "s40BM(1)(a)",
-     "s40BW(1)(a)"
-    ]
    }
   },
   {
@@ -665,31 +601,6 @@
     },
     "only_en": {},
     "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"
-   }
-  },
-  {
-   "id": "HK-D5-279-s58AA-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "279",
-   "section": "s58AA",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "58AA.獲推薦的人執行校長的職能(1)任何並非某學校校長但已根據第53(1)或57(1)條獲推薦為該校校長的教員，在他仍屬檢定教員或准用教員的期間，可在該推薦 ——(a)根據第53(2)或57(2)條(視屬何情況而定)獲得批准之前；或(b)根據第54條被拒絕之前，執行該校校長的職能。(2)任何根據第(1)款執行校長職能的教員，就本條例(第40AL(2)(b)、55及56條除外)而言須視為校長。",
-   "quote_en": "58AA.Performance of functions of principal by candidate(1)A teacher who is not a principal of a school and who has been recommended under section 53(1) or 57(1) for approval to be the principal of the school may, as long as he is a register",
-   "detail": {
-    "only_zh": [
-     "s53",
-     "s57"
-    ],
-    "only_en": [
-     "s40AL(2)(b)",
-     "s53(1)",
-     "s53(2)",
-     "s55",
-     "s57(1)",
-     "s57(2)"
-    ]
    }
   },
   {
@@ -982,27 +893,6 @@
     },
     "only_en": {},
     "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"
-   }
-  },
-  {
-   "id": "HK-D5-279-s87-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "279",
-   "section": "s87",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "87.罪行及刑罰(1A)在不損害對任何其他人提出檢控的原則下，法團校董會無須對本條例所訂的罪行負上法律責任。 (1)任何人如 ——(a)屬非註冊學校或非臨時註冊學校的擁有人或教員； (aa)管理或參與管理一間未經註冊或臨時註冊的學校； (b)屬違反第19(1)條而營辦的不設法團校董會學校的擁有人或校董； (c)違反第27條； (d)妨礙 ——(i)常任秘書長或督學視察或企圖視察學校； (ii)根據第41(1)條委任的校董執行其作為校董的職能；(e)-(g)(h)在根據第81或",
-   "quote_en": "87.Offences and penalties(1A)Without prejudice to the prosecution of any other person, an incorporated management committee is not to be held liable for any offence under this Ordinance. (1)Any person who—(a)is an owner or a teacher in a sc",
-   "detail": {
-    "only_zh": [
-     "s81A"
-    ],
-    "only_en": [
-     "s18(2)",
-     "s72(1)",
-     "s81A(1A)"
-    ]
    }
   },
   {
@@ -4443,25 +4333,6 @@
    }
   },
   {
-   "id": "HK-D5-486-s19-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "486",
-   "section": "s19",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "19.依從查閱資料要求(1)在符合第(2)款及第20及28(5)條的規定下，資料使用者須在收到由某人提出的查閱資料要求後的40日內，以下列方式，依從該項要求 ——(a)如該資料使用者持有屬該項要求的標的之個人資料 ——(i)以書面告知提出要求者該資料使用者持有該資料；及(ii)提供一份該資料的複本；或(b)如該資料使用者並無持有屬該項要求的標的之個人資料，以書面告知提出要求者該資料使用者並無持有該資料。 (1A)儘管有第(1)(b)款的規定 ——(a)有人就香港警務處是否持有",
-   "quote_en": "19.Compliance with data access request(1)Subject to subsection (2) and sections 20 and 28(5), a data user must comply with a data access request within 40 days after receiving the request by—(a)if the data user holds any personal data which",
-   "detail": {
-    "only_zh": [
-     "s28"
-    ],
-    "only_en": [
-     "s28(5)"
-    ]
-   }
-  },
-  {
    "id": "HK-D4-486-s2-numeric_token_divergence",
    "class": "HK-D4",
    "subtype": "numeric_token_divergence",
@@ -4622,31 +4493,6 @@
      "1": 4
     },
     "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"
-   }
-  },
-  {
-   "id": "HK-D5-486-s35A-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "486",
-   "section": "s35A",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "35A.第6A部的釋義(1)在本部中 ——同意 (consent)就在直接促銷中使用個人資料而言，或就提供個人資料以供在直接促銷中使用而言，包括表示不反對該項使用或提供；回應途徑 (response channel)指由資料使用者根據第35C(2)(c)或35J(2)(c)條向資料當事人提供的途徑； 直接促銷 (direct marketing)指透過直接促銷方法 —— (a)要約提供貨品、設施或服務，或為該等貨品、設施或服務可予提供而進行廣告宣傳；或 (b)為慈善、文化、公",
-   "quote_en": "35A.Interpretation of Part 6A(1)In this Part—consent (同意), in relation to a use of personal data in direct marketing or a provision of personal data for use in direct marketing, includes an indication of no objection to the use or provision",
-   "detail": {
-    "only_zh": [
-     "s35C",
-     "s35J"
-    ],
-    "only_en": [
-     "s35C(2)(b)(i)",
-     "s35C(2)(b)(ii)",
-     "s35C(2)(c)",
-     "s35J(2)(b)(ii)",
-     "s35J(2)(b)(iv)",
-     "s35J(2)(c)"
-    ]
    }
   },
   {
@@ -4995,25 +4841,6 @@
    }
   },
   {
-   "id": "HK-D5-486-s51A-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "486",
-   "section": "s51A",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "51A.執行司法職能(1)由法院、裁判官或司法人員在執行司法職能的過程中持有的個人資料，獲豁免而不受各保障資料原則、第4及5部及第36及38(b)條的條文所管限。(2)在本條中 ——司法人員 (judicial officer)具有《司法人員推薦委員會條例》(第92章)第2條給予該詞的涵義。",
-   "quote_en": "51A.Performance of judicial functions(1)Personal data held by a court, a magistrate or a judicial officer in the course of performing judicial functions is exempt from the provisions of the data protection principles and Parts 4 and 5 and s",
-   "detail": {
-    "only_zh": [
-     "s38"
-    ],
-    "only_en": [
-     "s38(b)"
-    ]
-   }
-  },
-  {
    "id": "HK-D4-486-s54-numeric_token_divergence",
    "class": "HK-D4",
    "subtype": "numeric_token_divergence",
@@ -5086,28 +4913,6 @@
     },
     "only_en": {},
     "normaliser": "date/instrument-ref/zh-numeral/en-number/enum-label/ordinal-phrases/or-more v2"
-   }
-  },
-  {
-   "id": "HK-D5-486-s61-internal_ref_set_divergence",
-   "class": "HK-D5",
-   "subtype": "internal_ref_set_divergence",
-   "cap": "486",
-   "section": "s61",
-   "triage": "candidate",
-   "triage_note": "detector candidate — needs context review; not a legal conclusion",
-   "quote_zh": "61.新聞(1)由 ——(a)其業務或部分業務包含新聞活動的資料使用者持有；及(b)該使用者純粹為該活動(及任何直接有關的活動)的目的而持有， 的個人資料，獲豁免而 ——(i)不受第6保障資料原則及第18(1)(b)及38(i)條的條文所管限，除非及直至該資料已發表或播放(不論在何處或藉何方法)； (ii)不受第36及38(b)條的條文所管限。(2)在以下情況，個人資料獲豁免而不受第3保障資料原則的條文所管限 ——(a)該資料的使用包含向第(1)款所提述的資料使用者披露該資料",
-   "quote_en": "61.News(1)Personal data held by a data user—(a)whose business, or part of whose business, consists of a news activity; and(b)solely for the purpose of that activity (or any directly related activity), is exempt from the provisions of— (i)da",
-   "detail": {
-    "only_zh": [
-     "s18",
-     "s38"
-    ],
-    "only_en": [
-     "s18(1)(b)",
-     "s38(b)",
-     "s38(i)"
-    ]
    }
   },
   {
@@ -5432,6 +5237,19 @@
   {
    "class": "HK-D5",
    "cap": "279",
+   "section": "s31",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s30(1)"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
    "section": "s40",
    "decision": "dismissed",
    "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -5525,6 +5343,20 @@
   {
    "class": "HK-D5",
    "cap": "279",
+   "section": "s58AA",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s40AL(2)(b)",
+     "s55"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
    "section": "s60",
    "decision": "dismissed",
    "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -5560,6 +5392,20 @@
     "only_en": [
      "s81(b)",
      "s81A(1)"
+    ]
+   }
+  },
+  {
+   "class": "HK-D5",
+   "cap": "279",
+   "section": "s87",
+   "decision": "dismissed",
+   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
+   "detail": {
+    "only_zh": [],
+    "only_en": [
+     "s18(2)",
+     "s72(1)"
     ]
    }
   },
@@ -6501,20 +6347,6 @@
      "s5(3)"
     ],
     "only_en": []
-   }
-  },
-  {
-   "class": "HK-D5",
-   "cap": "486",
-   "section": "s22",
-   "decision": "dismissed",
-   "reason": "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
-   "detail": {
-    "only_zh": [],
-    "only_en": [
-     "s23(1)(c)",
-     "s25(2)"
-    ]
    }
   },
   {

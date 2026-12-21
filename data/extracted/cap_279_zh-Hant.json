@@ -6119,15 +6119,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s39",
-     "target_subref": null,
+     "target_subref": "(2)(a)",
      "targets": [
       {
        "section": "s39",
-       "subref": null
+       "subref": "(2)(a)"
       },
       {
        "section": "s40AK",
-       "subref": null
+       "subref": "(1)(b)(i)"
       }
      ],
      "target_schedule": null,
@@ -8022,15 +8022,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s56",
-     "target_subref": null,
+     "target_subref": "(1)(d)",
      "targets": [
       {
        "section": "s56",
-       "subref": null
+       "subref": "(1)(d)"
       },
       {
        "section": "s57",
-       "subref": null
+       "subref": "(1)(d)"
       }
      ],
      "target_schedule": null,
@@ -8069,15 +8069,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s40BM",
-     "target_subref": null,
+     "target_subref": "(1)(a)",
      "targets": [
       {
        "section": "s40BM",
-       "subref": null
+       "subref": "(1)(a)"
       },
       {
        "section": "s40BW",
-       "subref": null
+       "subref": "(1)(a)"
       }
      ],
      "target_schedule": null,
@@ -11938,15 +11938,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s53",
-     "target_subref": null,
+     "target_subref": "(1)",
      "targets": [
       {
        "section": "s53",
-       "subref": null
+       "subref": "(1)"
       },
       {
        "section": "s57",
-       "subref": null
+       "subref": "(1)"
       }
      ],
      "target_schedule": null,
@@ -11965,15 +11965,15 @@
      "kind": "internal",
      "target_cap": null,
      "target_section": "s53",
-     "target_subref": null,
+     "target_subref": "(2)",
      "targets": [
       {
        "section": "s53",
-       "subref": null
+       "subref": "(2)"
       },
       {
        "section": "s57",
-       "subref": null
+       "subref": "(2)"
       }
      ],
      "target_schedule": null,
@@ -17010,7 +17010,7 @@
       },
       {
        "section": "s81A",
-       "subref": null
+       "subref": "(1A)"
       }
      ],
      "target_schedule": null,

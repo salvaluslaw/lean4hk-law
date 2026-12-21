@@ -130,14 +130,18 @@ fetch 寫 XML 前要比較實際內容（或直接覆寫），唔好只比較 by
 2. 每條候選：讀 `data/extracted/cap_<CAP>_zh-Hant.json` 同 `_en.json` 嘅完整 section（唔好只用 snippet），
    睇 `block_text` 同原始 XML（必要時）。數字差異先睇 `scripts/normalize.py` 已經處理咗咩；新增格式規則
    要同時加 fixture 去 `tests/fixtures/triage_cases.json`（標明 true/false positive）。
-3. 將結果寫入 `data/findings/agent_triage.json`（呢個檔已存在；保留 meta，append/update `items`）：
+3. 將結果寫入 `data/findings/agent_triage.json` 的 `current_reviews`（保留 meta；`items` 只係舊版偵測器嘅歷史記錄，唔好再 append／改動，測試釘死 `historical_agent_triage_items == 41`）。每條要帶 `detector_version`（等於 `findings.json` 嘅 detector）：
    ```json
-   {"id": "HK-D4-279-s14-paragraph_count_divergence", "class": "HK-D4", "cap": "279", "section": "s14",
-    "subtype": "paragraph_count_divergence", "decision": "dismissed",
-    "reason": "XML markup difference only ...", "evidence_url": "https://www.elegislation.gov.hk/hk/cap279!zh-Hant-HK",
-    "evidence_url_en": "https://www.elegislation.gov.hk/hk/cap279!en",
-    "reviewed_at": "2026-12-16", "reviewer": "lean4hk-law (agent review)"}
+   {"detector_version": "0.4.0", "reviewed_at": "2026-12-21", "reviewer": "...",
+    "epistemic_status": "...", "scope": "...", "method": "...",
+    "items": [{"id": "HK-D4-486-s11-numeric_token_divergence", "class": "HK-D4", "cap": "486", "section": "s11",
+               "subtype": "numeric_token_divergence", "decision": "dismissed",
+               "reason": "translation/drafting style: zh 「1個委員會」 = en 'a committee'",
+               "evidence_url": "https://www.elegislation.gov.hk/hk/cap486!zh-Hant-HK",
+               "evidence_url_en": "https://www.elegislation.gov.hk/hk/cap486!en",
+               "reviewed_at": "2026-12-21", "reviewer": "...", "detector_version": "0.4.0"}]}
    ```
+   `current_reviews.items` 要覆蓋現行 detector 該 Cap 嘅全部候選（`test_current_reviews_cover_every_cap486_candidate` 核對 id 集合）；被 extractor／normaliser 修正而不再出現嘅條目都保留記錄，reason 要含「resolved」.
    `decision` 用：`confirmed_candidate` / `dismissed` / `escalate_lawyer` / `outside_scope`。
    `dismissed` 一定要寫 reason（例：`date_format_difference`、`xml_markup_difference`、`translation_style`）。
    每條 reviewed item 要有 reviewer、reviewed_at、官方 evidence URL（Verified Copy 為準）。
@@ -148,10 +152,12 @@ fetch 寫 XML 前要比較實際內容（或直接覆寫），唔好只比較 by
    `report/FINDINGS.en.md`（English）及 `report/FINDINGS.md`（語言索引）；兩頁均合併 agent_triage、
    逐條附「法源 · Sources」連結，並有完整「法源 · Sources」一節（官方資料集端點、每 Cap 版本與 e-Legislation
    連結、所有 scope XML 的 SHA-256、引用格式、L5 限制），同時更新 `data/reports/summary.json`。
-   `agent_triage` 係舊版偵測器嘅歷史記錄：summary 同雙語報告必須明示唔代表現行候選已覆核、舊決定唔適用於
+   `agent_triage.items` 係舊版偵測器嘅歷史記錄：summary 同雙語報告必須明示唔代表現行候選已覆核、舊決定唔適用於
    現行候選；precision sample 加 `historical: true` 同 `applies_to_current_candidates: false`，即使 ID 仍存在都唔准
-   將舊 `dismissed` 當成現行結論。交接文件逐項提到舊決定時都要喺同一句標明「歷史記錄」及需要重新覆核，
-   唔好只靠段尾通用聲明，否則同一 ID 仍在現行 findings 時會誤導讀者。
+   將舊 `dismissed` 當成現行結論。報告第五節分 5.1（`current_reviews`，現行偵測器覆核記錄）及 5.2（`items`，歷史覆核記錄）；
+   summary 有 `current_reviews`（items／in_current_findings／by_decision）同 `counts.current_triage_items`。
+   交接文件逐項提到舊決定時都要喺同一句標明「歷史記錄」及需要重新覆核，唔好只靠段尾通用聲明，
+   否則同一 ID 仍在現行 findings 時會誤導讀者。
 
 ### D. 新增 Cap 到範圍（先做選項 A：語料＋L1/L2 檢查）
 1. 編輯 `data/scope_education.json`：`phase1` 加 Cap、`phase1_roles` 加描述、由 `next_phase` 及 `next_phase_roles` 移除。
@@ -202,6 +208,7 @@ fetch 寫 XML 前要比較實際內容（或直接覆寫），唔好只比較 by
   可能被 XML 拆成多段（例如 `section 44A,` 之後約 200 字才出現 `of that Ordinance`），所以 `cross_context()`
   除了檢查 `ref_text`，也要掃 `suffix[:200]` 找 `of that (Ordinance|Regulations|Rules|Order)`，否則會產生假 HK-D1。
   改動後要 `extract --all` 並重新 accept manifest（受影響 Cap 的 `internal_refs` 會變）。
+- 中文並列引用（「第20及28(5)條」「第35C(2)(c) 或 35J(2)(c)條」）必須為兩個目標保留款號 subref（`ZH_RANGE_RE` capture groups）；丟失會令 zh target 變 section-level 而 en 保留 subref，產生假 HK-D5（修前 Cap. 486 4 條、Cap. 279 5 條）。先寫 RED test（`test_zh_list_preserves_subrefs`）再改 production；改完 `extract --all` 會令受影響 zh extracted 變動，`snapshot_manifest.py` 未必 drift（子引用唔影響 count），但要重跑 `citation_audit.py` 覆核 findings 數目同更新 README／報告數字。
 - 新 Cap 的 HK-D1 要先看上下文：引用其他 Cap 條號（例如精神健康條例第 44A／59O／59Q 條）不屬本 Cap 的 dangling
   internal reference；確認是 extractor 判定問題就修 extractor 並加單元測試（`TestRefParsing`），不要用手動 dismiss 掩蓋。
 - HK-D5 嘅 markup-only 自動剔除要同時防中英文外部法例誤判：英文 `... of the ... Order` 同中文《…》第N條都唔係

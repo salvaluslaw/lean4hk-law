@@ -16,7 +16,7 @@ Extracts Hong Kong education and privacy-related legislation from the official H
 | Corpus | Official ZIPs (English and Traditional Chinese), verified against the official `sha256` and `fileSize` |
 | Lean | 4.36.0, zero external dependencies; 88 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
 | Provision check | All L3 numeric rules checked against the official Chinese and English XML; values match (see [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)) |
-| Review candidates | 291 (HK-D4: 279; HK-D5: 12; Cap. 486 accounts for 55); 100 more auto-classified and dismissed |
+| Review candidates | 282 (HK-D4: 279; HK-D5: 3; Cap. 486 accounts for 51, each reviewed — translation style only, no numeric difference); 102 more auto-classified and dismissed |
 | Coverage | Full Lean section detail, citation graph and kernel checks cover **Cap. 279, 279A and 486**; other Caps have section-count/status checks only |
 | Reports | Bilingual pages, each with a 法源 · Sources section |
 
@@ -27,7 +27,7 @@ Extracts Hong Kong education and privacy-related legislation from the official H
 - **279A s.101**: an official Chinese XML attribute error; the extractor was fixed and the candidate no longer reproduces.
 - **279 s.14 / 221 s.9B**: paragraph element counts differ; XML markup difference only — wording and numbering match.
 - **279A s.88(c)**: "except schools with an incorporated management committee" is a distinct case (separate from "no cap" and "not modelled"); needs legal review.
-- **Cap. 486 (full detail: per-section data, reference graph and kernel checks)**: 124 sections (1 repealed), 6 schedules; the review records for the previous 26 numeric candidates remain in the report. Current detector v0.4 candidates require fresh item-by-item review; the old conclusion is not carried forward.
+- **Cap. 486 (full detail: per-section data, reference graph and kernel checks)**: 124 sections (1 repealed), 6 schedules; the 51 current detector v0.4 candidates were reviewed item by item and are all translation style (Chinese 「一」 for English articles etc.) with no numeric difference; 4 reference-set candidates disappeared after the extractor fix. The earlier 26 review records are historical only and are not carried forward.
 - Every other candidate must be read in context from the report; the detector does not determine legal significance automatically.
 
 ## 2. 法源 · Sources
