@@ -216,6 +216,9 @@ fetch 寫 XML 前要比較實際內容（或直接覆寫），唔好只比較 by
   新 large-list theorem 要自己加 `set_option`。
 - Lean `import` 必須喺檔案最頂（doc comment 唔可以放喺 import 前）。
 - Windows git-bash：native 工具（lean/lake/python）要用 `C:/...` forward-slash 路徑。
+- CSV 可重現輸出要明示 `csv.DictWriter(..., lineterminator="\n")`：`.gitattributes` 規定全文字 LF，Windows
+  `core.autocrlf=true` 會掩蓋預設 CRLF，Linux CI 嘅 generated status gate 會見到兩份 CSV 被改。用 byte-level LF
+  regression 先 RED 再修，唔好靠本機 `git status` 判斷跨平台一致。
 - `write_file` 對 CJK＋`=>` 有機會整壞；新檔案避免 literal `=>`，或用 Python `open(..., encoding="utf-8")` 寫。
 - 官方 XML 更新如影響 manifest 固定嘅欄位，`Checks.lean` 嘅 `decide` 會 fail——係設計；純正文變更未必觸發。
   唔好改 theorem 遷就；要走 `fetch（stage）→ --accept-snapshot → extract → snapshot_manifest --accept` 流程。

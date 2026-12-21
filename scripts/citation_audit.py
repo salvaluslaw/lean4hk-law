@@ -346,7 +346,7 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
 
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
     with atomic_open(path, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         for r in rows:
             flat = {k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v) for k, v in r.items()}

@@ -43,7 +43,7 @@ python -m unittest discover -s tests -v
 - `scripts/audit.py`：`AUDIT PASSED`（88 theorems，exact audit set + axiom audit + corpus parity）。
 - `scripts/citation_audit.py`（detector v0.4.0、normaliser v2）：291 條覆核候選（HK-D4 279、HK-D5 12；Cap. 486 佔 55），另有 100 條自動 triage 剔除。數字是 detector 輸出，不是法律錯誤或法律意見；收緊 token-one 自動剔除後，未能確認對應關係的差異會保留為候選。
 - `scripts/report.py`：`report/FINDINGS.zh-Hant.md`、`report/FINDINGS.en.md`、`report/FINDINGS.md`（語言索引）及 `data/reports/summary.json`；兩頁均含「法源 · Sources」。
-- `tests`：80 tests OK。
+- `tests`：81 tests OK。
 
 ## 版本、雜湊與限制
 

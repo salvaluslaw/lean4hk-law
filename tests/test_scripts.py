@@ -320,6 +320,12 @@ class TestAtomicWrites(unittest.TestCase):
             self.assertEqual(path.read_bytes(), b"old,csv\n")
             self.assertEqual(list(path.parent.iterdir()), [path])
 
+    def test_csv_uses_lf_line_endings(self):
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "edges.csv"
+            citation.write_csv(path, [{"value": "x"}], ["value"])
+            self.assertEqual(path.read_bytes(), b"\xef\xbb\xbfvalue\nx\n")
+
 
 class TestCorpus(unittest.TestCase):
     def test_scope_caps_extracted(self):
