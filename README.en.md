@@ -16,19 +16,19 @@ Extracts Hong Kong education and privacy-related legislation from the official H
 | Corpus | Official ZIPs (English and Traditional Chinese), verified against the official `sha256` and `fileSize` |
 | Lean | 4.36.0, zero external dependencies; 88 theorems; `lake build` and zero-trust audit pass (no `sorry`, `native_decide` or custom axioms) |
 | Provision check | All L3 numeric rules checked against the official Chinese and English XML; values match (see [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)) |
-| Review candidates | 43 Chinese–English textual-difference candidates (Cap. 486 accounts for 6); 332 more auto-classified and dismissed |
+| Review candidates | 291 (HK-D4: 279; HK-D5: 12; Cap. 486 accounts for 55); 100 more auto-classified and dismissed |
 | Coverage | Full Lean section detail, citation graph and kernel checks cover **Cap. 279, 279A and 486**; other Caps have section-count/status checks only |
 | Reports | Bilingual pages, each with a 法源 · Sources section |
 
-⚠️ Candidate counts change when the official XML changes. If the official text changes without updating the reviewed expected values, `lake build` fails.
+⚠️ Candidate counts change when the official XML or detector rules change; they are not counts of legal defects. If an official-text change affects fields recorded in the manifest without updating the reviewed expected values, the snapshot gate or `lake build` fails. Other body-text changes still require checking the `sources.json` hashes and reviewing the staging diff.
 
 ### Notable candidates (not lawyer-reviewed)
 
 - **279A s.101**: an official Chinese XML attribute error; the extractor was fixed and the candidate no longer reproduces.
 - **279 s.14 / 221 s.9B**: paragraph element counts differ; XML markup difference only — wording and numbering match.
 - **279A s.88(c)**: "except schools with an incorporated management committee" is a distinct case (separate from "no cap" and "not modelled"); needs legal review.
-- **Cap. 486 (full detail added: per-section data, reference graph and kernel checks)**: 124 sections (1 repealed), 6 schedules; all 26 numeric candidates reviewed — translation/format differences only (normaliser v2 resolved 20; the remaining 6 dismissed); no reportable Chinese–English divergence.
-- Other numeric candidates are mostly translation style (e.g. Chinese digit `1` vs English articles) and generally of low legal significance.
+- **Cap. 486 (full detail: per-section data, reference graph and kernel checks)**: 124 sections (1 repealed), 6 schedules; the review records for the previous 26 numeric candidates remain in the report. Current detector v0.4 candidates require fresh item-by-item review; the old conclusion is not carried forward.
+- Every other candidate must be read in context from the report; the detector does not determine legal significance automatically.
 
 ## 2. 法源 · Sources
 
@@ -56,7 +56,7 @@ Under the Legislation Publication Ordinance (Cap. 614), s.5, the **Verified Copy
 ## 3. Quick start
 
 ```bash
-python scripts/pipeline.py                     # verify → extract → audit → gen_lean → lake build → audit.py → report
+python scripts/pipeline.py                     # verify → extract → snapshot gate → citation → Lean → report
 lake build && python scripts/audit.py          # Lean + zero-trust audit only
 python -m unittest discover -s tests -v        # tests
 python scripts/mcp_server.py                   # read-only MCP server

@@ -24,6 +24,10 @@ def main() -> int:
     caps = scope.get("phase1") or []
     sources = read_json(DATA / "sources.json", {}) or {}
     errors: list[str] = []
+    if not caps:
+        errors.append("phase-1 scope is empty")
+    if len(caps) != len(set(caps)):
+        errors.append("phase-1 scope contains duplicate Cap numbers")
     checked = 0
     for cap in caps:
         sc = (sources.get("caps") or {}).get(cap)
@@ -40,6 +44,18 @@ def main() -> int:
             if not rel or not xml_path.exists():
                 errors.append(f"Cap {cap} [{lang}]: XML file missing: {rel or '(no xml_file)'}")
                 continue
+            try:
+                resolved = xml_path.resolve(strict=True)
+                expected_dir = (ROOT / "corpus" / "raw" / "xml" / lang).resolve(strict=True)
+            except (OSError, RuntimeError) as exc:
+                errors.append(f"Cap {cap} [{lang}]: cannot resolve XML path {rel}: {exc}")
+                continue
+            if (resolved.parent != expected_dir or not resolved.is_file()
+                    or resolved.suffix.lower() != ".xml"
+                    or not resolved.name.startswith(f"cap_{cap}_")):
+                errors.append(f"Cap {cap} [{lang}]: XML path escapes its expected Cap/language directory: {rel}")
+                continue
+            xml_path = resolved
             actual_sha = sha256_file(xml_path)
             actual_bytes = xml_path.stat().st_size
             if actual_sha != meta.get("xml_sha256"):

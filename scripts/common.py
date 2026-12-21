@@ -9,6 +9,8 @@ import hashlib
 import json
 import os
 import re
+import tempfile
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -65,10 +67,29 @@ def read_json(path: Path | str, default=None):
         return json.load(f)
 
 
-def write_json(path: Path | str, obj) -> None:
+@contextmanager
+def atomic_open(path: Path | str, mode: str = "w", encoding: str = "utf-8", newline: str | None = None):
+    """Write in the destination directory and atomically replace on success."""
     p = Path(path)
     p.parent.mkdir(parents=True, exist_ok=True)
-    with open(p, "w", encoding="utf-8", newline="\n") as f:
+    kwargs = {} if "b" in mode else {"encoding": encoding, "newline": newline}
+    tmp = None
+    try:
+        with tempfile.NamedTemporaryFile(
+                mode=mode, dir=p.parent, prefix=p.name + ".", suffix=".tmp", delete=False, **kwargs) as f:
+            tmp = Path(f.name)
+            yield f
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, p)
+    except BaseException:
+        if tmp is not None:
+            tmp.unlink(missing_ok=True)
+        raise
+
+
+def write_json(path: Path | str, obj) -> None:
+    with atomic_open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
         f.write("\n")
 

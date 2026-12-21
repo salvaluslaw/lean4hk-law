@@ -43,9 +43,13 @@ theorem appeal_day22_out_of_time : appealWithin21 100 122 = false := by decide
 
 ## RuleAnchor 同 L3 界限
 
-- 每條 L3 規則寫 `RuleAnchor`（`cap`、`provision`、`versionDate`）記低讀自邊個版本嘅官方文本。
+- 每個規則群組（唔係整份檔案只放一個）都要寫 `RuleAnchor`（`cap`、`provision`、`versionDate`）記低讀自邊個版本嘅官方文本；
+  literal 要單行 `{ cap := "279", provision := "s.61(1)", versionDate := "2026-08-01" }`，方便 `TestRuleAnchors` regex 抽取。
+- `versionDate` 必須等於 `data/sources.json` 該 Cap 嘅 `version_date`；測試逐個 anchor 核對（cap 以 `/` 分隔時 split 後逐個查）。
 - 常數定理（`aidedTeacherAgeLimit = 60`）只係 regression guard，唔證明法律正確；法律正確性要靠 anchor＋人手覆核（L5）。
 - 唔好加純常數定理充數；優先做有 anchor、中英對照、涵蓋例外／許可嘅規則 IR。
+- 新增或修改規則後，逐條對照 `data/extracted/cap_<CAP>_{zh-Hant,en}.json` 原文核對數值，把對照表寫入
+  `docs/RULE_VERIFICATION.md`；docstring 要列明未建模嘅例外／許可／但書（例如 s.40AL(4)、s.58A(2)、s.58B(2)(a)、s.88 但書）。
 
 ## 大數據 `decide`
 
@@ -59,7 +63,7 @@ theorem appeal_day22_out_of_time : appealWithin21 100 122 = false := by decide
 ## Generated files
 
 - `Lean4HKLaw/Generated/Data.lean`：`scopeCaps`、`cap<CAP>SectionsZh/En`、`cap<CAP>SectionsDetail`、
-  `cap<CAP>InternalRefs`（只限 manifest `detail: true` 嘅 279/279A）。
+  `cap<CAP>InternalRefs`（只限 manifest `detail: true` 的 Cap；現時 279、279A、486；加 detail Cap 要同步改 `scripts/snapshot_manifest.py` 及 `scripts/report.py` 的 `DETAIL_CAPS`）。
 - `Lean4HKLaw/Generated/Checks.lean`：theorem 期望值嚟自 `data/snapshot_manifest.json`（獨立經審核 manifest），
   唔係即場由 extracted JSON 生成；改快照要 `snapshot_manifest.py --accept`。
 - 改生成邏輯：改 `scripts/gen_lean.py` → `python scripts/gen_lean.py` → `python scripts/gen_audit.py` → `lake build`。

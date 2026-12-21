@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    EXTRACTED, LANG_CODES, NS, RAW_XML, ROOT, norm_space, now_iso, read_json, write_json,
+    EXTRACTED, LANG_CODES, NS, RAW_XML, ROOT, load_scope, norm_space, now_iso, read_json, sha256_file, write_json,
 )
 
 ZH_REF_RE = re.compile(r"第\s*([0-9]+[A-Z]*[a-z]?)\s*((?:\([^)]{1,8}\))*)\s*條")
@@ -529,17 +529,29 @@ def main() -> None:
     ap.add_argument("--cap", help="Cap number, e.g. 279 or 279A")
     args = ap.parse_args()
     files: list[tuple[Path, str]] = []
-    for lang in LANG_CODES:
-        d = RAW_XML / lang
-        if not d.exists():
-            continue
-        for p in sorted(d.glob("cap_*.xml")):
-            m = re.match(r"cap_([0-9]+[A-Za-z]*)_", p.name)
-            if not m:
-                continue
-            cap = m.group(1)
-            if args.cap and cap != args.cap and not args.all:
-                continue
+    scope_caps = load_scope().get("phase1") or []
+    if not scope_caps:
+        raise SystemExit("empty phase-1 scope")
+    if args.cap and args.cap not in scope_caps:
+        raise SystemExit(f"Cap {args.cap} is outside data/scope_education.json")
+    caps = [args.cap] if args.cap else scope_caps
+    sources = read_json(ROOT / "data" / "sources.json", {}) or {}
+    for cap in caps:
+        for lang in LANG_CODES:
+            meta = (((sources.get("caps") or {}).get(cap) or {}).get(lang))
+            if not meta or not meta.get("xml_file"):
+                raise SystemExit(f"Cap {cap} [{lang}] missing from data/sources.json")
+            rel = meta["xml_file"]
+            candidate = ROOT / rel
+            try:
+                p = candidate.resolve(strict=True)
+                expected_dir = (RAW_XML / lang).resolve(strict=True)
+            except (OSError, RuntimeError) as exc:
+                raise SystemExit(f"cannot resolve Cap {cap} [{lang}] XML {rel}: {exc}") from exc
+            if p.parent != expected_dir or not p.name.startswith(f"cap_{cap}_") or p.suffix.lower() != ".xml":
+                raise SystemExit(f"Cap {cap} [{lang}] XML is outside its expected directory: {rel}")
+            if not meta.get("xml_sha256") or sha256_file(p) != meta["xml_sha256"]:
+                raise SystemExit(f"Cap {cap} [{lang}] XML SHA-256 differs from data/sources.json: {rel}")
             files.append((p, lang))
     if not files:
         raise SystemExit("no XML files found; run scripts/fetch_legislation.py first")

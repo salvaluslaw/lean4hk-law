@@ -35,15 +35,29 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    CITATIONS, EXTRACTED, FINDINGS, INDEX_DIR, LANG_CODES, load_scope, now_iso,
+    CITATIONS, DATA, EXTRACTED, FINDINGS, INDEX_DIR, LANG_CODES, atomic_open, current_version, load_scope,
     read_json, write_json,
 )
 from normalize import numeric_tokens as _normalised_numeric_tokens  # noqa: E402
 
-DETECTOR_VERSION = "0.3.0"
+DETECTOR_VERSION = "0.4.0"
 NUM_RE = re.compile(r"\$[\d,]+|\d+(?:\.\d+)?")
 HISTORICAL_RE_ZH = re.compile(r"(?:廢除|撤銷|刪除)[^。；]{0,40}$")
 HISTORICAL_RE_EN = re.compile(r"repeal(?:ed|s|ing)?[^.;]{0,60}$", re.I)
+
+
+def snapshot_timestamp() -> str:
+    """Return the latest committed XML extraction time, never the wall clock."""
+    sources = read_json(DATA / "sources.json", {}) or {}
+    timestamps = []
+    for cap in (sources.get("caps") or {}).values():
+        for lang in LANG_CODES:
+            meta = cap.get(lang) or {}
+            if meta.get("extracted_at"):
+                timestamps.append(meta["extracted_at"])
+    if not timestamps:
+        raise SystemExit("data/sources.json has no committed XML extraction timestamps")
+    return max(timestamps)
 
 
 def index_status() -> dict[str, dict]:
@@ -56,7 +70,7 @@ def index_status() -> dict[str, dict]:
         if not ch:
             continue
         cap = str(ch.get("CapNo"))
-        v = (ch.get("Version") or [{}])[0]
+        v = current_version(ch)
         vd = v.get("VersionDate") or {}
         out[cap] = {
             "status": vd.get("statusCategory") or "Unknown",
@@ -213,9 +227,18 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
         ne = numeric_tokens(e.get("text", ""), "en")
         if nz != ne:
             diff_keys = set(nz - ne) | set(ne - nz)
-            if diff_keys <= {"1"}:
+            # Fail closed unless the numeral and article belong to a known,
+            # corresponding noun phrase; an unrelated article is insufficient.
+            token_one_style = (
+                diff_keys == {"1"}
+                and (nz - ne).get("1", 0) == 1
+                and not (ne - nz)
+                and re.search(r"[一1]名\s*家長", z.get("text", "")) is not None
+                and re.search(r"\b(?:a|an)\s+parent\b", e.get("text", ""), re.I) is not None
+            )
+            if token_one_style:
                 F.dismiss("HK-D4", cap, name,
-                          "numeric difference limited to token '1' (zh numeral-one vs English article/same; translation style)",
+                          "Chinese numeral-one versus an explicit English indefinite article (translation style)",
                           {"only_zh": dict(nz - ne), "only_en": dict(ne - nz)})
             else:
                 F.add("HK-D4", cap, name, "numeric_token_divergence",
@@ -234,22 +257,78 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
                     continue
                 if r["kind"] == "internal":
                     for t in (r.get("targets") or []):
-                        vals.add(t.get("section") or "")
+                        vals.add((t.get("section") or "") + (t.get("subref") or ""))
                     if not r.get("targets"):
-                        vals.add(r.get("target_section") or "")
+                        vals.add((r.get("target_section") or "") + (r.get("target_subref") or ""))
                 else:
                     vals.add(r.get("target_cap") or "")
             vals.discard("")
             return sorted(vals)
-        def ref_target_in_text(num: str, text: str) -> bool:
-            if not num:
+
+        def ref_target_in_text(target: str, text: str, lang: str) -> bool:
+            """Find the same target in a real reference expression, including lists."""
+            m = re.fullmatch(r"s([0-9]+[A-Za-z]*)(.*)", target)
+            if not m:
                 return False
-            return re.search(r"(?<![0-9A-Za-z])" + re.escape(num) + r"(?![0-9A-Za-z])", text or "") is not None
+            wanted = (m.group(1), m.group(2))
+            item_re = re.compile(r"([0-9]+[A-Za-z]*)((?:\([^)]{1,8}\))*)")
+            prefix_re = (re.compile(r"第\s*") if lang == "zh-Hant" else
+                         re.compile(r"(?i)\b(?:sections?|ss?\.?|regulations?|rules?|by-?laws?)\s+"))
+            connector_re = (re.compile(r"\s*(?:、|，|,|及|和|或|至)\s*第?\s*") if lang == "zh-Hant" else
+                            re.compile(r"(?i)\s*(?:,\s*(?:and|or)\b|,|and|or|to)\s*(?:(?:sections?|regulations?|rules?|by-?laws?)\s*)?"))
+            for prefix in prefix_re.finditer(text or ""):
+                if lang == "zh-Hant" and re.search(
+                        r"《[^》]{1,80}》\s*(?:[（(]\s*第\s*[0-9]+[A-Za-z]*\s*章\s*[）)])?\s*"
+                        r"(?:第\s*[0-9]+[A-Za-z]*(?:\([^)]{1,8}\))*\s*條\s*"
+                        r"(?:(?:、|，|,|及|和|或|至)\s*)?)*$",
+                        text[:prefix.start()]):
+                    continue
+                rest = text[prefix.end():prefix.end() + 240]
+                pos = 0
+                first = item_re.match(rest, pos)
+                if not first:
+                    continue
+                items = [(first.group(1), first.group(2))]
+                pos = first.end()
+                while True:
+                    connector = connector_re.match(rest, pos)
+                    if not connector:
+                        break
+                    pos = connector.end()
+                    # A list may continue with subsection labels belonging to
+                    # the preceding section: section 12(2), (3), (4) and (5).
+                    sub_only = re.match(r"(?:\([^)]{1,8}\))+", rest[pos:])
+                    if sub_only:
+                        items.append((items[-1][0], sub_only.group(0)))
+                        pos += sub_only.end()
+                        continue
+                    item = item_re.match(rest, pos)
+                    if not item:
+                        break
+                    items.append((item.group(1), item.group(2)))
+                    pos = item.end()
+                if lang == "zh-Hant" and not re.match(r"\s*條", rest[pos:]):
+                    continue
+                if lang == "en":
+                    suffix = rest[pos:]
+                    internal_context = re.match(
+                        r"\s*of\s+(?:this|the\s+present)\s+"
+                        r"(?:Ordinance|Orders?|Regulations?|Rules?|By-?laws?)\b", suffix, re.I)
+                    external_context = re.match(
+                        r"\s*(?:of|under|in|pursuant\s+to)\s+(?:the\s+)?"
+                        r"(?:[A-Za-z'(),&-]+\s+){0,12}"
+                        r"(?:Ordinance|Orders?|Regulations?|Rules?|By-?laws?)\b", suffix, re.I)
+                    if external_context and not internal_context:
+                        continue
+                if wanted in items:
+                    return True
+            return False
+
         zi, ei = refset(z, {"internal"}), refset(e, {"internal"})
         if zi != ei:
             only_zh, only_en = sorted(set(zi) - set(ei)), sorted(set(ei) - set(zi))
-            markup_only = all(ref_target_in_text(t[1:], e.get("text", "")) for t in only_zh) and \
-                          all(ref_target_in_text(t[1:], z.get("text", "")) for t in only_en)
+            markup_only = all(ref_target_in_text(t, e.get("text", ""), "en") for t in only_zh) and \
+                          all(ref_target_in_text(t, z.get("text", ""), "zh-Hant") for t in only_en)
             if markup_only:
                 F.dismiss("HK-D5", cap, name,
                           "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag",
@@ -266,8 +345,7 @@ def audit_instrument(cap: str, data: dict[str, dict], idx: dict[str, dict], F: F
 
 
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+    with atomic_open(path, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
         for r in rows:
@@ -280,32 +358,44 @@ def main() -> None:
     ap.add_argument("--cap", help="restrict to one Cap")
     args = ap.parse_args()
     scope = load_scope()
-    caps = load_scope_caps(scope)
+    scope_caps = load_scope_caps(scope)
+    if not scope_caps:
+        raise SystemExit("empty phase-1 scope; refusing to overwrite citation outputs")
+    caps = scope_caps
     if args.cap:
+        if args.cap not in scope_caps:
+            raise SystemExit(f"Cap {args.cap} is outside data/scope_education.json")
         caps = [args.cap]
+    pairs = {}
+    for cap in caps:
+        data = load_pair(cap)
+        invalid = [lang for lang in LANG_CODES
+                   if not isinstance((data.get(lang) or {}).get("sections"), list)
+                   or not data[lang]["sections"]]
+        if invalid:
+            raise SystemExit(f"Cap {cap} has missing/empty extracted sections for {invalid}; run extract_sections.py --all")
+        pairs[cap] = data
     idx = index_status()
     F = Findings()
     edges: list[dict] = []
     audited = []
     for cap in caps:
-        data = load_pair(cap)
-        if not data:
-            print(f"  skip Cap {cap}: no extracted JSON (run extract_sections.py)", file=sys.stderr)
-            continue
+        data = pairs[cap]
         audit_instrument(cap, data, idx, F, edges)
         audited.append(cap)
         n_by_lang = {lang: len(d["sections"]) for lang, d in data.items()}
         print(f"audited Cap {cap}: sections {n_by_lang}")
 
+    generated = snapshot_timestamp()
     write_json(CITATIONS / "citation_edges.json", {
-        "generated_at": now_iso(), "detector_version": DETECTOR_VERSION,
+        "generated_at": generated, "detector_version": DETECTOR_VERSION,
         "scope_caps": audited, "edge_count": len(edges), "edges": edges,
     })
     by_class = Counter(f["class"] for f in F.items)
     out = {
-        "generated_at": now_iso(),
+        "generated_at": generated,
         "detector_version": DETECTOR_VERSION,
-        "snapshot": {c: {lang: (load_pair(c).get(lang) or {}).get("doc_date") for lang in LANG_CODES} for c in audited},
+        "snapshot": {c: {lang: pairs[c][lang].get("doc_date") for lang in LANG_CODES} for c in audited},
         "scope_caps": audited,
         "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
         "counts": {"findings": len(F.items), "by_class": dict(sorted(by_class.items())), "triage_dismissed": len(F.triage)},

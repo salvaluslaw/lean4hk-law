@@ -17,11 +17,12 @@ Wire into an MCP client as: command=python, args=[<abs>/scripts/mcp_server.py]
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import EXTRACTED, FINDINGS, INDEX_DIR, load_scope, read_json  # noqa: E402
+from common import EXTRACTED, FINDINGS, INDEX_DIR, LANG_CODES, current_version, load_scope, read_json  # noqa: E402
 
 SERVER_INFO = {"name": "lean4hk-law", "version": "0.1.0"}
 PROTOCOL = "2024-11-05"
@@ -87,17 +88,41 @@ def _scope_caps() -> list[str]:
     return load_scope().get("phase1", [])
 
 
+def _cap(value) -> str:
+    if not isinstance(value, str) or not re.fullmatch(r"[0-9]+[A-Z]*", value):
+        raise ValueError("cap must contain digits followed by optional uppercase letters")
+    return value
+
+
+def _lang(value) -> str:
+    lang = value or "zh-Hant"
+    if lang not in LANG_CODES:
+        raise ValueError(f"lang must be one of: {', '.join(LANG_CODES)}")
+    return lang
+
+
+def _limit(args: dict, default: int, maximum: int) -> int:
+    raw = args.get("limit", default)
+    if raw is None:
+        raw = default
+    if isinstance(raw, bool) or not isinstance(raw, int):
+        raise ValueError("limit must be an integer")
+    if not 1 <= raw <= maximum:
+        raise ValueError(f"limit must be between 1 and {maximum}")
+    return raw
+
+
 def tool_search_sections(args: dict) -> str:
     q = (args.get("query") or "").lower()
-    cap = args.get("cap")
-    lang = args.get("lang") or "zh-Hant"
-    limit = int(args.get("limit") or 10)
+    cap = _cap(args["cap"]) if args.get("cap") is not None else None
+    lang = _lang(args.get("lang"))
+    limit = _limit(args, default=10, maximum=100)
     caps = [cap] if cap else _scope_caps()
     hits = []
     for c in caps:
         p = EXTRACTED / f"cap_{c}_{lang}.json"
         if not p.exists():
-            continue
+            raise ValueError(f"no extracted JSON for Cap {c} [{lang}]")
         d = read_json(p)
         for s in d["sections"]:
             hay = (s.get("heading") or "") + " " + (s.get("text") or "")
@@ -114,12 +139,12 @@ def tool_search_sections(args: dict) -> str:
 
 
 def tool_get_section(args: dict) -> str:
-    cap = args.get("cap", "")
+    cap = _cap(args.get("cap"))
     sec = args.get("section", "")
-    lang = args.get("lang") or "zh-Hant"
+    lang = _lang(args.get("lang"))
     p = EXTRACTED / f"cap_{cap}_{lang}.json"
     if not p.exists():
-        return json.dumps({"error": f"no extracted JSON for Cap {cap} [{lang}]"}, ensure_ascii=False)
+        raise ValueError(f"no extracted JSON for Cap {cap} [{lang}]")
     d = read_json(p)
     for s in d["sections"]:
         if s["name"] == sec or s["num"] == sec:
@@ -131,7 +156,7 @@ def tool_get_section(args: dict) -> str:
             out["cap"] = cap
             out["lang"] = lang
             return json.dumps(out, ensure_ascii=False)
-    return json.dumps({"error": f"section {sec} not found in Cap {cap} [{lang}]"}, ensure_ascii=False)
+    raise ValueError(f"section {sec} not found in Cap {cap} [{lang}]")
 
 
 def tool_list_findings(args: dict) -> str:
@@ -139,21 +164,22 @@ def tool_list_findings(args: dict) -> str:
     items = data.get("findings", [])
     if args.get("class"):
         items = [f for f in items if f["class"] == args["class"]]
-    if args.get("cap"):
-        items = [f for f in items if f["cap"] == args["cap"]]
-    limit = int(args.get("limit") or 50)
+    cap = _cap(args["cap"]) if args.get("cap") is not None else None
+    if cap:
+        items = [f for f in items if f["cap"] == cap]
+    limit = _limit(args, default=50, maximum=500)
     out = {"epistemic_status": data.get("epistemic_status"), "total": len(items), "items": items[:limit]}
     return json.dumps(out, ensure_ascii=False)
 
 
 def tool_statute_status(args: dict) -> str:
-    cap = args.get("cap", "")
+    cap = _cap(args.get("cap"))
     out = {"cap": cap}
     for lang, fn in (("en", "hkel_list_c_all_en.json"), ("zh-Hant", "hkel_list_c_all_zh-Hant.json")):
         data = read_json(INDEX_DIR / fn, {}) or {}
         for ch in data.get("Chapter", []):
             if ch and str(ch.get("CapNo")) == cap:
-                v = (ch.get("Version") or [{}])[0]
+                v = current_version(ch)
                 vd = v.get("VersionDate") or {}
                 out[lang] = {
                     "title": ch.get("ChapterTitleEnglish") or ch.get("ChapterTitleTraditionalChinese"),
@@ -164,7 +190,7 @@ def tool_statute_status(args: dict) -> str:
                 }
                 break
     if "en" not in out:
-        out["error"] = "cap not found in cached index"
+        raise ValueError("cap not found in cached index")
     return json.dumps(out, ensure_ascii=False)
 
 
@@ -181,10 +207,18 @@ HANDLERS = {
 }
 
 
-def handle(msg: dict) -> dict | None:
+def handle(msg: object) -> dict | None:
+    if not isinstance(msg, dict):
+        return {"jsonrpc": "2.0", "id": None, "error": {"code": -32600, "message": "request must be an object"}}
     mid = msg.get("id")
     method = msg.get("method")
-    params = msg.get("params") or {}
+    if not isinstance(method, str):
+        return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32600, "message": "method must be a string"}}
+    params = msg.get("params", {})
+    if params is None:
+        params = {}
+    if not isinstance(params, dict):
+        return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         return {"jsonrpc": "2.0", "id": mid, "result": {
             "protocolVersion": PROTOCOL, "capabilities": {"tools": {}}, "serverInfo": SERVER_INFO}}
@@ -196,7 +230,13 @@ def handle(msg: dict) -> dict | None:
         return {"jsonrpc": "2.0", "id": mid, "result": {"tools": TOOLS}}
     if method == "tools/call":
         name = params.get("name")
-        args = params.get("arguments") or {}
+        if not isinstance(name, str):
+            return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "name must be a string"}}
+        args = params.get("arguments", {})
+        if args is None:
+            args = {}
+        if not isinstance(args, dict):
+            return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "arguments must be an object"}}
         fn = HANDLERS.get(name)
         if not fn:
             return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"unknown tool {name}"}}
@@ -221,7 +261,11 @@ def main() -> None:
             sys.stdout.write(json.dumps({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "parse error"}}) + "\n")
             sys.stdout.flush()
             continue
-        resp = handle(msg)
+        try:
+            resp = handle(msg)
+        except Exception as exc:  # keep the stdio server alive on one bad request
+            resp = {"jsonrpc": "2.0", "id": msg.get("id") if isinstance(msg, dict) else None,
+                    "error": {"code": -32603, "message": f"internal error: {exc}"}}
         if resp is not None:
             sys.stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
             sys.stdout.flush()

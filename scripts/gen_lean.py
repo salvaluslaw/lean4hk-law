@@ -59,7 +59,7 @@ def ident(cap: str) -> str:
 
 def load_index() -> dict:
     """Cap -> metadata from the cached official index. Fails if the index is absent."""
-    from common import INDEX_DIR
+    from common import INDEX_DIR, current_version
     paths = {
         "en": INDEX_DIR / "hkel_list_c_all_en.json",
         "zh-Hant": INDEX_DIR / "hkel_list_c_all_zh-Hant.json",
@@ -77,7 +77,7 @@ def load_index() -> dict:
     for ch in en.get("Chapter", []):
         if not ch:
             continue
-        v = (ch.get("Version") or [{}])[0]
+        v = current_version(ch)
         vd = v.get("VersionDate") or {}
         cap = str(ch.get("CapNo"))
         out[cap] = {

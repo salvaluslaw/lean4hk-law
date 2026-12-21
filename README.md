@@ -15,11 +15,11 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | 範圍 Scope | 10 個 Cap：279、279A、279B、279C、279D、279E、279F、1、221、486 |
 | Lean | 4.36.0，零外部依賴；88 條 theorem；`lake build` 及 zero-trust audit 通過 |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 43 條中英文本差異候選（Cap. 486 佔 6 條）；另 332 條經自動分類剔除 |
+| 覆核候選 | 291 條（HK-D4 279、HK-D5 12；Cap. 486 佔 55 條）；另 100 條經自動分類剔除 |
 | 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查涵蓋 **Cap. 279、279A、486**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
-⚠️ 候選數字會隨官方 XML 更新而變。官方文本一變而經審核的期望值未更新，`lake build` 會失敗。
+⚠️ 候選數字會隨官方 XML 或偵測規則更新而變，並不代表法律錯誤數量。若官方文本變更影響 manifest 記錄的欄位而經審核期望值未更新，snapshot 閘門或 `lake build` 會失敗；其他正文變更仍須核對 `sources.json` 雜湊及審閱 staging 差異。
 
 ## 法源 · Sources
 
@@ -45,7 +45,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 ## 快速開始
 
 ```bash
-python scripts/pipeline.py                     # verify → extract → audit → gen_lean → lake build → audit.py → report
+python scripts/pipeline.py                     # verify → extract → snapshot gate → citation → Lean → report
 lake build && python scripts/audit.py          # 只跑 Lean 與 zero-trust audit
 python -m unittest discover -s tests -v        # 測試
 python scripts/mcp_server.py                   # 只讀 MCP server

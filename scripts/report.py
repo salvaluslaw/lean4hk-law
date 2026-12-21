@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import FINDINGS, REPORT_DIR, REPORTS, ROOT, now_iso, read_json, write_json  # noqa: E402
+from common import FINDINGS, REPORT_DIR, REPORTS, ROOT, read_json, write_json  # noqa: E402
 
 LANGS = ("zh-Hant", "en")
 TARGET_FILE = {"zh-Hant": "FINDINGS.zh-Hant.md", "en": "FINDINGS.en.md"}
@@ -44,6 +44,7 @@ CLASS_TITLES = {
 
 REASON_CODES = (
     ("numeric difference limited to token '1'", "token_one_translation_style"),
+    ("Chinese numeral-one versus an explicit English indefinite article", "token_one_translation_style"),
     ("XML <ref> markup asymmetry", "xml_ref_markup_asymmetry"),
     ("official XML subsection @name", "xml_subsection_attr_mismatch"),
     ("historical reference", "historical_savings_reference"),
@@ -171,7 +172,7 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
     by_class = Counter(f["class"] for f in items)
     by_cap = Counter(f["cap"] for f in items)
     active_ids = {f["id"] for f in items}
-    generated = data.get("generated_at") or now_iso()
+    generated = data.get("generated_at") or "unknown"
     detector = data.get("detector_version")
     snapshot = data.get("snapshot") or {}
     scope_caps = data.get("scope_caps", [])
@@ -182,13 +183,13 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
         L.append("")
         L.append(f"[English version]({TARGET_FILE['en']}) · [語言索引](FINDINGS.md)")
         L.append("")
-        L.append(f"生成時間：{generated} · 偵測器 v{detector}")
+        L.append(f"語料快照：{generated} · 偵測器 v{detector}")
     else:
         L.append("# Lean4HK_Law — Findings Report (English)")
         L.append("")
         L.append(f"[繁體中文版]({TARGET_FILE['zh-Hant']}) · [Language index](FINDINGS.md)")
         L.append("")
-        L.append(f"Generated: {generated} · detector v{detector}")
+        L.append(f"Corpus snapshot: {generated} · detector v{detector}")
     L.append("")
 
     L.extend(epistemic(data, lang))
@@ -247,10 +248,10 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
         L.append("")
     if zh:
         L.append("> 每個候選的 `id` 為穩定 slug（class-cap-section-subtype），重跑 pipeline 不會重新編號。")
-        L.append("> `data/findings/agent_triage.json` 記錄人手抽樣覆核（覆核者、理由、官方 evidence URL、決定）。")
+        L.append("> `data/findings/agent_triage.json` 保存歷史抽樣覆核記錄（覆核者、理由、官方 evidence URL、決定）；舊決定不適用於現行候選。")
     else:
         L.append("> Each candidate `id` is a stable slug (class-cap-section-subtype); re-running the pipeline does not renumber it.")
-        L.append("> `data/findings/agent_triage.json` records the manual sample review (reviewer, reason, official evidence URL, decision).")
+        L.append("> `data/findings/agent_triage.json` preserves historical sample reviews (reviewer, reason, official evidence URL, decision); old decisions do not apply to current candidates.")
     L.append("")
 
     # 3. Candidate details
@@ -270,15 +271,17 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
                 ds = json.dumps(detail, ensure_ascii=False)[:300]
             L.append(f"- **{f['id']}** — Cap. {f['cap']} {section_label(f['section'], lang)} · `{f['subtype']}` · {ds}")
             if f.get("quote_zh"):
+                quote_zh = f["quote_zh"][:220].rstrip()
                 if zh:
-                    L.append(f"  - 中文原文：{f['quote_zh'][:220]}")
+                    L.append(f"  - 中文原文：{quote_zh}")
                 else:
-                    L.append(f"  - Chinese text: {f['quote_zh'][:220]}")
+                    L.append(f"  - Chinese text: {quote_zh}")
             if f.get("quote_en"):
+                quote_en = f["quote_en"][:220].rstrip()
                 if zh:
-                    L.append(f"  - 英文原文：{f['quote_en'][:220]}")
+                    L.append(f"  - 英文原文：{quote_en}")
                 else:
-                    L.append(f"  - English text: {f['quote_en'][:220]}")
+                    L.append(f"  - English text: {quote_en}")
             L.append(f"  - {source_line(sources, f['cap'], sec, lang)}")
         L.append("")
 
@@ -310,20 +313,25 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
 
     # 5. Agent triage
     if at_items:
-        L.append("## 五、抽樣覆核記錄（agent_triage.json）" if zh else "## 5. Manual sample review (agent_triage.json)")
+        L.append("## 五、歷史覆核記錄（agent_triage.json）" if zh else "## 5. Historical review records (agent_triage.json)")
+        L.append("")
+        if zh:
+            L.append("> 本節保存舊版偵測器的覆核記錄，不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。")
+        else:
+            L.append("> This section preserves reviews from older detector versions; it does not show that current candidates have been reviewed, and old decisions do not apply to current candidates, even when the same ID remains present.")
         L.append("")
         ps = (agent_triage.get("summary") or {}).get("precision_sample") or {}
         if ps:
             if zh:
                 L.append(
-                    f"精確度抽樣：偵測器 {ps.get('detector')}（母體 {ps.get('population')} 條）抽樣 {ps.get('sampled')} 條；"
+                    f"歷史精確度抽樣：偵測器 {ps.get('detector')}（當時母體 {ps.get('population')} 條）抽樣 {ps.get('sampled')} 條；"
                     f"確認候選 {ps.get('confirmed_candidate')}、剔除 {ps.get('dismissed')}"
                     f"（其中 {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} 條經 normaliser 修正後已消失）"
                     f" — 估計精確度約 {ps.get('precision_estimate')}（樣本小，僅供參考）。"
                 )
             else:
                 L.append(
-                    f"Precision sample: detector {ps.get('detector')} (population {ps.get('population')}) sampled {ps.get('sampled')}; "
+                    f"Historical precision sample: detector {ps.get('detector')} (then-current population {ps.get('population')}) sampled {ps.get('sampled')}; "
                     f"confirmed {ps.get('confirmed_candidate')}, dismissed {ps.get('dismissed')} "
                     f"(of which {ps.get('dismissed_because_normaliser_fixed_after_review', 0)} disappeared after the normaliser fix)"
                     f" — estimated precision about {ps.get('precision_estimate')} (small n, indicative only)."
@@ -449,7 +457,7 @@ def render(data: dict, sources: dict, agent_triage: dict, lang: str) -> str:
     L.append("## 七、重現" if zh else "## 7. Reproduction")
     L.append("")
     L.append("```bash")
-    L.append("python scripts/pipeline.py   # verify_corpus -> extract -> citation_audit -> gen_lean -> gen_audit -> lake build -> audit.py -> report")
+    L.append("python scripts/pipeline.py   # verify_corpus -> extract -> snapshot_manifest -> citation_audit -> gen_lean -> gen_audit -> lake build -> audit.py -> report")
     L.append("```")
     L.append("")
     return "\n".join(L) + "\n"
@@ -461,16 +469,19 @@ def render_index(data: dict, agent_triage: dict, counts: dict) -> str:
     L: list[str] = []
     L.append("# Lean4HK_Law — Findings / 覆核候選報告")
     L.append("")
-    L.append(f"Generated: {data.get('generated_at') or now_iso()} · detector v{data.get('detector_version')}")
+    L.append(f"Corpus snapshot: {data.get('generated_at') or 'unknown'} · detector v{data.get('detector_version')}")
     L.append("")
     L.append("| | 繁體中文 | English |")
     L.append("|---|---|---|")
     L.append(f"| 報告頁 / Report page | [FINDINGS.zh-Hant.md]({TARGET_FILE['zh-Hant']}) | [FINDINGS.en.md]({TARGET_FILE['en']}) |")
     L.append(f"| 覆核候選 / Candidates | {counts['findings']} | {counts['findings']} |")
     L.append(f"| 自動剔除 / Auto-dismissed | {counts['triage_dismissed']} | {counts['triage_dismissed']} |")
-    L.append(f"| 抽樣覆核 / Sample-reviewed | {len(at_items)}"
+    L.append(f"| 歷史覆核記錄 / Historical review records | {len(at_items)}"
              f"（確認 {dec.get('confirmed_candidate', 0)}／剔除 {dec.get('dismissed', 0)}） | "
              f"{len(at_items)} (confirmed {dec.get('confirmed_candidate', 0)} / dismissed {dec.get('dismissed', 0)}) |")
+    L.append("")
+    L.append("> 歷史覆核記錄不表示現行候選已覆核；舊決定不適用於現行候選，即使同一 ID 仍出現。")
+    L.append("> Historical review records do not show that current candidates have been reviewed; old decisions do not apply to current candidates, even when the same ID remains present.")
     L.append("")
     L.append("> 兩頁均附 **「法源 · Sources」** 一節：官方 e-Legislation 連結、HKeL 資料集端點、XML SHA-256、引用格式及 L5 限制。")
     L.append("> Both language pages include a **法源 · Sources** section: official e-Legislation links, HKeL dataset")
@@ -493,18 +504,25 @@ def main() -> None:
     at_items = agent_triage.get("items", [])
     by_class = Counter(f["class"] for f in items)
     by_cap = Counter(f["cap"] for f in items)
-    by_reason = Counter((t.get("reason") or "")[:60] for t in triage)
+    by_reason = Counter(t.get("reason") or "" for t in triage)
+    precision_sample = agent_triage.get("summary", {}).get("precision_sample")
+    if precision_sample is not None:
+        precision_sample = {**precision_sample, "historical": True, "applies_to_current_candidates": False}
     summary = {
-        "generated_at": now_iso(),
+        "generated_at": data.get("generated_at") or "unknown",
         "detector_version": data.get("detector_version"),
         "snapshot": data.get("snapshot"),
         "scope_caps": data.get("scope_caps"),
         "epistemic_status": data.get("epistemic_status"),
         "counts": {"findings": len(items), "by_class": dict(sorted(by_class.items())),
                    "by_cap": dict(sorted(by_cap.items())), "triage_dismissed": len(triage),
-                   "agent_triage_items": len(at_items)},
+                   "historical_agent_triage_items": len(at_items)},
         "auto_triage_reasons": dict(by_reason),
-        "agent_triage_precision_sample": agent_triage.get("summary", {}).get("precision_sample"),
+        "historical_agent_triage_precision_sample": precision_sample,
+        "historical_agent_triage_scope": {
+            "zh-Hant": "僅屬歷史覆核記錄；不表示現行候選已覆核，舊決定不適用於現行候選。",
+            "en": "Historical review records only; they do not show that current candidates have been reviewed, and old decisions do not apply to current candidates.",
+        },
         "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279, 279A and 486; other phase-1 Caps have section-count checks only",
         "snapshot_manifest": "data/snapshot_manifest.json",
         "reports": {"zh-Hant": "report/" + TARGET_FILE["zh-Hant"],

@@ -16,19 +16,19 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 | 語料 | 官方 ZIP（英文及繁體中文），已核對官方 `sha256` 及 `fileSize` |
 | Lean | 4.36.0，零外部依賴；88 條 theorem；`lake build` 及 zero-trust audit 通過（無 `sorry`、`native_decide` 或自訂 axiom） |
 | 法律條文覆核 | 全部 L3 數值規則已對照官方中英文 XML，數值一致（見 [docs/RULE_VERIFICATION.md](docs/RULE_VERIFICATION.md)） |
-| 覆核候選 | 43 條中英文本差異候選（Cap. 486 佔 6 條）；另 332 條經自動分類剔除 |
+| 覆核候選 | 291 條（HK-D4 279、HK-D5 12；Cap. 486 佔 55 條）；另 100 條經自動分類剔除 |
 | 覆蓋範圍 | Lean 內完整條文內容、引用圖及 kernel 檢查涵蓋 **Cap. 279、279A、486**；其餘 Cap 只有條文數量／狀態檢查 |
 | 報告 | 中英雙語頁，均含「法源 · Sources」 |
 
-⚠️ 候選數字會隨官方 XML 更新而變。官方文本一變而經審核的期望值未更新，`lake build` 會失敗。
+⚠️ 候選數字會隨官方 XML 或偵測規則更新而變，並不代表法律錯誤數量。若官方文本變更影響 manifest 記錄的欄位而經審核期望值未更新，snapshot 閘門或 `lake build` 會失敗；其他正文變更仍須核對 `sources.json` 雜湊及審閱 staging 差異。
 
 ### 值得留意的候選（未經律師覆核）
 
 - **279A s.101**：原中英差異候選查明為官方中文 XML 屬性誤標，抽取器已修正，候選不再出現。
 - **279 s.14／221 s.9B**：paragraph 元素數目不同，純屬 XML 標記差異，內容及編號一致。
 - **279A s.88(c)**：「設有法團校董會學校除外」以獨立類別表示（與「沒有上限」及「未建模」分開），需法律覆核。
-- **Cap. 486（加入完整 detail：逐條條文、引用圖及 kernel 檢查）**：124 條（1 條已廢除）、6 個附表；26 條 numeric 候選已逐條覆核，全部屬翻譯／格式差異（normaliser v2 解決 20 條，其餘 6 條 dismissed），沒有值得上報的中英差異。
-- 其餘 numeric 候選多為翻譯風格差異（例如中文數字「1」對應英文冠詞），法律意義普遍偏低。
+- **Cap. 486（完整 detail：逐條條文、引用圖及 kernel 檢查）**：124 條（1 條已廢除）、6 個附表；舊 26 條 numeric 候選的覆核記錄仍保留於報告。detector v0.4 的現行候選必須重新逐條覆核，不沿用舊結論。
+- 其餘候選必須按報告逐條閱讀上下文；偵測器不自動判定法律意義。
 
 ## 二、法源 · Sources
 
@@ -57,7 +57,7 @@ https://github.com/salvaluslaw/lean4hk-law · CI: passing · Licence: MIT
 ## 三、快速開始
 
 ```bash
-python scripts/pipeline.py                     # verify → extract → audit → gen_lean → lake build → audit.py → report
+python scripts/pipeline.py                     # verify → extract → snapshot gate → citation → Lean → report
 lake build && python scripts/audit.py          # 只跑 Lean 與 zero-trust audit
 python -m unittest discover -s tests -v        # 測試
 python scripts/mcp_server.py                   # 只讀 MCP server

@@ -7,9 +7,14 @@ on:
       - "Lean4HKLaw.lean"
       - "Audit.lean"
       - "data/**"
+      - "report/**"
       - "corpus/raw/xml/**"
       - "scripts/**"
       - "tests/**"
+      - ".github/workflows/**"
+      - "lean-toolchain"
+      - "lakefile.toml"
+      - "lake-manifest.json"
   pull_request:
 
 jobs:
@@ -27,11 +32,27 @@ jobs:
       - name: Reproducible extract + generate
         run: |
           python3 scripts/extract_sections.py --all
+          python3 scripts/snapshot_manifest.py
+          python3 scripts/citation_audit.py
           python3 scripts/gen_lean.py
           python3 scripts/gen_audit.py
       - name: Generated artifacts must match committed files
-        run: git diff --exit-code -- data/extracted Lean4HKLaw/Generated Audit.lean
+        run: |
+          status="$(git status --porcelain=v1 --untracked-files=all -- data/extracted data/citations data/findings Lean4HKLaw/Generated Audit.lean)"
+          if [ -n "$status" ]; then
+            printf '%s\n' "$status"
+            exit 1
+          fi
       - name: Zero-trust audit (exact theorem set + axiom audit)
         run: python3 scripts/audit.py
+      - name: Reproducible bilingual reports
+        run: python3 scripts/report.py
+      - name: Reports must match committed files
+        run: |
+          status="$(git status --porcelain=v1 --untracked-files=all -- data/reports report)"
+          if [ -n "$status" ]; then
+            printf '%s\n' "$status"
+            exit 1
+          fi
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v

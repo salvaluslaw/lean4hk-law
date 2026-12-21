@@ -64,6 +64,7 @@ def main() -> None:
             cmd.append("--force")
         run(cmd)
     run([py, str(SCRIPTS / "extract_sections.py"), "--all"])
+    run([py, str(SCRIPTS / "snapshot_manifest.py")])
     run([py, str(SCRIPTS / "citation_audit.py")])
     run([py, str(SCRIPTS / "gen_lean.py")])
     run([py, str(SCRIPTS / "gen_audit.py")])

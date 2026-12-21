@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T20:55:24+08:00",
- "detector_version": "0.3.0",
+ "generated_at": "2026-12-20T20:37:54+08:00",
+ "detector_version": "0.4.0",
  "snapshot": {
   "279": {
    "zh-Hant": "2026-08-01",
@@ -57,28 +57,29 @@
  ],
  "epistemic_status": "review candidates only — not verdicts, not legal advice; requires context review and, before publication, human legal review",
  "counts": {
-  "findings": 43,
+  "findings": 291,
   "by_class": {
-   "HK-D4": 43
+   "HK-D4": 279,
+   "HK-D5": 12
   },
   "by_cap": {
-   "1": 4,
-   "221": 16,
-   "279": 10,
-   "279C": 3,
-   "279D": 4,
-   "486": 6
+   "1": 33,
+   "221": 104,
+   "279": 55,
+   "279A": 17,
+   "279C": 15,
+   "279D": 12,
+   "486": 55
   },
-  "triage_dismissed": 332,
-  "agent_triage_items": 41
+  "triage_dismissed": 100,
+  "historical_agent_triage_items": 41
  },
  "auto_triage_reasons": {
   "historical reference in savings/repeal context": 2,
-  "numeric difference limited to token '1' (zh numeral-one vs E": 236,
-  "XML <ref> markup asymmetry: every differing section number a": 83,
-  "official XML subsection @name attribute disagrees with displ": 11
+  "XML <ref> markup asymmetry: every differing section number appears in both language texts; only one language wraps it in a ref tag": 87,
+  "official XML subsection @name attribute disagrees with displayed <num> label; extractor uses displayed label": 11
  },
- "agent_triage_precision_sample": {
+ "historical_agent_triage_precision_sample": {
   "detector": "HK-D4 numeric_token_divergence",
   "population": 36,
   "sampled": 12,
@@ -86,7 +87,13 @@
   "dismissed": 8,
   "dismissed_because_normaliser_fixed_after_review": 2,
   "precision_estimate": 0.33,
-  "note": "deterministic hand review sample of 12 after normaliser v1.1; small n, indicative only. Reviewed items: 2 became resolved by the L.N. normaliser fix, 6 are translation/numeral style, 4 are genuine text differences (cross-reference counts / repeated numbers), all low legal significance."
+  "note": "deterministic hand review sample of 12 after normaliser v1.1; small n, indicative only. Reviewed items: 2 became resolved by the L.N. normaliser fix, 6 are translation/numeral style, 4 are genuine text differences (cross-reference counts / repeated numbers), all low legal significance.",
+  "historical": true,
+  "applies_to_current_candidates": false
+ },
+ "historical_agent_triage_scope": {
+  "zh-Hant": "僅屬歷史覆核記錄；不表示現行候選已覆核，舊決定不適用於現行候選。",
+  "en": "Historical review records only; they do not show that current candidates have been reviewed, and old decisions do not apply to current candidates."
  },
  "coverage_note": "full Lean section detail + internal reference graph + kernel checks: Cap 279, 279A and 486; other phase-1 Caps have section-count checks only",
  "snapshot_manifest": "data/snapshot_manifest.json",
